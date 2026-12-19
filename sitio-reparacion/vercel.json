@@ -341,12 +341,12 @@
       "statusCode": 301
     },
     {
-      "source": "/iphone/:path*",
+      "source": "/iphone/:path*/",
       "destination": "/reparacion-iphone/",
       "statusCode": 301
     },
     {
-      "source": "/blog/:path*",
+      "source": "/blog/:path*/",
       "destination": "/",
       "statusCode": 301
     }
