@@ -47,15 +47,15 @@ npm run lint       # verificar tipos de los .tsx/.ts (tsc --noEmit)
 - La portada y el directorio enlazan a cada ficha con `<a href>` nativo; cada ficha tiene migas de pan (Inicio → Reparación de iPhone → Modelo) y enlace de vuelta al catálogo.
 - **Agregar un modelo:** añade su semilla a `MODEL_SEEDS` (con imagen en `src/assets/images/iphone-models/` y, si tiene precios, sus filas en `src/data/iphone-catalog.json`) y ejecuta `npm run build`. Se generan automáticamente su página, tarjeta en portada y directorio, enlaces y entrada en el sitemap.
 - **Cambiar un slug:** requiere actualizar `MODEL_SEEDS` y añadir una redirección 301 en `vercel.json` para no perder URLs indexadas.
-- **URLs antiguas de la SPA anterior:** `vercel.json` redirige con 301 `/iphone/iphone-<slug>` → `/reparacion-iphone/<slug>/` (31 reglas, con y sin barra final) y `/iphone/*` → `/reparacion-iphone/` (catch-all).
-- **URLs de la web anterior (TapaTech):** el dominio `https://reparaciondecelulares.vercel.app` se reutiliza para esta landing. `vercel.json` añade 301 desde las URLs indexadas de la web anterior (`/reparacion-iphone-tapachula/`, `/cambio-pantalla-celular-tapachula/`, `/reparacion-samsung-tapachula/`, `/blog/...`, etc.) hacia la home, el directorio o sus secciones `#android` y `#preguntas`. Las URLs del blog sin regla específica caen en `/blog/:slug*` → `/`.
+- **URLs antiguas de la SPA anterior:** `vercel.json` redirige con 301 `/iphone/iphone-<slug>/` → `/reparacion-iphone/<slug>/` (31 reglas) y `/iphone/:path*` → `/reparacion-iphone/` (catch-all). Las peticiones sin barra final las normaliza Vercel con 308 antes de aplicar el 301.
+- **URLs de la web anterior (TapaTech):** el dominio `https://reparaciondecelulares.vercel.app` se reutiliza para esta landing. `vercel.json` añade 301 desde las URLs indexadas y páginas públicas de la web anterior (`/reparacion-iphone-tapachula/`, `/cambio-pantalla-celular-tapachula/`, `/reparacion-samsung-tapachula/`, `/blog/...`, `/nosotros`, `/privacidad`, `/terminos`, etc.) hacia la home, el directorio o sus secciones `#android`, `#digital` y `#preguntas`; `/sitemap.xml` redirige al nuevo `/sitemap-index.xml`. Las URLs del blog sin regla específica caen en `/blog/:path*` → `/`. En total son 64 redirecciones 301.
 - **Service worker anterior:** `public/sw.js` es un script de limpieza; si un visitante tenía registrado el service worker de TapaTech, al volver al dominio borra las cachés, se desregistra y recarga la pestaña. La landing Astro no registra ningún service worker.
 
 ## Estructura
 
 ```
 astro.config.mjs            site (https://reparaciondecelulares.vercel.app), trailingSlash, react(), sitemap(), Tailwind como plugin de Vite
-vercel.json                 framework astro, trailingSlash, cabeceras de seguridad y 92 redirecciones 301
+vercel.json                 framework astro, trailingSlash, cabeceras de seguridad y 64 redirecciones 301
 tsconfig.json               configuración TypeScript para Astro/React
 .gitignore, .gitattributes, .editorconfig, .nvmrc   Higiene del repo y versión de Node
 public/
@@ -146,8 +146,9 @@ Todo se calcula en el build (`src/lib/seo.ts` + `BaseLayout.astro`) y queda escr
 El proyecto de Vercel es **`repara-celular`** (equipo de `gabi7202`) y publica en el dominio reutilizado **`https://reparaciondecelulares.vercel.app`**. Su **Root Directory** es `sitio-reparacion/`, la carpeta donde vive este proyecto Astro dentro del repositorio; por eso no hay que mover el proyecto a la raíz del repo ni cambiar la configuración de Vercel.
 
 1. En Vercel, el proyecto debe tener **Root Directory = `sitio-reparacion`**, framework **Astro**, build `npm run build` y salida `dist` (se toma de `sitio-reparacion/vercel.json` y `package.json`; Node 24 vía `.nvmrc` y `engines`).
-2. `vercel.json` fija `framework: "astro"`, `trailingSlash: true`, cabeceras de seguridad y las redirecciones 301 de las URLs antiguas (SPA de ReparaCel y web anterior TapaTech). No hay rewrite de SPA.
-3. **Si cambia el dominio**, actualiza `site` en `astro.config.mjs` (sitemap y build), `SITE.url` en `src/lib/catalog.ts` (canonical, Open Graph y JSON-LD), el `Sitemap:` de `public/robots.txt` y las URLs absolutas de `public/llms.txt`, y vuelve a ejecutar `npm run build`.
+2. En **Settings → Domains**, `reparaciondecelulares.vercel.app` debe ser el dominio principal (sin redirect) y `reparocelulares.vercel.app` redirige con 308 hacia él. El dominio alterno no debe quedar como principal ni redirigir el dominio canónico hacia él.
+3. `vercel.json` fija `framework: "astro"`, `trailingSlash: true`, cabeceras de seguridad y las redirecciones 301 de las URLs antiguas (SPA de ReparaCel y web anterior TapaTech). No hay rewrite de SPA.
+4. **Si cambia el dominio**, actualiza `site` en `astro.config.mjs` (sitemap y build), `SITE.url` en `src/lib/catalog.ts` (canonical, Open Graph y JSON-LD), el `Sitemap:` de `public/robots.txt` y las URLs absolutas de `public/llms.txt`, y vuelve a ejecutar `npm run build`.
 
 ## Repositorio
 
