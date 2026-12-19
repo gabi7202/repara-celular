@@ -1,0 +1,43 @@
+---
+import { AndroidBand } from '../components/AndroidBand';
+import { CatalogSection } from '../components/CatalogSection';
+import { FaqSection } from '../components/FaqSection';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import {
+  HOME_DESCRIPTION,
+  HOME_OG_ALT,
+  HOME_TITLE,
+  faqPageJsonLd,
+  localBusinessJsonLd,
+} from '../lib/seo';
+import {
+  CtaBanner,
+  DigitalSection,
+  Hero,
+  HowItWorksSection,
+  TrustSection,
+} from '../views/HomeSections';
+
+// Datos estructurados estáticos de la home: negocio local + preguntas frecuentes.
+const jsonLd = [localBusinessJsonLd(), faqPageJsonLd()];
+---
+
+<BaseLayout
+  title={HOME_TITLE}
+  description={HOME_DESCRIPTION}
+  path="/"
+  ogImageAlt={HOME_OG_ALT}
+  jsonLd={jsonLd}
+>
+  <!-- Secciones estáticas: HTML puro, cero JavaScript de React. -->
+  <Hero />
+
+  <!-- Islas interactivas: solo estas dos descargan JavaScript. -->
+  <CatalogSection client:load />
+  <AndroidBand />
+  <HowItWorksSection />
+  <DigitalSection />
+  <TrustSection />
+  <FaqSection client:visible />
+  <CtaBanner />
+</BaseLayout>

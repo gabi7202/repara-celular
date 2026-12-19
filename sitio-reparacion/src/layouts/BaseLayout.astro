@@ -1,0 +1,141 @@
+---
+import '../index.css';
+import { Footer } from '../components/Footer';
+import { Header } from '../components/Header';
+import { FloatingWhatsApp } from '../components/FloatingWhatsApp';
+import { SITE } from '../lib/catalog';
+import { HOME_OG_ALT, OG_IMAGE_PATH, absoluteUrl } from '../lib/seo';
+
+interface Props {
+  title: string;
+  description: string;
+  /** Ruta canónica con barra final (salvo la home, que es "/"). */
+  path: string;
+  ogImageAlt?: string;
+  ogImage?: string;
+  ogType?: 'website' | 'article';
+  /** Bloques JSON-LD que se escriben tal cual en el <head>. */
+  jsonLd?: unknown[];
+  noindex?: boolean;
+}
+
+const {
+  title,
+  description,
+  path,
+  ogImageAlt = HOME_OG_ALT,
+  ogImage = OG_IMAGE_PATH,
+  ogType = 'website',
+  jsonLd = [],
+  noindex = false,
+} = Astro.props;
+
+const canonicalUrl = absoluteUrl(path);
+const ogImageUrl = absoluteUrl(ogImage);
+
+// Evita que un "</script>" dentro de un texto rompa el bloque JSON-LD.
+const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\\u003c');
+---
+
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Marca el documento como "con JS" antes de pintar: las animaciones de aparición solo se activan aquí. -->
+    <script is:inline>
+      document.documentElement.classList.add('js');
+    </script>
+    <meta name="theme-color" content="#071226" />
+    <meta name="application-name" content="ReparaCel Tapachula" />
+    <link rel="icon" type="image/png" href="/logo-reparacel.png" />
+    <link rel="apple-touch-icon" href="/logo-reparacel.png" />
+
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {
+      noindex ? (
+        <meta name="robots" content="noindex, follow" />
+      ) : (
+        <link rel="canonical" href={canonicalUrl} />
+      )
+    }
+
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={ogImageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    {jsonLd.map((data) => <script is:inline type="application/ld+json" set:html={serializeJsonLd(data)} />)}
+
+    <slot name="head" />
+  </head>
+  <body>
+    <a
+      href="#contenido"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-ink focus:px-5 focus:py-3 focus:text-[13.5px] focus:font-bold focus:text-white focus:shadow-cta"
+    >
+      Saltar al contenido principal
+    </a>
+    <div class="flex min-h-dvh flex-col">
+      <Header />
+      <main id="contenido" class="flex-1">
+        <slot />
+      </main>
+      <Footer />
+      <FloatingWhatsApp />
+    </div>
+
+    <script>
+      // Fondo de la cabecera al hacer scroll (atributo data-scrolled → clases de Tailwind).
+      const header = document.getElementById('site-header');
+      if (header) {
+        const syncHeader = () => header.setAttribute('data-scrolled', String(window.scrollY > 12));
+        syncHeader();
+        window.addEventListener('scroll', syncHeader, { passive: true });
+      }
+
+      // Aparición suave de las secciones marcadas con [data-reveal].
+      const revealItems = Array.from(
+        document.querySelectorAll('[data-reveal]:not([data-reveal-state])'),
+      );
+      const markVisible = (el) => el.setAttribute('data-reveal-state', 'visible');
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (reduceMotion || !('IntersectionObserver' in window)) {
+        revealItems.forEach(markVisible);
+      } else {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (entry.isIntersecting) {
+                markVisible(entry.target);
+                observer.unobserve(entry.target);
+              }
+            }
+          },
+          { rootMargin: '0px 0px -7% 0px', threshold: 0.06 },
+        );
+        revealItems.forEach((el) => observer.observe(el));
+      }
+    </script>
+  </body>
+</html>

@@ -1,95 +1,494 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": null,
-  "buildCommand": "",
-  "outputDirectory": ".",
-  "installCommand": "echo 'Sin dependencias: nada que instalar'",
-  "cleanUrls": false,
-  "trailingSlash": false,
+  "framework": "astro",
+  "trailingSlash": true,
   "headers": [
-    {
-      "source": "/assets/(.*)",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" }
-      ]
-    },
-    {
-      "source": "/api/(.*)",
-      "headers": [
-        { "key": "Cache-Control", "value": "no-store" },
-        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
-      ]
-    },
-    {
-      "source": "/admin.html",
-      "headers": [
-        { "key": "Cache-Control", "value": "no-store" },
-        { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" },
-        { "key": "Referrer-Policy", "value": "no-referrer" }
-      ]
-    },
-    {
-      "source": "/nosotros(.html)?",
-      "headers": [
-        { "key": "X-Robots-Tag", "value": "noindex, follow" }
-      ]
-    },
-    {
-      "source": "/privacidad(.html)?",
-      "headers": [
-        { "key": "X-Robots-Tag", "value": "noindex, follow" }
-      ]
-    },
-    {
-      "source": "/terminos(.html)?",
-      "headers": [
-        { "key": "X-Robots-Tag", "value": "noindex, follow" }
-      ]
-    },
-    {
-      "source": "/sw.js",
-      "headers": [
-        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
-      ]
-    },
-    {
-      "source": "/(.*).html",
-      "headers": [
-        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
-      ]
-    },
-    {
-      "source": "/",
-      "headers": [
-        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
-      ]
-    },
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" },
-        { "key": "Permissions-Policy", "value": "geolocation=(), camera=(), interest-cohort=(), microphone=(self)" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "geolocation=(), camera=(), microphone=()"
+        }
       ]
     }
   ],
   "redirects": [
-    { "source": "/mi-celular-se-mojo-que-hacer", "destination": "/blog/mi-celular-se-mojo-que-hacer/", "permanent": true },
-    { "source": "/celular-no-enciende-causas-y-soluciones", "destination": "/blog/celular-no-enciende-causas-y-soluciones/", "permanent": true },
-    { "source": "/no-carga-puerto-o-bateria", "destination": "/blog/no-carga-puerto-o-bateria/", "permanent": true },
-    { "source": "/cuanto-cuesta-cambiar-la-pantalla-de-un-celular-en-tapachula", "destination": "/blog/cuanto-cuesta-cambiar-la-pantalla-de-un-celular-en-tapachula/", "permanent": true },
-    { "source": "/samsung-a17-bloqueado-por-empresa-frp-knox-pago", "destination": "/blog/samsung-a17-bloqueado-por-empresa-frp-knox-pago/", "permanent": true },
-    { "source": "/samsung-galaxy-a17-pantalla-rota-precio", "destination": "/blog/samsung-galaxy-a17-pantalla-rota-precio/", "permanent": true }
-  ],
-  "rewrites": [
-    { "source": "/servicio", "destination": "/index.html" },
-    { "source": "/nosotros", "destination": "/nosotros.html" },
-    { "source": "/privacidad", "destination": "/privacidad.html" },
-    { "source": "/terminos", "destination": "/terminos.html" },
-    { "source": "/boleto", "destination": "/index.html" },
-    { "source": "/admin", "destination": "/admin.html" }
+    {
+      "source": "/iphone/iphone-18-pro",
+      "destination": "/reparacion-iphone/18-pro/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-18-pro/",
+      "destination": "/reparacion-iphone/18-pro/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-17",
+      "destination": "/reparacion-iphone/17/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-17/",
+      "destination": "/reparacion-iphone/17/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-17e",
+      "destination": "/reparacion-iphone/17e/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-17e/",
+      "destination": "/reparacion-iphone/17e/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-17-pro",
+      "destination": "/reparacion-iphone/17-pro/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-17-pro/",
+      "destination": "/reparacion-iphone/17-pro/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-17-pro-max",
+      "destination": "/reparacion-iphone/17-pro-max/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-17-pro-max/",
+      "destination": "/reparacion-iphone/17-pro-max/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-16",
+      "destination": "/reparacion-iphone/16/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-16/",
+      "destination": "/reparacion-iphone/16/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-16e",
+      "destination": "/reparacion-iphone/16e/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-16e/",
+      "destination": "/reparacion-iphone/16e/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-16-plus",
+      "destination": "/reparacion-iphone/16-plus/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-16-plus/",
+      "destination": "/reparacion-iphone/16-plus/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-16-pro",
+      "destination": "/reparacion-iphone/16-pro/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-16-pro/",
+      "destination": "/reparacion-iphone/16-pro/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-16-pro-max",
+      "destination": "/reparacion-iphone/16-pro-max/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-16-pro-max/",
+      "destination": "/reparacion-iphone/16-pro-max/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-15",
+      "destination": "/reparacion-iphone/15/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-15/",
+      "destination": "/reparacion-iphone/15/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-15-plus",
+      "destination": "/reparacion-iphone/15-plus/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-15-plus/",
+      "destination": "/reparacion-iphone/15-plus/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-15-pro",
+      "destination": "/reparacion-iphone/15-pro/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-15-pro/",
+      "destination": "/reparacion-iphone/15-pro/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-15-pro-max",
+      "destination": "/reparacion-iphone/15-pro-max/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-15-pro-max/",
+      "destination": "/reparacion-iphone/15-pro-max/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-14",
+      "destination": "/reparacion-iphone/14/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-14/",
+      "destination": "/reparacion-iphone/14/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-14-plus",
+      "destination": "/reparacion-iphone/14-plus/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-14-plus/",
+      "destination": "/reparacion-iphone/14-plus/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-14-pro",
+      "destination": "/reparacion-iphone/14-pro/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-14-pro/",
+      "destination": "/reparacion-iphone/14-pro/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-14-pro-max",
+      "destination": "/reparacion-iphone/14-pro-max/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-14-pro-max/",
+      "destination": "/reparacion-iphone/14-pro-max/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-13",
+      "destination": "/reparacion-iphone/13/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-13/",
+      "destination": "/reparacion-iphone/13/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-13-mini",
+      "destination": "/reparacion-iphone/13-mini/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-13-mini/",
+      "destination": "/reparacion-iphone/13-mini/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-13-pro",
+      "destination": "/reparacion-iphone/13-pro/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-13-pro/",
+      "destination": "/reparacion-iphone/13-pro/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-13-pro-max",
+      "destination": "/reparacion-iphone/13-pro-max/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-13-pro-max/",
+      "destination": "/reparacion-iphone/13-pro-max/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-12",
+      "destination": "/reparacion-iphone/12/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-12/",
+      "destination": "/reparacion-iphone/12/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-12-mini",
+      "destination": "/reparacion-iphone/12-mini/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-12-mini/",
+      "destination": "/reparacion-iphone/12-mini/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-12-pro",
+      "destination": "/reparacion-iphone/12-pro/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-12-pro/",
+      "destination": "/reparacion-iphone/12-pro/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-12-pro-max",
+      "destination": "/reparacion-iphone/12-pro-max/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-12-pro-max/",
+      "destination": "/reparacion-iphone/12-pro-max/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-11",
+      "destination": "/reparacion-iphone/11/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-11/",
+      "destination": "/reparacion-iphone/11/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-11-pro",
+      "destination": "/reparacion-iphone/11-pro/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-11-pro/",
+      "destination": "/reparacion-iphone/11-pro/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-11-pro-max",
+      "destination": "/reparacion-iphone/11-pro-max/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-11-pro-max/",
+      "destination": "/reparacion-iphone/11-pro-max/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-xr",
+      "destination": "/reparacion-iphone/xr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-xr/",
+      "destination": "/reparacion-iphone/xr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-se",
+      "destination": "/reparacion-iphone/se/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/iphone-se/",
+      "destination": "/reparacion-iphone/se/",
+      "statusCode": 301
+    },
+    {
+      "source": "/reparacion-celulares-tapachula",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/reparacion-celulares-tapachula/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cambio-pantalla-celular-tapachula",
+      "destination": "/reparacion-iphone/",
+      "statusCode": 301
+    },
+    {
+      "source": "/cambio-pantalla-celular-tapachula/",
+      "destination": "/reparacion-iphone/",
+      "statusCode": 301
+    },
+    {
+      "source": "/reparacion-iphone-tapachula",
+      "destination": "/reparacion-iphone/",
+      "statusCode": 301
+    },
+    {
+      "source": "/reparacion-iphone-tapachula/",
+      "destination": "/reparacion-iphone/",
+      "statusCode": 301
+    },
+    {
+      "source": "/reparacion-samsung-tapachula",
+      "destination": "/#android",
+      "statusCode": 301
+    },
+    {
+      "source": "/reparacion-samsung-tapachula/",
+      "destination": "/#android",
+      "statusCode": 301
+    },
+    {
+      "source": "/reparacion-bateria-celular-tapachula",
+      "destination": "/reparacion-iphone/",
+      "statusCode": 301
+    },
+    {
+      "source": "/reparacion-bateria-celular-tapachula/",
+      "destination": "/reparacion-iphone/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desbloqueo-legal-celulares-tapachula",
+      "destination": "/reparacion-iphone/",
+      "statusCode": 301
+    },
+    {
+      "source": "/desbloqueo-legal-celulares-tapachula/",
+      "destination": "/reparacion-iphone/",
+      "statusCode": 301
+    },
+    {
+      "source": "/bloqueo-payjoy-macropay",
+      "destination": "/#android",
+      "statusCode": 301
+    },
+    {
+      "source": "/bloqueo-payjoy-macropay/",
+      "destination": "/#android",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cuanto-cuesta-cambiar-la-pantalla-de-un-celular-en-tapachula",
+      "destination": "/reparacion-iphone/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cuanto-cuesta-cambiar-la-pantalla-de-un-celular-en-tapachula/",
+      "destination": "/reparacion-iphone/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/mi-celular-se-mojo-que-hacer",
+      "destination": "/#preguntas",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/mi-celular-se-mojo-que-hacer/",
+      "destination": "/#preguntas",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/celular-no-enciende-causas-y-soluciones",
+      "destination": "/#preguntas",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/celular-no-enciende-causas-y-soluciones/",
+      "destination": "/#preguntas",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/samsung-galaxy-a17-pantalla-rota-precio",
+      "destination": "/#android",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/samsung-galaxy-a17-pantalla-rota-precio/",
+      "destination": "/#android",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/no-carga-puerto-o-bateria",
+      "destination": "/reparacion-iphone/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/no-carga-puerto-o-bateria/",
+      "destination": "/reparacion-iphone/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/samsung-a17-bloqueado-por-empresa-frp-knox-pago",
+      "destination": "/#android",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/samsung-a17-bloqueado-por-empresa-frp-knox-pago/",
+      "destination": "/#android",
+      "statusCode": 301
+    },
+    {
+      "source": "/iphone/:slug*",
+      "destination": "/reparacion-iphone/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/:slug*",
+      "destination": "/",
+      "statusCode": 301
+    }
   ]
 }

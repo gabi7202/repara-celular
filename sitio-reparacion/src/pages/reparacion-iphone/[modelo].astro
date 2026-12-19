@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { MODELS, getModelBySlug, modelPath } from '../../lib/catalog';
+import { modelDescription, modelJsonLd, modelTitle } from '../../lib/seo';
+import { ModelPage } from '../../views/ModelPage';
+
+/**
+ * Una página estática por cada iPhone del catálogo:
+ * `/reparacion-iphone/14-pro/`, `/reparacion-iphone/17-pro-max/`, etc.
+ */
+export function getStaticPaths() {
+  return MODELS.map((model) => ({
+    params: { modelo: model.slug },
+    props: { slug: model.slug },
+  }));
+}
+
+const { slug } = Astro.props as { slug: string };
+const model = getModelBySlug(slug);
+if (!model) throw new Error(`Modelo no encontrado en el catálogo: ${slug}`);
+
+const title = modelTitle(model);
+const description = modelDescription(model);
+const canonicalPath = modelPath(model);
+---
+
+<BaseLayout title={title} description={description} path={canonicalPath} jsonLd={[modelJsonLd(model)]}>
+  <!-- HTML pre-renderizado (H1, precios, servicios) + isla React para los acordeones. -->
+  <ModelPage slug={slug} client:load />
+</BaseLayout>

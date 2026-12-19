@@ -1,30 +1,24 @@
-# ── Secretos: NUNCA subir claves al repositorio ──────────────────────────
+# Dependencias y artefactos de build
+node_modules/
+dist/
+dist-ssr/
+.astro/
+.vite/
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+
+# Entorno y despliegue
 .env
 .env.*
 !.env.example
-# .env.local SI es secreto y nunca se sube; el único archivo de env que VIAJA
-# en el repo es .env.example, con la clave GENÉRICA de arranque (placeholder):
-# permite que el build de Vercel funcione sin configurar nada. Luego solo
-# reemplaza GROQ_API_KEY en Vercel por tu clave gsk_... real.
-*.pem
-*.key
-.vercel
-.vercel-tmp/
+.vercel/
 
-# ── Datos locales (leads/eventos reales de pruebas) ──────────────────────
-data/*.jsonl
-data/backup-*.jsonl
-
-# ── Basura de Node/SO ────────────────────────────────────────────────────
-node_modules/
+# Logs y archivos del sistema o del editor
+*.log
+npm-debug.log*
+*.local
 .DS_Store
 Thumbs.db
-*.log
-
-# ── NO ignorar: son parte del sitio que Vercel debe desplegar ────────────
-# (si alguna vez agregas reglas generales como "data/" o "*.json",
-#  estas líneas las mantienen visibles en el repositorio/deploy)
-!supabase/
-!datos/
-!sitemap.xml
-!robots.txt
+.idea/
+.vscode/

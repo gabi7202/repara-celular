@@ -1,2 +1,27 @@
-*.patch
-*.bundle
+# Dependencias y artefactos de build
+node_modules/
+dist/
+dist-ssr/
+.astro/
+.vite/
+*.tsbuildinfo
+
+# Entorno y despliegue
+.env
+.env.*
+!.env.example
+.vercel/
+
+# Python (scripts de mantenimiento)
+__pycache__/
+*.py[cod]
+.venv/
+
+# Logs y archivos del sistema o del editor
+*.log
+npm-debug.log*
+*.local
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

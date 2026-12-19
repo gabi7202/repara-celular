@@ -1,13 +1,32 @@
 {
-  "name": "tapatech-sitio",
-  "version": "1.0.0",
+  "name": "reparacel-iphone-modelos",
   "private": true,
-  "description": "TapaTech — reparación de celulares en Tapachula. Sitio estático + funciones serverless (Vercel) + servidor local sin dependencias.",
-  "engines": { "node": "24.x" },
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Landing de reparación de iPhone por modelo para ReparaCel Tapachula",
+  "engines": {
+    "node": ">=22.23.4"
+  },
   "scripts": {
-    "dev": "node server.js",
-    "start": "node server.js",
-    "check": "python3 tools/check.py",
-    "vercel-build": "echo 'Sitio estático + api/ (CommonJS): sin paso de compilación; Vercel solo despliega y enruta.'"
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@astrojs/react": "^7.1.10",
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "^7.5.2",
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.0"
   }
 }

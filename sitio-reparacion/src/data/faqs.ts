@@ -1,0 +1,62 @@
+/**
+ * Preguntas frecuentes visibles en la home. Esta es la única fuente: de aquí
+ * se pintan el acordeón (`FaqSection`) y el JSON-LD `FAQPage` del `<head>`,
+ * para que Google siempre vea exactamente lo mismo que el visitante.
+ */
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+export const FAQS: FaqItem[] = [
+  {
+    question: '¿Los precios publicados son los finales?',
+    answer:
+      'Los precios de la web son orientativos y ya incluyen instalación. Al revisar tu iPhone confirmamos el precio final y cualquier detalle antes de empezar: nunca se realiza un trabajo que no hayas autorizado.',
+  },
+  {
+    question: '¿Por qué sus precios son más económicos que en una plaza?',
+    answer:
+      'Porque no tenemos local en una plaza ni pagamos renta alta: operamos de forma digital y ese gasto fijo no se suma a tu reparación. El ahorro no está en la calidad de la pieza: la opción más económica es la Incell, la más accesible, y también puedes elegir OEM, OLED, OLED Premium u original de equipo según tu modelo, cada una con su precio publicado o a cotizar. Revisamos tu iPhone y te confirmamos el precio final y el tiempo antes de empezar.',
+  },
+  {
+    question: '¿Ofrecen recolección a domicilio?',
+    answer:
+      'Sí, la recolección es opcional si no puedes venir a dejarnos tu equipo. Escríbenos por WhatsApp con tu colonia y modelo para confirmar cobertura y horario disponible antes de agendar.',
+  },
+  {
+    question: '¿También reparan celulares Android?',
+    answer:
+      'Sí. Los celulares Android se cotizan por WhatsApp: escríbenos la marca, el modelo y la falla (pantalla, batería, centro de carga, humedad, etc.) y te compartimos precio, disponibilidad y tiempo estimado. No publicamos tarifas de Android porque varían según el equipo y la pieza.',
+  },
+  {
+    question: '¿Quién responde en WhatsApp?',
+    answer:
+      'Las respuestas en WhatsApp son generadas por un agente de IA para atenderte rápido. Si necesitas un humano, escribe «soporte» en el chat y te canalizamos con una persona del equipo.',
+  },
+  {
+    question: '¿Qué diferencia hay entre las opciones de pantalla?',
+    answer:
+      'La Incell es la opción más accesible y funcional; la OEM ofrece mejor brillo; la OLED y la OLED Premium mejoran la calidad de imagen; la Original de equipo es la pantalla original para modelos compatibles; y en el iPhone 14 Pro hay además una opción de 120 Hz. En la página de tu modelo puedes comparar precios y qué incluye cada una.',
+  },
+  {
+    question: '¿Cuánto tarda la reparación?',
+    answer:
+      'Los servicios con precio publicado tienen un tiempo estimado de 1 a 1.5 horas. Los servicios que se cotizan por WhatsApp —tapa trasera, humedad, problemas de señal, entre otros— dependen del diagnóstico y te confirmamos el tiempo antes de intervenir.',
+  },
+  {
+    question: '¿Mi modelo aparece como «Cotizar por WhatsApp», lo pueden reparar?',
+    answer:
+      'Sí. Los modelos y servicios marcados así se atienden igual: escríbenos con tu modelo y el servicio que necesitas y te compartimos precio, disponibilidad y tiempo estimado.',
+  },
+  {
+    question: '¿Qué hago si mi iPhone se mojó?',
+    answer:
+      'No lo cargues ni lo prendas: la electricidad acelera la corrosión. Escríbenos lo antes posible y tráelo para revisar la placa y los componentes afectados. Después del diagnóstico te decimos con honestidad qué se puede rescatar y cuánto cuesta.',
+  },
+  {
+    question: '¿Necesito hacer cita?',
+    answer:
+      'No es obligatoria. Puedes escribirnos por WhatsApp para confirmar disponibilidad y coordinar tu visita de lunes a domingo de 9:00 a 19:30, o acudir al punto de atención en Tapachula. Te recomendamos confirmar antes de salir.',
+  },
+];

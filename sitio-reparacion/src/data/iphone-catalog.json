@@ -1,0 +1,2735 @@
+{
+  "settings": {
+    "workshopName": "ReparaCel Tapachula",
+    "phoneWhatsapp": "9834066176"
+  },
+  "prices": [
+    {
+      "id": "prc_iphone_iphone11_pantalla-incell",
+      "model": "iPhone 11",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 650,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 11, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 11. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone11_bateria",
+      "model": "iPhone 11",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 700,
+      "batteryVariantPrices": {
+        "original": 700
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 11. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone11_pantalla-oem",
+      "model": "iPhone 11",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 950,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 11. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 11, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone11_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 11",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 11. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 11. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone11_pantalla-original-de-equipo",
+      "model": "iPhone 11",
+      "fault": "Pantalla Original de equipo",
+      "faultSlug": "pantalla-original-de-equipo",
+      "priceMxn": 1300,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de pantalla original de equipo para iPhone 11, con instalación profesional incluida. Selecciona esta opción para consultar el precio final y agendar tu reparación.",
+      "description": "Reemplazo de pantalla original de equipo compatible con iPhone 11. El precio publicado ya incluye instalación y pruebas de funcionamiento.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone11_pantalla-oled-premium",
+      "model": "iPhone 11",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 1800,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 11, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 11, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone11-pro_pantalla-incell",
+      "model": "iPhone 11 Pro",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 650,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 11 Pro, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 11 Pro. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone11-pro_pantalla-oem",
+      "model": "iPhone 11 Pro",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 950,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 11 Pro. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 11 Pro, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone11-pro_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 11 Pro",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 11 Pro. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 11 Pro. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone11-pro_pantalla-original-de-equipo",
+      "model": "iPhone 11 Pro",
+      "fault": "Pantalla Original de equipo",
+      "faultSlug": "pantalla-original-de-equipo",
+      "priceMxn": 1300,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de pantalla original de equipo para iPhone 11 Pro, con instalación profesional incluida. Selecciona esta opción para consultar el precio final y agendar tu reparación.",
+      "description": "Reemplazo de pantalla original de equipo compatible con iPhone 11 Pro. El precio publicado ya incluye instalación y pruebas de funcionamiento.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone11-pro_pantalla-oled-premium",
+      "model": "iPhone 11 Pro",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 1800,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 11 Pro, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 11 Pro, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone11-pro-max_pantalla-incell",
+      "model": "iPhone 11 Pro Max",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 650,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 11 Pro Max, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 11 Pro Max. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone11-pro-max_pantalla-oem",
+      "model": "iPhone 11 Pro Max",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 950,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 11 Pro Max. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 11 Pro Max, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone11-pro-max_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 11 Pro Max",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 11 Pro Max. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 11 Pro Max. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone11-pro-max_pantalla-original-de-equipo",
+      "model": "iPhone 11 Pro Max",
+      "fault": "Pantalla Original de equipo",
+      "faultSlug": "pantalla-original-de-equipo",
+      "priceMxn": 1300,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de pantalla original de equipo para iPhone 11 Pro Max, con instalación profesional incluida. Selecciona esta opción para consultar el precio final y agendar tu reparación.",
+      "description": "Reemplazo de pantalla original de equipo compatible con iPhone 11 Pro Max. El precio publicado ya incluye instalación y pruebas de funcionamiento.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone11-pro-max_pantalla-oled-premium",
+      "model": "iPhone 11 Pro Max",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 1800,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 11 Pro Max, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 11 Pro Max, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12_pantalla-incell",
+      "model": "iPhone 12",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 650,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 12, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 12. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_ip12_carga",
+      "model": "iPhone 12",
+      "fault": "Centro de carga",
+      "faultSlug": "centro-de-carga",
+      "priceMxn": 890,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Sustitución completa de flex Lightning con micrófonos inferiores y prueba de amperaje rápido PD 20W.",
+      "description": null,
+      "includedItems": null
+    },
+    {
+      "id": "prc_iphone_iphone12_bateria",
+      "model": "iPhone 12",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 1000,
+      "batteryVariantPrices": {
+        "original": 1000
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 12. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 12",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 12. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 12. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12_pantalla-oem",
+      "model": "iPhone 12",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1100,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 12. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 12, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12_pantalla-original-de-equipo",
+      "model": "iPhone 12",
+      "fault": "Pantalla Original de equipo",
+      "faultSlug": "pantalla-original-de-equipo",
+      "priceMxn": 1500,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de pantalla original de equipo para iPhone 12, con instalación profesional incluida. Selecciona esta opción para consultar el precio final y agendar tu reparación.",
+      "description": "Reemplazo de pantalla original de equipo compatible con iPhone 12. El precio publicado ya incluye instalación y pruebas de funcionamiento.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12_pantalla-oled-premium",
+      "model": "iPhone 12",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 2000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 12, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 12, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12-pro_pantalla-incell",
+      "model": "iPhone 12 Pro",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 650,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 12 Pro, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 12 Pro. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12-pro_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 12 Pro",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 12 Pro. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 12 Pro. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12-pro_pantalla-oem",
+      "model": "iPhone 12 Pro",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1100,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 12 Pro. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 12 Pro, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12-pro_bateria",
+      "model": "iPhone 12 Pro",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 1200,
+      "batteryVariantPrices": {
+        "original": 1200
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 12 Pro. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12-pro_pantalla-original-de-equipo",
+      "model": "iPhone 12 Pro",
+      "fault": "Pantalla Original de equipo",
+      "faultSlug": "pantalla-original-de-equipo",
+      "priceMxn": 1500,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de pantalla original de equipo para iPhone 12 Pro, con instalación profesional incluida. Selecciona esta opción para consultar el precio final y agendar tu reparación.",
+      "description": "Reemplazo de pantalla original de equipo compatible con iPhone 12 Pro. El precio publicado ya incluye instalación y pruebas de funcionamiento.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12-pro_pantalla-oled-premium",
+      "model": "iPhone 12 Pro",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 2000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 12 Pro, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 12 Pro, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12-pro-max_pantalla-incell",
+      "model": "iPhone 12 Pro Max",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 650,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 12 Pro Max, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 12 Pro Max. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12-pro-max_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 12 Pro Max",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 12 Pro Max. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 12 Pro Max. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12-pro-max_pantalla-oem",
+      "model": "iPhone 12 Pro Max",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1100,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 12 Pro Max. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 12 Pro Max, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12-pro-max_bateria",
+      "model": "iPhone 12 Pro Max",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 1200,
+      "batteryVariantPrices": {
+        "original": 1200
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 12 Pro Max. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12-pro-max_pantalla-original-de-equipo",
+      "model": "iPhone 12 Pro Max",
+      "fault": "Pantalla Original de equipo",
+      "faultSlug": "pantalla-original-de-equipo",
+      "priceMxn": 1500,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de pantalla original de equipo para iPhone 12 Pro Max, con instalación profesional incluida. Selecciona esta opción para consultar el precio final y agendar tu reparación.",
+      "description": "Reemplazo de pantalla original de equipo compatible con iPhone 12 Pro Max. El precio publicado ya incluye instalación y pruebas de funcionamiento.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12-pro-max_pantalla-oled-premium",
+      "model": "iPhone 12 Pro Max",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 2000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 12 Pro Max, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 12 Pro Max, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12-mini_pantalla-incell",
+      "model": "iPhone 12 mini",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 650,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 12 mini, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 12 mini. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12-mini_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 12 mini",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 12 mini. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 12 mini. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12-mini_pantalla-oem",
+      "model": "iPhone 12 mini",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1100,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 12 mini. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 12 mini, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12-mini_pantalla-original-de-equipo",
+      "model": "iPhone 12 mini",
+      "fault": "Pantalla Original de equipo",
+      "faultSlug": "pantalla-original-de-equipo",
+      "priceMxn": 1500,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de pantalla original de equipo para iPhone 12 mini, con instalación profesional incluida. Selecciona esta opción para consultar el precio final y agendar tu reparación.",
+      "description": "Reemplazo de pantalla original de equipo compatible con iPhone 12 mini. El precio publicado ya incluye instalación y pruebas de funcionamiento.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone12-mini_pantalla-oled-premium",
+      "model": "iPhone 12 mini",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 2000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 12 mini, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 12 mini, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13_pantalla-incell",
+      "model": "iPhone 13",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 750,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 13, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 13. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 13",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 13. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 13. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13_pantalla-oem",
+      "model": "iPhone 13",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1050,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 13. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 13, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_ip13_bateria",
+      "model": "iPhone 13",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 1300,
+      "batteryVariantPrices": {
+        "original": 1300,
+        "oem": 1000
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 13. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_ip13_pantalla",
+      "model": "iPhone 13",
+      "fault": "Pantalla OLED",
+      "faultSlug": "pantalla-oled",
+      "priceMxn": 1300,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED para iPhone 13, con instalación profesional incluida. Consulta esta alternativa de imagen para tu variante.",
+      "description": "Reemplazo de pantalla OLED compatible con iPhone 13. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13_pantalla-oled-premium",
+      "model": "iPhone 13",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 1800,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 13, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 13, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13-pro_pantalla-incell",
+      "model": "iPhone 13 Pro",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 850,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 13 Pro, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 13 Pro. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13-pro_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 13 Pro",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 13 Pro. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 13 Pro. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13-pro_pantalla-oem",
+      "model": "iPhone 13 Pro",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1150,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 13 Pro. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 13 Pro, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13-pro_bateria",
+      "model": "iPhone 13 Pro",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 1500,
+      "batteryVariantPrices": {
+        "original": 1500,
+        "oem": 1200
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 13 Pro. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13-pro_pantalla-oled",
+      "model": "iPhone 13 Pro",
+      "fault": "Pantalla OLED",
+      "faultSlug": "pantalla-oled",
+      "priceMxn": 1700,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED para iPhone 13 Pro, con instalación profesional incluida. Consulta esta alternativa de imagen para tu variante.",
+      "description": "Reemplazo de pantalla OLED compatible con iPhone 13 Pro. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13-pro_pantalla-oled-premium",
+      "model": "iPhone 13 Pro",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 2200,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 13 Pro, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 13 Pro, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13-pro-max_pantalla-incell",
+      "model": "iPhone 13 Pro Max",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 850,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 13 Pro Max, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 13 Pro Max. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13-pro-max_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 13 Pro Max",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 13 Pro Max. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 13 Pro Max. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13-pro-max_pantalla-oem",
+      "model": "iPhone 13 Pro Max",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1150,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 13 Pro Max. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 13 Pro Max, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13-pro-max_bateria",
+      "model": "iPhone 13 Pro Max",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 1500,
+      "batteryVariantPrices": {
+        "original": 1500,
+        "oem": 1200
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 13 Pro Max. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13-pro-max_pantalla-oled",
+      "model": "iPhone 13 Pro Max",
+      "fault": "Pantalla OLED",
+      "faultSlug": "pantalla-oled",
+      "priceMxn": 1700,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED para iPhone 13 Pro Max, con instalación profesional incluida. Consulta esta alternativa de imagen para tu variante.",
+      "description": "Reemplazo de pantalla OLED compatible con iPhone 13 Pro Max. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13-pro-max_pantalla-oled-premium",
+      "model": "iPhone 13 Pro Max",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 2200,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 13 Pro Max, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 13 Pro Max, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13-mini_pantalla-incell",
+      "model": "iPhone 13 mini",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 750,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 13 mini, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 13 mini. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13-mini_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 13 mini",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 13 mini. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 13 mini. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13-mini_pantalla-oem",
+      "model": "iPhone 13 mini",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1050,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 13 mini. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 13 mini, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13-mini_pantalla-oled",
+      "model": "iPhone 13 mini",
+      "fault": "Pantalla OLED",
+      "faultSlug": "pantalla-oled",
+      "priceMxn": 1300,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED para iPhone 13 mini, con instalación profesional incluida. Consulta esta alternativa de imagen para tu variante.",
+      "description": "Reemplazo de pantalla OLED compatible con iPhone 13 mini. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone13-mini_pantalla-oled-premium",
+      "model": "iPhone 13 mini",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 1800,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 13 mini, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 13 mini, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14_pantalla-incell",
+      "model": "iPhone 14",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 14, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 14. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 14",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 14. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 14. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14_pantalla-oem",
+      "model": "iPhone 14",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1300,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 14. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 14, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14_bateria",
+      "model": "iPhone 14",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 1800,
+      "batteryVariantPrices": {
+        "original": 1800,
+        "oem": 1800
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 14. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14_pantalla-oled",
+      "model": "iPhone 14",
+      "fault": "Pantalla OLED",
+      "faultSlug": "pantalla-oled",
+      "priceMxn": 2200,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED para iPhone 14, con instalación profesional incluida. Consulta esta alternativa de imagen para tu variante.",
+      "description": "Reemplazo de pantalla OLED compatible con iPhone 14. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14_pantalla-oled-premium",
+      "model": "iPhone 14",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 2700,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 14, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 14, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14-plus_pantalla-incell",
+      "model": "iPhone 14 Plus",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 14 Plus, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 14 Plus. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14-plus_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 14 Plus",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 14 Plus. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 14 Plus. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14-plus_pantalla-oem",
+      "model": "iPhone 14 Plus",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1300,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 14 Plus. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 14 Plus, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14-plus_bateria",
+      "model": "iPhone 14 Plus",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 1800,
+      "batteryVariantPrices": {
+        "original": 1800,
+        "oem": 1800
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 14 Plus. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14-plus_pantalla-oled",
+      "model": "iPhone 14 Plus",
+      "fault": "Pantalla OLED",
+      "faultSlug": "pantalla-oled",
+      "priceMxn": 2500,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED para iPhone 14 Plus, con instalación profesional incluida. Consulta esta alternativa de imagen para tu variante.",
+      "description": "Reemplazo de pantalla OLED compatible con iPhone 14 Plus. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14-plus_pantalla-oled-premium",
+      "model": "iPhone 14 Plus",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 3000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 14 Plus, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 14 Plus, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14-pro_pantalla-incell",
+      "model": "iPhone 14 Pro",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 14 Pro, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 14 Pro. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14-pro_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 14 Pro",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 14 Pro. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 14 Pro. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14-pro_pantalla-oem",
+      "model": "iPhone 14 Pro",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1300,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 14 Pro. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 14 Pro, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14-pro_pantalla-oled",
+      "model": "iPhone 14 Pro",
+      "fault": "Pantalla OLED",
+      "faultSlug": "pantalla-oled",
+      "priceMxn": 2500,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED para iPhone 14 Pro, con instalación profesional incluida. Consulta esta alternativa de imagen para tu variante.",
+      "description": "Reemplazo de pantalla OLED compatible con iPhone 14 Pro. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14-pro_bateria",
+      "model": "iPhone 14 Pro",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 3000,
+      "batteryVariantPrices": {
+        "original": 3000,
+        "oem": 3000
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 14 Pro. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14-pro_pantalla-oled-premium",
+      "model": "iPhone 14 Pro",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 3000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 14 Pro, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 14 Pro, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_ip14p_pantalla",
+      "model": "iPhone 14 Pro",
+      "fault": "Pantalla 120Hz",
+      "faultSlug": "pantalla",
+      "priceMxn": 3490,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Panel LTPO OLED de 120Hz con Dynamic Island calibrada, protección oleofóbica y pruebas completas de brillo exterior.",
+      "description": null,
+      "includedItems": null
+    },
+    {
+      "id": "prc_iphone_iphone14-pro-max_pantalla-incell",
+      "model": "iPhone 14 Pro Max",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 14 Pro Max, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 14 Pro Max. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14-pro-max_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 14 Pro Max",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 14 Pro Max. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 14 Pro Max. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14-pro-max_pantalla-oem",
+      "model": "iPhone 14 Pro Max",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1300,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 14 Pro Max. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 14 Pro Max, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14-pro-max_pantalla-oled",
+      "model": "iPhone 14 Pro Max",
+      "fault": "Pantalla OLED",
+      "faultSlug": "pantalla-oled",
+      "priceMxn": 2500,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED para iPhone 14 Pro Max, con instalación profesional incluida. Consulta esta alternativa de imagen para tu variante.",
+      "description": "Reemplazo de pantalla OLED compatible con iPhone 14 Pro Max. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14-pro-max_bateria",
+      "model": "iPhone 14 Pro Max",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 3000,
+      "batteryVariantPrices": {
+        "original": 3000,
+        "oem": 3000
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 14 Pro Max. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone14-pro-max_pantalla-oled-premium",
+      "model": "iPhone 14 Pro Max",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 3000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 14 Pro Max, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 14 Pro Max, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 15",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 15. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 15. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15_pantalla-incell",
+      "model": "iPhone 15",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 1200,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 15, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 15. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15_pantalla-oem",
+      "model": "iPhone 15",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1500,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 15. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 15, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15_bateria",
+      "model": "iPhone 15",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 1800,
+      "batteryVariantPrices": {
+        "original": 1800,
+        "oem": 1800
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 15. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15_pantalla-oled",
+      "model": "iPhone 15",
+      "fault": "Pantalla OLED",
+      "faultSlug": "pantalla-oled",
+      "priceMxn": 2300,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED para iPhone 15, con instalación profesional incluida. Consulta esta alternativa de imagen para tu variante.",
+      "description": "Reemplazo de pantalla OLED compatible con iPhone 15. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15_pantalla-oled-premium",
+      "model": "iPhone 15",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 2800,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 15, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 15, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15-plus_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 15 Plus",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 15 Plus. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 15 Plus. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15-plus_pantalla-incell",
+      "model": "iPhone 15 Plus",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 1200,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 15 Plus, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 15 Plus. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15-plus_pantalla-oem",
+      "model": "iPhone 15 Plus",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1500,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 15 Plus. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 15 Plus, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15-plus_bateria",
+      "model": "iPhone 15 Plus",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 1800,
+      "batteryVariantPrices": {
+        "original": 1800,
+        "oem": 1800
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 15 Plus. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15-plus_pantalla-oled",
+      "model": "iPhone 15 Plus",
+      "fault": "Pantalla OLED",
+      "faultSlug": "pantalla-oled",
+      "priceMxn": 2300,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED para iPhone 15 Plus, con instalación profesional incluida. Consulta esta alternativa de imagen para tu variante.",
+      "description": "Reemplazo de pantalla OLED compatible con iPhone 15 Plus. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15-plus_pantalla-oled-premium",
+      "model": "iPhone 15 Plus",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 2800,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 15 Plus, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 15 Plus, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15-pro_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 15 Pro",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 15 Pro. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 15 Pro. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15-pro_pantalla-incell",
+      "model": "iPhone 15 Pro",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 1200,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 15 Pro, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 15 Pro. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15-pro_pantalla-oem",
+      "model": "iPhone 15 Pro",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1500,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 15 Pro. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 15 Pro, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15-pro_pantalla-oled",
+      "model": "iPhone 15 Pro",
+      "fault": "Pantalla OLED",
+      "faultSlug": "pantalla-oled",
+      "priceMxn": 2700,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED para iPhone 15 Pro, con instalación profesional incluida. Consulta esta alternativa de imagen para tu variante.",
+      "description": "Reemplazo de pantalla OLED compatible con iPhone 15 Pro. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15-pro_bateria",
+      "model": "iPhone 15 Pro",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 3000,
+      "batteryVariantPrices": {
+        "original": 3000,
+        "oem": 3000
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 15 Pro. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15-pro_pantalla-oled-premium",
+      "model": "iPhone 15 Pro",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 3200,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 15 Pro, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 15 Pro, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15-pro-max_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 15 Pro Max",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 15 Pro Max. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 15 Pro Max. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15-pro-max_pantalla-incell",
+      "model": "iPhone 15 Pro Max",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 1200,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 15 Pro Max, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 15 Pro Max. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15-pro-max_pantalla-oem",
+      "model": "iPhone 15 Pro Max",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1500,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 15 Pro Max. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 15 Pro Max, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15-pro-max_pantalla-oled",
+      "model": "iPhone 15 Pro Max",
+      "fault": "Pantalla OLED",
+      "faultSlug": "pantalla-oled",
+      "priceMxn": 2700,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED para iPhone 15 Pro Max, con instalación profesional incluida. Consulta esta alternativa de imagen para tu variante.",
+      "description": "Reemplazo de pantalla OLED compatible con iPhone 15 Pro Max. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15-pro-max_bateria",
+      "model": "iPhone 15 Pro Max",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 3000,
+      "batteryVariantPrices": {
+        "original": 3000,
+        "oem": 3000
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 15 Pro Max. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone15-pro-max_pantalla-oled-premium",
+      "model": "iPhone 15 Pro Max",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 3200,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 15 Pro Max, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 15 Pro Max, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 16",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 16. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 16. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16_pantalla-incell",
+      "model": "iPhone 16",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 1500,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 16, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 16. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16_bateria",
+      "model": "iPhone 16",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 1800,
+      "batteryVariantPrices": {
+        "original": 1800,
+        "oem": 1800
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 16. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16_pantalla-oem",
+      "model": "iPhone 16",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1800,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 16. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 16, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16_pantalla-oled",
+      "model": "iPhone 16",
+      "fault": "Pantalla OLED",
+      "faultSlug": "pantalla-oled",
+      "priceMxn": 2500,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED para iPhone 16, con instalación profesional incluida. Consulta esta alternativa de imagen para tu variante.",
+      "description": "Reemplazo de pantalla OLED compatible con iPhone 16. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16_pantalla-oled-premium",
+      "model": "iPhone 16",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 3000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 16, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 16, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16-plus_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 16 Plus",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 16 Plus. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 16 Plus. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16-plus_pantalla-incell",
+      "model": "iPhone 16 Plus",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 1500,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 16 Plus, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 16 Plus. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16-plus_bateria",
+      "model": "iPhone 16 Plus",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 1800,
+      "batteryVariantPrices": {
+        "original": 1800,
+        "oem": 1800
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 16 Plus. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16-plus_pantalla-oem",
+      "model": "iPhone 16 Plus",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1800,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 16 Plus. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 16 Plus, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16-plus_pantalla-oled-premium",
+      "model": "iPhone 16 Plus",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 2000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 16 Plus, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 16 Plus, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16-pro_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 16 Pro",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 16 Pro. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 16 Pro. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16-pro_pantalla-incell",
+      "model": "iPhone 16 Pro",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 1500,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 16 Pro, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 16 Pro. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16-pro_bateria",
+      "model": "iPhone 16 Pro",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 1800,
+      "batteryVariantPrices": {
+        "original": 1800,
+        "oem": 1800
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 16 Pro. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16-pro_pantalla-oem",
+      "model": "iPhone 16 Pro",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1800,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 16 Pro. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 16 Pro, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16-pro_pantalla-oled",
+      "model": "iPhone 16 Pro",
+      "fault": "Pantalla OLED",
+      "faultSlug": "pantalla-oled",
+      "priceMxn": 3200,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED para iPhone 16 Pro, con instalación profesional incluida. Consulta esta alternativa de imagen para tu variante.",
+      "description": "Reemplazo de pantalla OLED compatible con iPhone 16 Pro. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16-pro_pantalla-oled-premium",
+      "model": "iPhone 16 Pro",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 3700,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 16 Pro, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 16 Pro, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16-pro-max_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 16 Pro Max",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 16 Pro Max. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 16 Pro Max. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16-pro-max_pantalla-incell",
+      "model": "iPhone 16 Pro Max",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 1500,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 16 Pro Max, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 16 Pro Max. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16-pro-max_bateria",
+      "model": "iPhone 16 Pro Max",
+      "fault": "Batería",
+      "faultSlug": "bateria",
+      "priceMxn": 1800,
+      "batteryVariantPrices": {
+        "original": 1800,
+        "oem": 1800
+      },
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Cambio de batería con instalación profesional incluida. Elige la calidad disponible para tu modelo; el precio mostrado ya incluye instalación.",
+      "description": "Batería para iPhone 16 Pro Max. Selecciona Original u OEM según las opciones disponibles. Precio final con instalación profesional incluida.",
+      "includedItems": [
+        "Batería seleccionada",
+        "Instalación profesional",
+        "Pruebas de funcionamiento"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16-pro-max_pantalla-oem",
+      "model": "iPhone 16 Pro Max",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 1800,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 16 Pro Max. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 16 Pro Max, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16-pro-max_pantalla-oled",
+      "model": "iPhone 16 Pro Max",
+      "fault": "Pantalla OLED",
+      "faultSlug": "pantalla-oled",
+      "priceMxn": 3200,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED para iPhone 16 Pro Max, con instalación profesional incluida. Consulta esta alternativa de imagen para tu variante.",
+      "description": "Reemplazo de pantalla OLED compatible con iPhone 16 Pro Max. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone16-pro-max_pantalla-oled-premium",
+      "model": "iPhone 16 Pro Max",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 3700,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 16 Pro Max, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 16 Pro Max, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone17_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 17",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 17. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 17. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone17_pantalla-incell",
+      "model": "iPhone 17",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 1800,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 17, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 17. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone17_pantalla-oem",
+      "model": "iPhone 17",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 2100,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 17. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 17, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone17_pantalla-oled-premium",
+      "model": "iPhone 17",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 2300,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 17, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 17, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone17-pro_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 17 Pro",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 17 Pro. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 17 Pro. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone17-pro_pantalla-incell",
+      "model": "iPhone 17 Pro",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 1800,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 17 Pro, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 17 Pro. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone17-pro_pantalla-oem",
+      "model": "iPhone 17 Pro",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 2100,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 17 Pro. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 17 Pro, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone17-pro_pantalla-oled",
+      "model": "iPhone 17 Pro",
+      "fault": "Pantalla OLED",
+      "faultSlug": "pantalla-oled",
+      "priceMxn": 3500,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED para iPhone 17 Pro, con instalación profesional incluida. Consulta esta alternativa de imagen para tu variante.",
+      "description": "Reemplazo de pantalla OLED compatible con iPhone 17 Pro. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone17-pro_pantalla-oled-premium",
+      "model": "iPhone 17 Pro",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 4000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 17 Pro, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 17 Pro, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone17-pro-max_reprogramacion-para-quitar-pieza-desconocida",
+      "model": "iPhone 17 Pro Max",
+      "fault": "Reprogramación para quitar pieza desconocida",
+      "faultSlug": "reprogramacion-para-quitar-pieza-desconocida",
+      "priceMxn": 1000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En taller",
+      "summary": "Servicio opcional de reprogramación para retirar el aviso de pieza desconocida en iPhone 17 Pro Max. No es obligatorio para cambiar la pantalla.",
+      "description": "Servicio opcional de reprogramación para quitar el aviso de pieza desconocida en iPhone 17 Pro Max. Antes de realizarlo se verifica la compatibilidad del equipo y de la pieza; el trabajo solo se inicia con tu autorización. Este servicio se contrata por separado y no está incluido en el cambio de pantalla.",
+      "includedItems": [
+        "Revisión de compatibilidad del modelo y la pieza",
+        "Reprogramación con autorización del cliente",
+        "Verificación del aviso después del proceso"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone17-pro-max_pantalla-incell",
+      "model": "iPhone 17 Pro Max",
+      "fault": "Pantalla Incell",
+      "faultSlug": "pantalla-incell",
+      "priceMxn": 1800,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla Incell para iPhone 17 Pro Max, con instalación profesional incluida. Una opción funcional para renovar la pantalla con precio claro.",
+      "description": "Pantalla Incell compatible con iPhone 17 Pro Max. El precio publicado incluye la pieza, instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone17-pro-max_pantalla-oem",
+      "model": "iPhone 17 Pro Max",
+      "fault": "Pantalla OEM",
+      "faultSlug": "pantalla-oem",
+      "priceMxn": 2100,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OEM para iPhone 17 Pro Max. Ofrece mejor brillo que la opción Incell, con instalación profesional incluida.",
+      "description": "Opción OEM para iPhone 17 Pro Max, con un nivel de brillo superior a Incell. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone17-pro-max_pantalla-oled",
+      "model": "iPhone 17 Pro Max",
+      "fault": "Pantalla OLED",
+      "faultSlug": "pantalla-oled",
+      "priceMxn": 3500,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED para iPhone 17 Pro Max, con instalación profesional incluida. Consulta esta alternativa de imagen para tu variante.",
+      "description": "Reemplazo de pantalla OLED compatible con iPhone 17 Pro Max. Incluye instalación profesional y pruebas de imagen y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    },
+    {
+      "id": "prc_iphone_iphone17-pro-max_pantalla-oled-premium",
+      "model": "iPhone 17 Pro Max",
+      "fault": "Pantalla OLED Premium",
+      "faultSlug": "pantalla-oled-premium",
+      "priceMxn": 4000,
+      "batteryVariantPrices": null,
+      "turnaroundMinHours": 1,
+      "turnaroundMaxHours": 1.5,
+      "partAvailability": "En stock",
+      "summary": "Pantalla OLED Premium para iPhone 17 Pro Max, con calidad de imagen similar a la original e instalación profesional incluida.",
+      "description": "Opción OLED Premium para iPhone 17 Pro Max, diseñada para ofrecer una calidad de imagen similar a la original. Incluye instalación profesional y pruebas de imagen, brillo y respuesta táctil.",
+      "includedItems": [
+        "Pantalla seleccionada",
+        "Instalación profesional",
+        "Pruebas de imagen y respuesta táctil"
+      ]
+    }
+  ]
+}
