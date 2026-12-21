@@ -1,10 +1,10 @@
 # ReparaCel Tapachula · Landing de reparación de iPhone por modelo
 
-Sitio estático generado con **Astro** para **ReparaCel Tapachula**, enfocado en reparación de iPhone por modelo. La portada muestra el catálogo («Elige tu modelo») y cada iPhone tiene su propia página pre-renderizada con servicios, opciones, precios publicados y cotización directa por WhatsApp.
+Sitio estático generado con **Astro** para **ReparaCel Tapachula**, enfocado en reparación de celulares en Tapachula. Incluye un catálogo de iPhone por modelo y seis páginas SEO independientes para colonias prioritarias, además de un beneficio GRATIS de recolección y entrega en esas zonas.
 
 - **iPhone primero, Android incluido:** el catálogo con precios es solo de iPhone; los celulares Android (Samsung, Motorola, Xiaomi y otras marcas) se cotizan por WhatsApp para no dejar fuera ese mercado.
 - **WhatsApp:** +52 983 406 6176 (`wa.me/529834066176`). Las respuestas en WhatsApp las genera un agente de IA; si necesitas un humano, escribe «soporte».
-- **Ventaja digital:** sin local en plaza ni renta que encarezca la reparación, con **recolección opcional** si la persona no puede asistir.
+- **Ventaja digital:** sin local en plaza ni renta que encarezca la reparación, con **recolección y entrega GRATIS** en las seis colonias prioritarias publicadas.
 - **Ubicación:** Tapachula, Chiapas · lunes a domingo de 9:00 a 19:30
 
 ## Stack
@@ -23,7 +23,7 @@ Sitio estático generado con **Astro** para **ReparaCel Tapachula**, enfocado en
 ```bash
 npm install        # instalar dependencias
 npm run dev        # servidor de desarrollo (http://localhost:4321)
-npm run build      # generar el sitio estático en dist/ (34 páginas)
+npm run build      # generar el sitio estático en dist/ (41 páginas: 40 indexables y la 404)
 npm run preview    # servir dist/ localmente (http://localhost:4321)
 npm run lint       # verificar tipos de los .tsx/.ts (tsc --noEmit)
 ```
@@ -35,6 +35,8 @@ npm run lint       # verificar tipos de los .tsx/.ts (tsc --noEmit)
 | Ruta | Contenido | JavaScript que hidrata |
 | --- | --- | --- |
 | `/` | Hero + catálogo `#modelos` + Android `#android` + cómo funciona `#como-funciona` + ventaja digital `#digital` (`#recoleccion`) + confianza + preguntas `#preguntas` + contacto `#contacto` | `CatalogSection` (`client:load`) y `FaqSection` (`client:visible`) |
+| `/servicio-recoleccion-cerca-de-ti/` | Índice de las colonias prioritarias y botón para consultar otras |
+| `/reparacion-de-celulares-<colonia>/` | Página SEO estática, única por colonia, con CTA de WhatsApp personalizado |
 | `/reparacion-iphone/` | Directorio con los 31 modelos, servicios y CTA de WhatsApp | Ninguno (HTML estático) |
 | `/reparacion-iphone/<slug>/` | Ficha del modelo con 9 servicios, acordeones, precios/«A cotizar» y CTAs de WhatsApp | `ModelPage` (`client:load`) |
 | Cualquier otra ruta | Página 404 con acceso al catálogo (`noindex, follow`, sin canonical, HTTP 404) | Ninguno |
@@ -70,6 +72,9 @@ scripts/                    Mantenimiento opcional (no se usa en el build)
 src/
   pages/
     index.astro             Home: secciones estáticas + islas CatalogSection y FaqSection
+    servicio-recoleccion-cerca-de-ti/
+      index.astro           Índice local de colonias prioritarias
+    [slug].astro            Una página SEO independiente por colonia
     reparacion-iphone/
       index.astro           Directorio de modelos (CollectionPage + ItemList)
       [modelo].astro        Una página por modelo (getStaticPaths sobre MODELS)
@@ -110,7 +115,7 @@ src/
 - **Servicios por modelo (9):** pantalla, batería, tapa trasera, centro de carga, problemas de señal, daño por humedad, **liberación para usar con otra compañía**, preparación de tarjeta y reprogramación de pieza.
 - No se inventan precios: los servicios sin precio de catálogo muestran «A cotizar» y su panel invita a cotizar por WhatsApp. **Liberación** se cotiza siempre por WhatsApp (no tiene tarifa publicada); su mensaje pide cotizar la liberación para usar con otra compañía.
 - **Android:** no se publican modelos ni precios; la sección `#android`, el buscador del catálogo (si la búsqueda parece de Android) y el directorio invitan a cotizar por WhatsApp con `androidMessage()`. El catálogo fuente solo tiene 4 registros Android (Samsung Galaxy A54 y S23, Motorola Moto G84, Xiaomi Redmi Note 13) y se descartan al extraer, por eso no se muestran tarifas.
-- **Recolección opcional:** se coordina por WhatsApp con `pickupMessage()`; no se promete cobertura ni costo en el sitio.
+- **Recolección y entrega GRATIS:** seis páginas SEO locales iniciales para Los Laureles 2, San José El Edén, Calcáneo Beltrán, Indeco Cebadilla, 16 de Septiembre y Flora Habitacional. En estas zonas el equipo recoge el celular y lo devuelve una vez reparado sin costo de traslado; el día y horario se coordinan por WhatsApp. La publicación no implica que exista una sucursal en cada colonia.
 - **Mensajes de WhatsApp:** `quoteMessage()`, `generalMessage()`, `androidMessage()` y `pickupMessage()` en `src/lib/catalog.ts`.
 - **Agente de IA:** el aviso «Las respuestas en WhatsApp son generadas por un agente de IA. Si necesitas un humano, escribe «soporte».» vive en `WHATSAPP_AI_NOTE` y se muestra en hero, banda Android, FAQ, CTA final, ficha de modelo y footer.
 

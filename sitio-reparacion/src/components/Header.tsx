@@ -9,6 +9,7 @@ import { WhatsAppIcon } from './icons';
 const NAV_LINKS = [
   { href: '/#modelos', label: 'Modelos' },
   { href: '/reparacion-iphone/', label: 'Reparación de iPhone' },
+  { href: '/servicio-recoleccion-cerca-de-ti/', label: 'Recolección por colonia' },
   { href: '/#como-funciona', label: 'Cómo funciona' },
   { href: '/#preguntas', label: 'Preguntas' },
 ];

@@ -8,6 +8,7 @@ import {
   Globe,
   Layers,
   ListChecks,
+  MapPin,
   ScanSearch,
   Smartphone,
   Store,
@@ -23,6 +24,7 @@ import {
   WHATSAPP_AI_NOTE,
   androidMessage,
   generalMessage,
+  otherColonyMessage,
   pickupMessage,
   whatsAppUrl,
 } from '../lib/catalog';
@@ -30,7 +32,7 @@ import {
 const HERO_TRUST = [
   'Precios claros por modelo',
   'Tiempo estimado 1 a 1.5 h',
-  'Recolección opcional',
+  'Recolección y entrega GRATIS',
   'Atención en Tapachula',
 ];
 
@@ -423,8 +425,8 @@ const DIGITAL_PERKS: DigitalPerk[] = [
   },
   {
     Icon: Truck,
-    title: 'Recolección opcional',
-    text: 'Si no puedes venir, coordinamos por WhatsApp la recolección de tu equipo según tu colonia y horario disponible.',
+    title: 'Recolección y entrega GRATIS',
+    text: 'En las colonias prioritarias pasamos por tu celular y, al terminar la reparación, te lo entregamos de vuelta sin costo de traslado. Coordinamos el día y horario por WhatsApp.',
     anchor: 'recoleccion',
   },
 ];
@@ -457,8 +459,9 @@ export function DigitalSection() {
               trasladan a tu bolsillo.
             </p>
             <p className="mt-3 max-w-xl text-[15.5px] leading-relaxed text-slate-600 sm:text-[17px]">
-              Pagas por la pieza que eliges y el trabajo, no por el local. Y si no puedes asistir,
-              la recolección es opcional: la coordinamos por WhatsApp.
+              Pagas por la pieza que eliges y el trabajo, no por el local. Además, en las colonias
+              prioritarias tienes recolección y entrega GRATIS: recogemos tu equipo y te lo devolvemos
+              después de repararlo, con horario coordinado por WhatsApp.
             </p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
               <a
@@ -468,7 +471,7 @@ export function DigitalSection() {
                 className="inline-flex h-[52px] items-center justify-center gap-2.5 rounded-2xl bg-wa px-6 text-[14.5px] font-bold text-white shadow-wa transition-all duration-300 hover:-translate-y-0.5 hover:bg-wa-dark active:translate-y-0 active:scale-[0.98]"
               >
                 <Truck className="h-5 w-5" />
-                Coordinar recolección
+                Agendar recolección y entrega GRATIS
               </a>
               <a
                 href="#modelos"
@@ -484,28 +487,42 @@ export function DigitalSection() {
               <Reveal key={perk.title} delay={index * 90}>
                 <div
                   id={perk.anchor}
-                  className="flex scroll-mt-28 items-start gap-4 rounded-[26px] bg-white p-5 shadow-card ring-1 ring-slate-200/80 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lift hover:ring-brand/20 sm:gap-5 sm:p-6"
+                  className={`flex scroll-mt-28 items-start gap-4 rounded-[26px] p-5 shadow-card ring-1 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lift sm:gap-5 sm:p-6 ${perk.anchor === 'recoleccion' ? 'bg-emerald-50 ring-emerald-200/90 hover:ring-emerald-300' : 'bg-white ring-slate-200/80 hover:ring-brand/20'}`}
                 >
-                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-linear-to-br from-brand to-cyan text-white shadow-[0_14px_28px_-12px_rgba(11,99,246,0.55)]">
+                  <span className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-white ${perk.anchor === 'recoleccion' ? 'bg-emerald-700 shadow-[0_14px_28px_-12px_rgba(4,120,87,0.45)]' : 'bg-linear-to-br from-brand to-cyan shadow-[0_14px_28px_-12px_rgba(11,99,246,0.55)]'}`}>
                     <perk.Icon className="h-[22px] w-[22px]" />
                   </span>
                   <div className="min-w-0">
-                    <h3 className="font-display text-[19px] font-bold tracking-[-0.015em] text-ink sm:text-[21px]">
+                    {perk.anchor === 'recoleccion' && (
+                      <p className="mb-1 text-[10px] font-extrabold uppercase tracking-[0.16em] text-emerald-800">
+                        Beneficio incluido · Sin costo de traslado
+                      </p>
+                    )}
+                    <h3 className={`font-display text-[19px] font-bold tracking-[-0.015em] sm:text-[21px] ${perk.anchor === 'recoleccion' ? 'text-emerald-950' : 'text-ink'}`}>
                       {perk.title}
                     </h3>
                     <p className="mt-1.5 text-[14px] leading-relaxed text-slate-600 sm:text-[14.5px]">
                       {perk.text}
                     </p>
                     {perk.anchor === 'recoleccion' && (
-                      <a
-                        href={whatsAppUrl(pickupMessage())}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="mt-2.5 inline-flex items-center gap-1.5 text-[13.5px] font-bold text-wa-dark underline decoration-wa/40 decoration-2 underline-offset-4 transition hover:text-wa"
-                      >
-                        <WhatsAppIcon className="h-4 w-4" />
-                        Preguntar por mi colonia
-                      </a>
+                      <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+                        <a
+                          href="/servicio-recoleccion-cerca-de-ti/"
+                          className="inline-flex items-center gap-1.5 text-[13.5px] font-bold text-brand underline decoration-brand/30 decoration-2 underline-offset-4 transition hover:text-brand-deep"
+                        >
+                          <MapPin className="h-4 w-4" />
+                          Ver colonias prioritarias
+                        </a>
+                        <a
+                          href={whatsAppUrl(otherColonyMessage())}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 text-[13.5px] font-bold text-wa-dark underline decoration-wa/40 decoration-2 underline-offset-4 transition hover:text-wa"
+                        >
+                          <WhatsAppIcon className="h-4 w-4" />
+                          Mi otra colonia
+                        </a>
+                      </div>
                     )}
                   </div>
                 </div>

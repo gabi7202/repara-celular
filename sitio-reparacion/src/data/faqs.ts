@@ -22,7 +22,7 @@ export const FAQS: FaqItem[] = [
   {
     question: '¿Ofrecen recolección a domicilio?',
     answer:
-      'Sí, la recolección es opcional si no puedes venir a dejarnos tu equipo. Escríbenos por WhatsApp con tu colonia y modelo para confirmar cobertura y horario disponible antes de agendar.',
+      'Sí. En las colonias prioritarias ofrecemos recolección y entrega GRATIS: recogemos tu celular, lo llevamos a reparación y te lo entregamos de vuelta sin costo de traslado. Selecciona tu colonia en la página de reparación por zona y agenda por WhatsApp. El día y horario se coordinan previamente; para otras colonias puedes consultar si el beneficio está disponible.',
   },
   {
     question: '¿También reparan celulares Android?',

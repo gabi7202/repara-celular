@@ -3,6 +3,8 @@
 > ReparaCel Tapachula (ReparaCel) es un taller físico de reparación de celulares en Tapachula de Córdova y Ordóñez, Chiapas, México, especializado en iPhone. Este sitio es su catálogo de reparación de iPhone por modelo: 31 modelos, 9 servicios por equipo, precios orientativos en pesos mexicanos y cotización por WhatsApp. También repara celulares Android, que se cotizan por WhatsApp.
 
 - **Sitio:** https://reparaciondecelulares.vercel.app/
+- **Reparación por colonia:** https://reparaciondecelulares.vercel.app/servicio-recoleccion-cerca-de-ti/
+- **Páginas prioritarias:** Los Laureles 2, San José El Edén, Calcáneo Beltrán, Indeco Cebadilla, 16 de Septiembre y Flora Habitacional.
 - **WhatsApp:** +52 983 406 6176 · https://wa.me/529834066176
 - **Horario:** lunes a domingo, 9:00 a 19:30 h
 - **Ubicación:** Tapachula, Chiapas, México
@@ -69,11 +71,11 @@ Cada ficha muestra 9 servicios. Los importes están en pesos mexicanos (MXN), so
 - **Android (Samsung, Motorola, Xiaomi y más):** no hay modelos, fichas ni precios publicados; se cotiza por WhatsApp. Mensaje: «Hola, quiero cotizar la reparación de mi celular Android en ReparaCel Tapachula. Marca y modelo: ___ Falla: ___».
 - **Otros modelos de iPhone fuera del catálogo:** también se cotizan por WhatsApp indicando modelo y falla; el directorio invita a escribir para precio, disponibilidad y tiempo estimado.
 
-## Recolección opcional
+## Recolección y entrega GRATIS en colonias prioritarias
 
-- Si la persona no puede asistir, la recolección se coordina por WhatsApp. Mensaje: «Hola, quiero coordinar la recolección de mi celular para una reparación en ReparaCel Tapachula.».
-- El sitio no promete cobertura ni costo: colonia, horario y condiciones se confirman en el chat antes de agendar.
-- Es una comodidad opcional, no un requisito para reparar.
+- Si la persona no puede asistir, la recolección se coordina por WhatsApp. Mensaje general: «Hola, quiero agendar el beneficio GRATIS de recolección y entrega de mi celular con ReparaCel Tapachula. Mi colonia: ___. Código postal: ___. Marca y modelo: ___.».
+- En las colonias prioritarias publicadas, la recolección del celular y la entrega de vuelta después de la reparación son GRATIS, sin costo de traslado. El día y horario se coordinan por WhatsApp. Para otras colonias se consulta si el beneficio está disponible.
+- En las páginas locales el nombre de la colonia y el código postal se precargan en el mensaje de WhatsApp. Para otras zonas, la persona puede usar el botón «Mi otra colonia» para consultar si el beneficio también está disponible.
 
 ## Ventaja digital y atención
 

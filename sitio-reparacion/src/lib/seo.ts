@@ -20,13 +20,18 @@ import { formatMxn } from './format';
 
 export const HOME_TITLE = 'Reparación de iPhone en Tapachula | Precios claros · ReparaCel';
 export const HOME_DESCRIPTION =
-  'Reparación de iPhone en Tapachula: elige tu modelo y consulta precios de pantalla, batería, tapa y más. ¿Tienes Android? Cotiza por WhatsApp.';
+  'Reparación de celulares en Tapachula: precios claros para iPhone y cotización Android. Recolección y entrega GRATIS en colonias prioritarias.';
 export const HOME_OG_ALT =
   'Reparación de iPhone en Tapachula: elige tu modelo y cotiza por WhatsApp en ReparaCel. También reparamos Android.';
 
 export const HUB_TITLE = 'Reparación de iPhone por modelo en Tapachula · ReparaCel';
 export const HUB_DESCRIPTION =
   'Elige tu modelo de iPhone y consulta precios de pantalla, batería y más servicios de reparación en Tapachula. Cotiza por WhatsApp en ReparaCel.';
+
+export const PICKUP_TITLE = 'Reparación de celulares por colonia y recolección cerca de ti en Tapachula | ReparaCel';
+export const PICKUP_DESCRIPTION =
+  'Reparación de celulares por colonia en Tapachula. Recolección y entrega GRATIS en Los Laureles 2, San José El Edén, Calcáneo Beltrán, Indeco Cebadilla, 16 de Septiembre y Flora Habitacional.';
+export const PICKUP_PATH = '/servicio-recoleccion-cerca-de-ti/';
 
 export const OG_IMAGE_PATH = '/og-reparacel-tapachula.jpg';
 
@@ -91,7 +96,7 @@ export function localBusinessJsonLd() {
     '@id': BUSINESS_ID,
     name: SITE.name,
     description:
-      'Reparación de iPhone en Tapachula, Chiapas: cambio de pantalla, batería, tapa trasera, centro de carga, humedad, problemas de señal, liberación y preparación de tarjeta. Elige tu modelo y cotiza por WhatsApp. También reparamos celulares Android con cotización por WhatsApp y ofrecemos recolección opcional.',
+      'Reparación de iPhone y Android en Tapachula, Chiapas. Cotización por WhatsApp y beneficio GRATIS de recolección y entrega del equipo en colonias prioritarias participantes.',
     url: `${SITE.url}/`,
     image: absoluteUrl(OG_IMAGE_PATH),
     telephone: BUSINESS_TELEPHONE,
@@ -146,8 +151,8 @@ export function localBusinessJsonLd() {
         '@type': 'Offer',
         itemOffered: {
           '@type': 'Service',
-          name: 'Recolección opcional de equipos para reparación',
-          serviceType: 'Recolección a domicilio',
+          name: 'Recolección y entrega gratuita de celulares para reparación en colonias prioritarias',
+          serviceType: 'Recolección y entrega gratuita de celulares',
           areaServed: 'Tapachula, Chiapas',
         },
       },
@@ -165,6 +170,73 @@ export function faqPageJsonLd() {
       name: faq.question,
       acceptedAnswer: { '@type': 'Answer', text: faq.answer },
     })),
+  };
+}
+
+/** Datos estructurados del índice de servicio local. */
+export function pickupServiceJsonLd() {
+  const pageUrl = absoluteUrl(PICKUP_PATH);
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Service',
+        '@id': `${pageUrl}#recoleccion`,
+        name: 'Servicio de recolección opcional de celulares cerca de ti en Tapachula',
+        serviceType: 'Recolección de celulares para reparación',
+        description:
+          'Recolección y entrega gratuita de celulares reparados en las colonias prioritarias participantes de Tapachula. Día y horario coordinados por WhatsApp.',
+        provider: providerRef(),
+        areaServed: {
+          '@type': 'City',
+          name: 'Tapachula de Córdova y Ordóñez, Chiapas, México',
+        },
+        url: pageUrl,
+      },
+      breadcrumbList([
+        { name: 'Inicio', path: '/' },
+        { name: 'Reparación de celulares por colonia', path: PICKUP_PATH },
+      ]),
+    ],
+  };
+}
+
+/** Título SEO para una landing de colonia. */
+export function areaPageTitle(colony: string): string {
+  return `Reparación de celulares en ${colony}, Tapachula | ReparaCel`;
+}
+
+/** Descripción SEO de colonia con intención de reparación y consulta de recolección. */
+export function areaPageDescription(colony: string, postalCode: string): string {
+  return `Reparación de celulares en ${colony}, Tapachula. Recolección y entrega GRATIS en CP ${postalCode}; cotiza iPhone y Android por WhatsApp.`;
+}
+
+/** Datos estructurados de servicio para una página local de colonia. */
+export function areaServiceJsonLd(colony: string, path: string) {
+  const pageUrl = absoluteUrl(path);
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Service',
+        '@id': `${pageUrl}#reparacion-celulares`,
+        name: `Reparación de celulares en ${colony}, Tapachula`,
+        serviceType: 'Reparación de celulares',
+        description:
+          `Reparación de celulares para residentes de ${colony}, Tapachula, con beneficio GRATIS de recolección y entrega en esta zona prioritaria; el día y horario se coordinan por WhatsApp.`,
+        provider: providerRef(),
+        areaServed: {
+          '@type': 'Place',
+          name: `${colony}, Tapachula de Córdova y Ordóñez, Chiapas, México`,
+        },
+        url: pageUrl,
+      },
+      breadcrumbList([
+        { name: 'Inicio', path: '/' },
+        { name: 'Reparación por colonia', path: PICKUP_PATH },
+        { name: `Reparación de celulares en ${colony}`, path },
+      ]),
+    ],
   };
 }
 

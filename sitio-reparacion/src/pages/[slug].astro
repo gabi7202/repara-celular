@@ -1,0 +1,171 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SERVICE_AREA_NEIGHBORHOODS, serviceAreaPath, type ServiceArea } from '../data/service-areas';
+import { androidMessage, otherColonyMessage, pickupMessageForArea, whatsAppUrl } from '../lib/catalog';
+import {
+  areaPageDescription,
+  areaPageTitle,
+  areaServiceJsonLd,
+  PICKUP_PATH,
+} from '../lib/seo';
+
+export function getStaticPaths() {
+  return SERVICE_AREA_NEIGHBORHOODS.map((area) => ({
+    params: { slug: area.slug },
+    props: { area },
+  }));
+}
+
+const { area } = Astro.props as { area: ServiceArea };
+const path = serviceAreaPath(area);
+const title = areaPageTitle(area.name);
+const description = areaPageDescription(area.name, area.postalCode);
+const otherAreas = SERVICE_AREA_NEIGHBORHOODS.filter((item) => item.slug !== area.slug).slice(0, 6);
+const jsonLd = [areaServiceJsonLd(area.name, path)];
+---
+
+<BaseLayout title={title} description={description} path={path} jsonLd={jsonLd}>
+  <section class="relative overflow-hidden py-16 sm:py-24">
+    <div aria-hidden class="pointer-events-none absolute inset-0 -z-10">
+      <div class="absolute inset-0 bg-grid-soft mask-fade-b opacity-60"></div>
+      <div class="absolute -right-24 top-0 h-80 w-80 rounded-full bg-blue-200/50 blur-3xl"></div>
+      <div class="absolute -left-20 bottom-0 h-72 w-72 rounded-full bg-emerald-200/35 blur-3xl"></div>
+    </div>
+    <div class="mx-auto max-w-[1000px] px-4 sm:px-6 lg:px-8">
+      <p class="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-brand ring-1 ring-blue-200/70 shadow-sm">
+        ReparaCel · Tapachula, Chiapas
+      </p>
+      <h1 class="mt-5 max-w-4xl font-display text-[38px] font-extrabold leading-[1.02] tracking-[-0.04em] text-ink sm:text-[54px]">
+        Reparación de celulares en {area.name}, Tapachula
+      </h1>
+      <p class="mt-5 max-w-3xl text-[16px] leading-relaxed text-slate-600 sm:text-[18px]">
+        ¿Vives en {area.name} y necesitas reparar tu teléfono? En ReparaCel Tapachula puedes
+        consultar la reparación de iPhone y Android y solicitar una cotización por WhatsApp.
+        Esta colonia forma parte de nuestras zonas prioritarias con recolección y entrega GRATIS:
+        pasamos por tu celular y te lo devolvemos cuando esté reparado.
+      </p>
+      <div class="mt-5 flex flex-wrap gap-2 text-[12px] font-semibold text-slate-600">
+        <span class="rounded-full bg-white px-3 py-2 ring-1 ring-slate-200">Colonia: {area.name}</span>
+        <span class="rounded-full bg-white px-3 py-2 ring-1 ring-slate-200">Código postal de referencia: {area.postalCode}</span>
+        <span class="rounded-full bg-white px-3 py-2 ring-1 ring-slate-200">Tapachula, Chiapas</span>
+      </div>
+      <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+        <a href={whatsAppUrl(pickupMessageForArea(area.name, area.postalCode))} target="_blank" rel="noopener noreferrer"
+          class="inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-2xl bg-wa px-6 py-3 text-[14.5px] font-bold text-white shadow-wa transition hover:-translate-y-0.5 hover:bg-wa-dark">
+          Agendar recolección y entrega GRATIS en {area.name}
+        </a>
+        <a href="/reparacion-iphone/"
+          class="inline-flex min-h-[52px] items-center justify-center rounded-2xl bg-white px-6 py-3 text-[14.5px] font-bold text-ink shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:ring-brand/30">
+          Ver reparaciones de iPhone
+        </a>
+        <a href={whatsAppUrl(androidMessage())} target="_blank" rel="noopener noreferrer"
+          class="inline-flex min-h-[52px] items-center justify-center rounded-2xl bg-white px-6 py-3 text-[14.5px] font-bold text-ink shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:ring-brand/30">
+          Cotizar Android
+        </a>
+      </div>
+      <div class="mt-7 max-w-3xl rounded-3xl border border-emerald-200 bg-emerald-50 p-5 sm:p-6">
+        <p class="text-[12px] font-extrabold uppercase tracking-[0.16em] text-emerald-800">
+          Beneficio incluido en {area.name}
+        </p>
+        <h2 class="mt-2 font-display text-[25px] font-extrabold leading-tight text-emerald-950 sm:text-[32px]">
+          Recolección y entrega GRATIS
+        </h2>
+        <p class="mt-2 text-[14px] leading-relaxed text-emerald-900">
+          Recogemos tu celular en {area.name}, lo llevamos a reparación y te lo entregamos de
+          vuelta sin costo de traslado. Solo coordinamos contigo el día y horario por WhatsApp.
+        </p>
+        <a href={whatsAppUrl(pickupMessageForArea(area.name, area.postalCode))} target="_blank" rel="noopener noreferrer"
+          class="mt-4 inline-flex min-h-[48px] items-center justify-center rounded-xl bg-emerald-700 px-5 py-3 text-[14px] font-bold text-white transition hover:bg-emerald-800">
+          Solicitar mi recolección GRATIS
+        </a>
+      </div>
+      <p class="mt-4 max-w-3xl text-[13px] leading-relaxed text-slate-500">
+        Esta página informa sobre el servicio para residentes de {area.name}; no significa que
+        exista un punto de reparación dentro de la colonia. El día y horario de recolección y
+        entrega se coordinan previamente por WhatsApp.
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-white py-14 sm:py-18">
+    <div class="mx-auto max-w-[1000px] px-4 sm:px-6 lg:px-8">
+      <h2 class="font-display text-[28px] font-extrabold tracking-[-0.03em] text-ink sm:text-[36px]">
+        Opciones de reparación para tu celular en {area.name}
+      </h2>
+      <p class="mt-4 max-w-3xl text-[15px] leading-relaxed text-slate-600">
+        Si estás en {area.name}, código postal de referencia {area.postalCode}, puedes consultar
+        por WhatsApp las opciones disponibles para tu marca y modelo. ReparaCel publica un
+        catálogo de servicios y precios orientativos para distintos modelos de iPhone; para
+        Android, la cotización se realiza según el equipo y la falla.
+      </p>
+      <div class="mt-7 grid gap-4 md:grid-cols-2">
+        <article class="rounded-2xl bg-paper p-5 ring-1 ring-slate-200/80">
+          <h3 class="font-display text-[18px] font-bold text-ink">Reparación de iPhone</h3>
+          <p class="mt-2 text-[14px] leading-relaxed text-slate-600">
+            Consulta cambio de pantalla, batería, tapa trasera, centro de carga, fallas de señal
+            y otros servicios según el modelo. Los precios publicados son orientativos y se
+            confirman antes de comenzar.
+          </p>
+          <a href="/reparacion-iphone/" class="mt-3 inline-flex text-[13px] font-bold text-brand underline underline-offset-4">
+            Consultar catálogo de iPhone
+          </a>
+        </article>
+        <article class="rounded-2xl bg-paper p-5 ring-1 ring-slate-200/80">
+          <h3 class="font-display text-[18px] font-bold text-ink">Reparación de Android</h3>
+          <p class="mt-2 text-[14px] leading-relaxed text-slate-600">
+            También puedes consultar por Samsung, Motorola, Xiaomi y otras marcas. Comparte
+            el modelo y la falla para recibir precio, disponibilidad y tiempo estimado.
+          </p>
+          <a href={whatsAppUrl(androidMessage())} target="_blank" rel="noopener noreferrer"
+            class="mt-3 inline-flex text-[13px] font-bold text-wa-dark underline underline-offset-4">
+            Cotizar Android por WhatsApp
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14 sm:py-18">
+    <div class="mx-auto max-w-[1000px] px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-8 rounded-3xl bg-ink p-6 text-white shadow-cta sm:grid-cols-[1fr_auto] sm:items-center sm:p-9">
+        <div>
+          <h2 class="font-display text-[26px] font-extrabold sm:text-[32px]">
+            ¿Necesitas recolección en {area.name}?
+          </h2>
+          <p class="mt-2 max-w-xl text-[14px] leading-relaxed text-slate-300">
+            El beneficio de recolección y entrega es GRATIS en esta zona prioritaria.
+            Envía tu colonia y CP {area.postalCode} para coordinar día y horario.
+          </p>
+        </div>
+        <a href={whatsAppUrl(pickupMessageForArea(area.name, area.postalCode))} target="_blank" rel="noopener noreferrer"
+          class="inline-flex min-h-[50px] items-center justify-center rounded-xl bg-wa px-5 py-3 text-[14px] font-bold text-white transition hover:bg-wa-dark">
+          Solicitar recolección y entrega GRATIS
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white py-12 sm:py-16">
+    <div class="mx-auto max-w-[1000px] px-4 sm:px-6 lg:px-8">
+      <h2 class="font-display text-[25px] font-extrabold tracking-[-0.03em] text-ink sm:text-[32px]">
+        Más colonias de Tapachula
+      </h2>
+      <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {otherAreas.map((other) => (
+          <a href={serviceAreaPath(other)} class="rounded-xl bg-paper p-4 text-[13.5px] font-semibold text-slate-700 ring-1 ring-slate-200/70 hover:ring-brand/30">
+            Reparación de celulares en {other.name}
+          </a>
+        ))}
+      </div>
+      <a href={PICKUP_PATH} class="mt-6 inline-flex text-[13px] font-bold text-brand underline underline-offset-4">
+        Ver todas las colonias prioritarias
+      </a>
+      <div class="mt-5">
+        <a href={whatsAppUrl(otherColonyMessage())} target="_blank" rel="noopener noreferrer"
+          class="inline-flex text-[13px] font-bold text-wa-dark underline underline-offset-4">
+          Mi colonia no aparece en la lista
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

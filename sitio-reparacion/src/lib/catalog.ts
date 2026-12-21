@@ -87,9 +87,19 @@ export function androidMessage(): string {
   return 'Hola, quiero cotizar la reparación de mi celular Android en ReparaCel Tapachula. Marca y modelo: ___ Falla: ___';
 }
 
-/** Mensaje para coordinar la recolección opcional del equipo a domicilio. */
+/** Mensaje general para coordinar recolección opcional. */
 export function pickupMessage(): string {
-  return 'Hola, quiero coordinar la recolección de mi celular para una reparación en ReparaCel Tapachula.';
+  return 'Hola, quiero agendar el beneficio GRATIS de recolección y entrega de mi celular con ReparaCel Tapachula. Mi colonia: ___. Código postal: ___. Marca y modelo: ___. Falla: ___. Día y horario que me convienen: ___. ¿Me confirman disponibilidad y horario para recogerlo y entregarlo de vuelta después de repararlo?';
+}
+
+/** Mensaje personalizado para cada página SEO de colonia. */
+export function pickupMessageForArea(colony: string, postalCode: string): string {
+  return `Hola, vivo en ${colony}, Tapachula (CP ${postalCode}) y quiero solicitar el beneficio GRATIS de recolección y entrega de mi celular con ReparaCel. Marca y modelo: ___. Falla: ___. Día y horario que me convienen: ___. ¿Me confirman el horario disponible para recogerlo y entregarlo de vuelta sin costo?`;
+}
+
+/** Consulta una colonia que no está entre las zonas prioritarias publicadas. */
+export function otherColonyMessage(): string {
+  return 'Hola, mi colonia no aparece entre las zonas prioritarias de ReparaCel Tapachula. Quiero consultar si pueden atenderme y si el beneficio GRATIS de recolección y entrega está disponible en mi zona. Mi colonia: ___. Código postal: ___. Marca y modelo: ___. Falla: ___. ¿Me confirman disponibilidad?';
 }
 
 /**
