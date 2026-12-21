@@ -628,9 +628,10 @@ function reprogrammingPriceForModel(modelName: string): number {
   return generation >= 15 ? 1000 : 500;
 }
 
-/** Tarifas fijas de tapa trasera: Pro Max de las series 11–13 y variantes de las series 14–16. */
+/** Tarifas fijas de tapa trasera para modelos seleccionados de las series 11–16. */
 function rearCoverPriceForModel(modelName: string): number | null {
   if (/^iPhone (11|12|13) Pro Max$/i.test(modelName)) return 1300;
+  if (/^iPhone (11|12|13)(?: Pro)?$/i.test(modelName)) return 1100;
   if (/Pro Max$/i.test(modelName)) return 1700;
   const match = /^iPhone (14|15|16)(?: (Plus|Pro))?$/i.exec(modelName);
   if (!match) return null;

@@ -54,7 +54,7 @@ Cada ficha muestra 10 servicios. Los importes están en pesos mexicanos (MXN), s
 - **Cambio de pantalla:** tarifa publicada en los 26 modelos con precios; desde $650 MXN (Incell) hasta $4,000 MXN según modelo y calidad. Opciones disponibles según el modelo: Incell (la más accesible), OEM (equilibrada), OLED, OLED Premium y Original de equipo. El iPhone 14 Pro tiene además una opción de panel de 120 Hz. No todas las calidades existen para todos los modelos ni todas las pantallas son originales.
 - **Cambio de batería:** tarifa publicada en 19 de los 26 modelos con precios; desde $700 MXN hasta $3,000 MXN. Opciones Original u OEM según el modelo; en los demás modelos se cotiza por WhatsApp.
 - **Centro de carga:** el único precio publicado de este servicio está en el iPhone 12, $890 MXN (sustitución de flex Lightning con micrófonos inferiores y prueba de amperaje rápido PD 20W). En los demás modelos se cotiza por WhatsApp.
-- **Tapa trasera:** $1,300 MXN en iPhone 11, 12 y 13 Pro Max; $1,500 MXN en iPhone 14, 15 y 16; $1,600 MXN en los modelos Plus y Pro de esas generaciones; $1,700 MXN en los Pro Max de iPhone 14 en adelante. Otros modelos se cotizan por WhatsApp.
+- **Tapa trasera:** $1,100 MXN en iPhone 11, 12 y 13, incluidos los modelos Pro; $1,300 MXN en iPhone 11, 12 y 13 Pro Max; $1,500 MXN en iPhone 14, 15 y 16; $1,600 MXN en los modelos Plus y Pro de esas generaciones; $1,700 MXN en los Pro Max de iPhone 14 en adelante. Otros modelos se cotizan por WhatsApp.
 - **Reprogramación de pieza:** $500 MXN en iPhone anteriores al 15 y $1,000 MXN desde iPhone 15 en adelante. El precio está publicado para los 31 modelos. Es un servicio opcional para quitar el aviso de «pieza desconocida»; se contrata por separado y no está incluido en el cambio de pantalla ni de batería.
 - **Siempre a cotizar (sin tarifa publicada):** problemas de señal, daño por humedad, **reparación de tarjeta lógica**, **liberación** y configuración de SIM/eSIM. La tapa trasera tiene precio fijo para iPhone 11, 12 y 13 Pro Max, y para las variantes de iPhone 14, 15 y 16; en los demás modelos se cotiza por WhatsApp. En los cinco modelos sin tarifas generales, los demás servicios se cotizan por WhatsApp; la reprogramación mantiene su precio fijo publicado.
 - **Cotización por WhatsApp:** en las fichas de iPhone, cada servicio permite seleccionar el síntoma más cercano. El mensaje se precarga con modelo, servicio, opción de pieza y situación; el visitante no necesita redactarlo desde cero.
@@ -147,22 +147,22 @@ Todas las fichas incluyen los 10 servicios. Los 31 modelos muestran la reprogram
 
 ### Serie 13
 
-- [iPhone 13](https://reparaciondecelulares.vercel.app/reparacion-iphone/13/) — pantalla desde $750 MXN; batería desde $1,000 MXN.
+- [iPhone 13](https://reparaciondecelulares.vercel.app/reparacion-iphone/13/) — tapa trasera $1,100 MXN; pantalla desde $750 MXN; batería desde $1,000 MXN.
 - [iPhone 13 mini](https://reparaciondecelulares.vercel.app/reparacion-iphone/13-mini/) — pantalla desde $750 MXN; batería a cotizar.
-- [iPhone 13 Pro](https://reparaciondecelulares.vercel.app/reparacion-iphone/13-pro/) — pantalla desde $850 MXN; batería desde $1,200 MXN.
+- [iPhone 13 Pro](https://reparaciondecelulares.vercel.app/reparacion-iphone/13-pro/) — tapa trasera $1,100 MXN; pantalla desde $850 MXN; batería desde $1,200 MXN.
 - [iPhone 13 Pro Max](https://reparaciondecelulares.vercel.app/reparacion-iphone/13-pro-max/) — tapa trasera $1,300 MXN; pantalla desde $850 MXN; batería desde $1,200 MXN.
 
 ### Serie 12
 
-- [iPhone 12](https://reparaciondecelulares.vercel.app/reparacion-iphone/12/) — pantalla desde $650 MXN; batería desde $1,000 MXN; centro de carga $890 MXN.
+- [iPhone 12](https://reparaciondecelulares.vercel.app/reparacion-iphone/12/) — tapa trasera $1,100 MXN; pantalla desde $650 MXN; batería desde $1,000 MXN; centro de carga $890 MXN.
 - [iPhone 12 mini](https://reparaciondecelulares.vercel.app/reparacion-iphone/12-mini/) — pantalla desde $650 MXN; batería a cotizar.
-- [iPhone 12 Pro](https://reparaciondecelulares.vercel.app/reparacion-iphone/12-pro/) — pantalla desde $650 MXN; batería desde $1,200 MXN.
+- [iPhone 12 Pro](https://reparaciondecelulares.vercel.app/reparacion-iphone/12-pro/) — tapa trasera $1,100 MXN; pantalla desde $650 MXN; batería desde $1,200 MXN.
 - [iPhone 12 Pro Max](https://reparaciondecelulares.vercel.app/reparacion-iphone/12-pro-max/) — tapa trasera $1,300 MXN; pantalla desde $650 MXN; batería desde $1,200 MXN.
 
 ### Serie 11
 
-- [iPhone 11](https://reparaciondecelulares.vercel.app/reparacion-iphone/11/) — pantalla desde $650 MXN; batería desde $700 MXN.
-- [iPhone 11 Pro](https://reparaciondecelulares.vercel.app/reparacion-iphone/11-pro/) — pantalla desde $650 MXN; batería a cotizar.
+- [iPhone 11](https://reparaciondecelulares.vercel.app/reparacion-iphone/11/) — tapa trasera $1,100 MXN; pantalla desde $650 MXN; batería desde $700 MXN.
+- [iPhone 11 Pro](https://reparaciondecelulares.vercel.app/reparacion-iphone/11-pro/) — tapa trasera $1,100 MXN; pantalla desde $650 MXN; batería a cotizar.
 - [iPhone 11 Pro Max](https://reparaciondecelulares.vercel.app/reparacion-iphone/11-pro-max/) — tapa trasera $1,300 MXN; pantalla desde $650 MXN; batería a cotizar.
 
 ### Otros

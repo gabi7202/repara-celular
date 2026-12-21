@@ -37,7 +37,7 @@ export const FAQS: FaqItem[] = [
   {
     question: '¿Cuánto cuesta el cambio de tapa trasera?',
     answer:
-      'El cambio de tapa trasera cuesta $1,300 MXN en iPhone 11, 12 y 13 Pro Max; $1,500 MXN en iPhone 14, 15 y 16; $1,600 MXN en los modelos Plus y Pro de esas generaciones; y $1,700 MXN en los Pro Max de iPhone 14 en adelante. Para otros modelos, consúltanos por WhatsApp para confirmar el precio.',
+      'El cambio de tapa trasera cuesta $1,100 MXN en iPhone 11, 12 y 13, incluidos los modelos Pro; $1,300 MXN en iPhone 11, 12 y 13 Pro Max; $1,500 MXN en iPhone 14, 15 y 16; $1,600 MXN en los modelos Plus y Pro de esas generaciones; y $1,700 MXN en los Pro Max de iPhone 14 en adelante. Para otros modelos, consúltanos por WhatsApp para confirmar el precio.',
   },
   {
     question: '¿Cuánto cuesta la reprogramación de pieza?',
