@@ -25,6 +25,11 @@ export const FAQS: FaqItem[] = [
       'Sí. En las colonias prioritarias ofrecemos recolección y entrega GRATIS: recogemos tu celular, lo llevamos a reparación y te lo entregamos de vuelta sin costo de traslado. Selecciona tu colonia en la página de reparación por zona y agenda por WhatsApp. El día y horario se coordinan previamente; para otras colonias puedes consultar si el beneficio está disponible.',
   },
   {
+    question: '¿El diagnóstico técnico tiene costo?',
+    answer:
+      'No todos los servicios requieren un diagnóstico avanzado. En reparaciones de tarjeta lógica, fallas de señal, humedad o algunos casos de liberación, puede ser necesario hacer pruebas técnicas más profundas y, en ocasiones, abrir o desmontar el equipo. Cuando se necesita ese diagnóstico, puede costar entre $250 y $500 MXN, según la complejidad. Siempre te informamos el importe y pedimos tu autorización antes de comenzar. Si autorizas la reparación con ReparaCel, el costo del diagnóstico se descuenta del total.',
+  },
+  {
     question: '¿También reparan celulares Android?',
     answer:
       'Sí. Los celulares Android se cotizan por WhatsApp: escríbenos la marca, el modelo y la falla (pantalla, batería, centro de carga, humedad, etc.) y te compartimos precio, disponibilidad y tiempo estimado. No publicamos tarifas de Android porque varían según el equipo y la pieza.',

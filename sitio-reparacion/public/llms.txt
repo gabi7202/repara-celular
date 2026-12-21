@@ -1,6 +1,6 @@
 # ReparaCel Tapachula
 
-> ReparaCel Tapachula (ReparaCel) es un taller físico de reparación de celulares en Tapachula de Córdova y Ordóñez, Chiapas, México, especializado en iPhone. Este sitio es su catálogo de reparación de iPhone por modelo: 31 modelos, 9 servicios por equipo, precios orientativos en pesos mexicanos y cotización por WhatsApp. También repara celulares Android, que se cotizan por WhatsApp.
+> ReparaCel Tapachula (ReparaCel) es un taller físico de reparación de celulares en Tapachula de Córdova y Ordóñez, Chiapas, México, especializado en iPhone. Este sitio es su catálogo de reparación de iPhone por modelo: 31 modelos, 10 servicios por equipo, precios orientativos en pesos mexicanos y cotización por WhatsApp. También repara celulares Android, que se cotizan por WhatsApp.
 
 - **Sitio:** https://reparaciondecelulares.vercel.app/
 - **Reparación por colonia:** https://reparaciondecelulares.vercel.app/servicio-recoleccion-cerca-de-ti/
@@ -48,14 +48,15 @@ Sitio estático pre-renderizado (Astro) en español para ReparaCel Tapachula. El
 
 ## Servicios, precios y tiempos
 
-Cada ficha muestra 9 servicios. Los importes están en pesos mexicanos (MXN), son orientativos, incluyen instalación y se confirman antes de reparar tras revisar el equipo. Los trabajos con precio publicado tienen un tiempo estimado de 1 a 1.5 horas cuando la pieza está disponible; los servicios a cotizar dependen del diagnóstico. Nada se hace sin autorización.
+Cada ficha muestra 10 servicios. Los importes están en pesos mexicanos (MXN), son orientativos, incluyen instalación y se confirman antes de reparar tras revisar el equipo. Los trabajos con precio publicado tienen un tiempo estimado de 1 a 1.5 horas cuando la pieza está disponible; los servicios a cotizar dependen del diagnóstico. Nada se hace sin autorización.
 
+- **Diagnóstico técnico avanzado:** no todos los servicios lo requieren. En algunos casos de tarjeta lógica, humedad, fallas de señal o liberación, la revisión puede incluir pruebas técnicas y desmontaje del equipo. Cuando se necesita, cuesta entre $250 y $500 MXN según la complejidad; el cliente conoce el importe y autoriza antes de comenzar. Si autoriza la reparación con ReparaCel, el importe del diagnóstico se descuenta del total.
 - **Cambio de pantalla:** tarifa publicada en los 26 modelos con precios; desde $650 MXN (Incell) hasta $4,000 MXN según modelo y calidad. Opciones disponibles según el modelo: Incell (la más accesible), OEM (equilibrada), OLED, OLED Premium y Original de equipo. El iPhone 14 Pro tiene además una opción de panel de 120 Hz. No todas las calidades existen para todos los modelos ni todas las pantallas son originales.
 - **Cambio de batería:** tarifa publicada en 19 de los 26 modelos con precios; desde $700 MXN hasta $3,000 MXN. Opciones Original u OEM según el modelo; en los demás modelos se cotiza por WhatsApp.
 - **Centro de carga:** el único precio publicado de este servicio está en el iPhone 12, $890 MXN (sustitución de flex Lightning con micrófonos inferiores y prueba de amperaje rápido PD 20W). En los demás modelos se cotiza por WhatsApp.
 - **Reprogramación de pieza:** $1,000 MXN en los 26 modelos con precios publicados. Es un servicio opcional para quitar el aviso de «pieza desconocida»; se contrata por separado y no está incluido en el cambio de pantalla.
-- **Siempre a cotizar (sin tarifa publicada):** tapa trasera, problemas de señal, daño por humedad, **liberación** y preparación de tarjeta. En los 5 modelos sin precios publicados, todos los servicios se cotizan por WhatsApp.
-- **Etiquetas de la interfaz:** los servicios sin precio muestran «A cotizar» y el botón «Cotizar por WhatsApp»; los modelos sin tarifas muestran «Este modelo se cotiza por WhatsApp».
+- **Siempre a cotizar (sin tarifa publicada):** tapa trasera, problemas de señal, daño por humedad, **reparación de tarjeta lógica**, **liberación** y configuración de SIM/eSIM. En los 5 modelos sin precios publicados, todos los servicios se cotizan por WhatsApp.
+- **Etiquetas de la interfaz:** los servicios sin precio muestran «A cotizar» o «Diagnóstico previo» según el trabajo; el botón inicia la solicitud de diagnóstico y cotización. Los modelos sin tarifas muestran «Este modelo se cotiza por WhatsApp».
 - **Daño por humedad:** si el iPhone se mojó, no lo cargues ni lo prendas porque la electricidad acelera la corrosión; escríbenos lo antes posible. La revisión y el precio se confirman después del diagnóstico.
 
 ### Liberación (para usar con otra compañía)
@@ -107,7 +108,7 @@ Cada ficha muestra 9 servicios. Los importes están en pesos mexicanos (MXN), so
 
 ## Fichas de modelo (31)
 
-Todas las fichas incluyen los 9 servicios. En los 26 modelos con precios publicados, la reprogramación de pieza cuesta $1,000 MXN; los importes anotados abajo son «desde» y orientativos. En los 5 modelos marcados «solo cotización» no hay precios publicados.
+Todas las fichas incluyen los 10 servicios. En los 26 modelos con precios publicados, la reprogramación de pieza cuesta $1,000 MXN; los importes anotados abajo son «desde» y orientativos. En los 5 modelos marcados «solo cotización» no hay precios publicados.
 
 ### Serie 18
 

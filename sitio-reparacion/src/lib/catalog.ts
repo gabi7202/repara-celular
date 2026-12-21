@@ -4,7 +4,7 @@
  * Los precios provienen de `src/data/iphone-catalog.json`, generado por
  * `scripts/extract-catalog.py` a partir del catálogo del taller. Este módulo
  * agrupa las tarifas por modelo, las convierte en servicios con opciones de
- * calidad y añade los servicios que se cotizan por WhatsApp (tapa trasera,
+ * calidad y añade servicios con cotización por WhatsApp (tapa trasera, tarjeta lógica,
  * señal, humedad, preparación de tarjeta y centro de carga cuando no tiene
  * precio publicado).
  */
@@ -286,6 +286,7 @@ export type ServiceKey =
   | 'carga'
   | 'senal'
   | 'humedad'
+  | 'tarjeta_logica'
   | 'liberacion'
   | 'tarjeta'
   | 'reprogramacion';
@@ -297,6 +298,7 @@ const SERVICE_ORDER: ServiceKey[] = [
   'carga',
   'senal',
   'humedad',
+  'tarjeta_logica',
   'liberacion',
   'tarjeta',
   'reprogramacion',
@@ -380,6 +382,19 @@ const SERVICE_COPY: Record<ServiceKey, ServiceCopy> = {
       'Pruebas de llamadas, datos móviles y Wi-Fi',
     ],
   },
+  tarjeta_logica: {
+    title: 'Reparación de tarjeta lógica',
+    tagline: 'Fallas de encendido, corto o componentes',
+    icon: Cpu,
+    waPhrase: 'reparación de tarjeta lógica',
+    quoteLead:
+      'Si tu iPhone no enciende, se reinicia, presenta un corto, consume batería de forma anormal o dejó de funcionar después de mojarse, el problema puede estar en la tarjeta lógica. No todas las fallas tienen la misma causa: revisamos la alimentación, los circuitos y los componentes para determinar si la reparación es viable y qué trabajo requiere. Por eso el precio se establece después del diagnóstico, no por una tarifa genérica.',
+    quoteBullets: [
+      'Pruebas de encendido, consumo y líneas de alimentación',
+      'Revisión de circuitos y componentes afectados',
+      'Evaluación de reparación electrónica y microsoldadura',
+    ],
+  },
   humedad: {
     title: 'Daño por humedad',
     tagline: 'Limpieza y revisión por líquido',
@@ -401,7 +416,7 @@ const SERVICE_COPY: Record<ServiceKey, ServiceCopy> = {
     icon: Unlock,
     waPhrase: 'liberación para usar con otra compañía',
     quoteLead:
-      '¿Tu iPhone está bloqueado con una compañía y quieres usarlo con otra? Revisamos el modelo, el estado del equipo y la compañía de origen para confirmar si se puede liberar. El precio depende del modelo y de la compañía, por eso te lo cotizamos por WhatsApp antes de empezar.',
+      '¿Quieres usar tu iPhone con otra compañía? Primero verificamos el modelo, el operador de origen y el tipo de bloqueo para saber si existe una vía de liberación compatible. No todos los bloqueos se resuelven de la misma forma y el costo puede variar según el operador y las condiciones del equipo; por eso confirmamos la viabilidad y el precio antes de iniciar.',
     quoteBullets: [
       'Revisión del modelo, IMEI y compañía de origen',
       'Confirmación de disponibilidad antes de cotizar',
@@ -409,8 +424,8 @@ const SERVICE_COPY: Record<ServiceKey, ServiceCopy> = {
     ],
   },
   tarjeta: {
-    title: 'Preparación de tarjeta',
-    tagline: 'SIM o eSIM lista para usar',
+    title: 'Configuración de SIM / eSIM',
+    tagline: 'Tu línea y datos móviles listos',
     icon: SmartphoneNfc,
     waPhrase: 'preparación de tarjeta (SIM o eSIM)',
     quoteLead:
@@ -533,6 +548,7 @@ function serviceKeyForPrice(price: CatalogPrice): ServiceKey | null {
   if (/^pantalla/i.test(fault) || slug.startsWith('pantalla')) return 'pantalla';
   if (/^bater/i.test(fault) || slug === 'bateria') return 'bateria';
   if (slug === 'centro-de-carga' || /centro de carga/i.test(fault)) return 'carga';
+  if (/tarjeta[-_\s]?l[oó]gica|placa[-_\s]?l[oó]gica|microsoldadura/i.test(`${slug} ${fault}`)) return 'tarjeta_logica';
   if (slug.startsWith('reprogramacion') || /reprogramaci/i.test(fault)) return 'reprogramacion';
   return null;
 }

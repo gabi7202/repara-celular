@@ -38,7 +38,7 @@ npm run lint       # verificar tipos de los .tsx/.ts (tsc --noEmit)
 | `/servicio-recoleccion-cerca-de-ti/` | Índice de las colonias prioritarias y botón para consultar otras |
 | `/reparacion-de-celulares-<colonia>/` | Página SEO estática, única por colonia, con CTA de WhatsApp personalizado |
 | `/reparacion-iphone/` | Directorio con los 31 modelos, servicios y CTA de WhatsApp | Ninguno (HTML estático) |
-| `/reparacion-iphone/<slug>/` | Ficha del modelo con 9 servicios, acordeones, precios/«A cotizar» y CTAs de WhatsApp | `ModelPage` (`client:load`) |
+| `/reparacion-iphone/<slug>/` | Ficha del modelo con 10 servicios, acordeones, precios/«A cotizar» y CTAs de WhatsApp | `ModelPage` (`client:load`) |
 | Cualquier otra ruta | Página 404 con acceso al catálogo (`noindex, follow`, sin canonical, HTTP 404) | Ninguno |
 
 ### Cómo funcionan los slugs
@@ -112,8 +112,9 @@ src/
 - El catálogo está en `src/data/iphone-catalog.json` y proviene de `reparacel-tapachula/data/store.json` (proyecto original, **no se modifica**).
 - Solo se incluyen registros de iPhone (se descartan otras marcas) y el JSON conserva únicamente los campos que usa el sitio (tarifas y los ajustes de nombre y WhatsApp).
 - **31 modelos:** 26 con precios publicados y 5 solo con cotización por WhatsApp (iPhone 18 Pro, iPhone 17e, iPhone 16e, iPhone XR y iPhone SE).
-- **Servicios por modelo (9):** pantalla, batería, tapa trasera, centro de carga, problemas de señal, daño por humedad, **liberación para usar con otra compañía**, preparación de tarjeta y reprogramación de pieza.
-- No se inventan precios: los servicios sin precio de catálogo muestran «A cotizar» y su panel invita a cotizar por WhatsApp. **Liberación** se cotiza siempre por WhatsApp (no tiene tarifa publicada); su mensaje pide cotizar la liberación para usar con otra compañía.
+- **Servicios por modelo (10):** pantalla, batería, tapa trasera, centro de carga, problemas de señal, daño por humedad, **reparación de tarjeta lógica**, **liberación para usar con otra compañía**, configuración de SIM/eSIM y reprogramación de pieza.
+- No se inventan precios: los servicios sin precio de catálogo muestran «A cotizar» o «Diagnóstico previo» y explican qué se revisa antes de solicitar una cotización. **Reparación de tarjeta lógica** y **liberación** requieren confirmar la causa o viabilidad antes de establecer el precio.
+- **Diagnóstico técnico avanzado:** no todos los servicios lo requieren. En algunos casos de tarjeta lógica, humedad, fallas de señal o liberación, la revisión puede incluir pruebas técnicas y desmontaje del equipo. Cuando se necesita este diagnóstico, puede costar entre **$250 y $500 MXN**, según complejidad. El cliente conoce el importe y autoriza antes de comenzar; si autoriza la reparación con ReparaCel, el importe del diagnóstico se descuenta del total.
 - **Android:** no se publican modelos ni precios; la sección `#android`, el buscador del catálogo (si la búsqueda parece de Android) y el directorio invitan a cotizar por WhatsApp con `androidMessage()`. El catálogo fuente solo tiene 4 registros Android (Samsung Galaxy A54 y S23, Motorola Moto G84, Xiaomi Redmi Note 13) y se descartan al extraer, por eso no se muestran tarifas.
 - **Recolección y entrega GRATIS:** seis páginas SEO locales iniciales para Los Laureles 2, San José El Edén, Calcáneo Beltrán, Indeco Cebadilla, 16 de Septiembre y Flora Habitacional. En estas zonas el equipo recoge el celular y lo devuelve una vez reparado sin costo de traslado; el día y horario se coordinan por WhatsApp. La publicación no implica que exista una sucursal en cada colonia.
 - **Mensajes de WhatsApp:** `quoteMessage()`, `generalMessage()`, `androidMessage()` y `pickupMessage()` en `src/lib/catalog.ts`.

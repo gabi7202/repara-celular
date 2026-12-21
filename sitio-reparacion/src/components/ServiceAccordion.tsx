@@ -12,6 +12,7 @@ import {
   whatsAppUrl,
   type CatalogModel,
   type ResolvedService,
+  type ServiceKey,
   type ServiceOption,
 } from '../lib/catalog';
 import { cx, formatMxn, normalizeText } from '../lib/format';
@@ -23,6 +24,14 @@ interface ServiceAccordionProps {
   open: boolean;
   onToggle: () => void;
 }
+
+const ADVANCED_DIAGNOSTIC_SERVICES: ServiceKey[] = [
+  'tarjeta_logica',
+  'liberacion',
+  'senal',
+  'humedad',
+  'reprogramacion',
+];
 
 function cheapestOption(options: ServiceOption[]): ServiceOption {
   return options.reduce((best, option) => (option.price < best.price ? option : best), options[0]);
@@ -91,6 +100,7 @@ export function ServiceAccordion({ model, service, open, onToggle }: ServiceAcco
     service.options.find((option) => option.key === selectedKey) ??
     (service.options.length > 0 ? cheapestOption(service.options) : null);
 
+  const requiresAdvancedDiagnostic = ADVANCED_DIAGNOSTIC_SERVICES.includes(service.key);
   const buttonId = `servicio-btn-${service.key}`;
   const panelId = `servicio-panel-${service.key}`;
   const ctaText = selected ? selected.waText : service.waPhrase;
@@ -146,7 +156,7 @@ export function ServiceAccordion({ model, service, open, onToggle }: ServiceAcco
               </span>
             ) : (
               <span className="inline-flex items-center whitespace-nowrap rounded-full bg-emerald-50 px-2.5 py-1 text-[11px] font-bold text-emerald-700 ring-1 ring-emerald-200/80">
-                A cotizar
+                {requiresAdvancedDiagnostic ? 'Diagnóstico previo' : 'A cotizar'}
               </span>
             )}
             <span
@@ -185,6 +195,22 @@ export function ServiceAccordion({ model, service, open, onToggle }: ServiceAcco
                   <p className="text-[14.5px] leading-relaxed text-slate-600">
                     {service.quoteLead}
                   </p>
+                  {requiresAdvancedDiagnostic && (
+                    <div className="mt-4 rounded-2xl border border-amber-200 bg-amber-50 p-4 sm:p-5">
+                      <p className="text-[11px] font-extrabold uppercase tracking-[0.14em] text-amber-800">
+                        ¿Por qué requiere diagnóstico?
+                      </p>
+                      <p className="mt-2 text-[13.5px] leading-relaxed text-amber-950">
+                        El costo real depende del origen de la falla, los componentes afectados y el trabajo necesario. En tarjeta lógica, humedad o fallas de señal, puede ser necesario abrir el iPhone y hacer pruebas técnicas. En una liberación, primero verificamos el modelo, el operador de origen y el tipo de bloqueo para saber si es viable.
+                      </p>
+                      <p className="mt-3 text-[13.5px] leading-relaxed text-amber-950">
+                        <strong>Cuando el caso necesita un diagnóstico técnico avanzado, puede costar de $250 a $500 MXN</strong>, según la complejidad y si requiere desmontaje. Te confirmamos el importe antes y no abrimos el equipo ni iniciamos una revisión con costo sin tu autorización.
+                      </p>
+                      <p className="mt-2 text-[13.5px] font-semibold leading-relaxed text-amber-950">
+                        Si autorizas la reparación con nosotros, el importe pagado por el diagnóstico se descuenta del total de la reparación.
+                      </p>
+                    </div>
+                  )}
                   <div className="mt-4 rounded-2xl bg-paper/80 p-4 ring-1 ring-slate-200/70 sm:p-5">
                     <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-slate-400">
                       Qué revisamos
@@ -297,7 +323,7 @@ export function ServiceAccordion({ model, service, open, onToggle }: ServiceAcco
                   className="inline-flex h-12 w-full items-center justify-center gap-2.5 rounded-2xl bg-wa px-5 text-[14.5px] font-bold text-white shadow-wa transition-all duration-200 hover:bg-wa-dark active:scale-[0.98] sm:w-auto"
                 >
                   <WhatsAppIcon className="h-5 w-5" />
-                  Cotizar por WhatsApp
+                  Solicitar diagnóstico y cotización
                 </a>
                 <p className="text-[12.5px] leading-snug text-slate-500">
                   Se abre WhatsApp con tu <span className="font-semibold text-slate-600">{model.name}</span>{' '}
