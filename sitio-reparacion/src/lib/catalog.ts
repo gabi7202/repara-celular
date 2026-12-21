@@ -114,6 +114,17 @@ export function serviceQuoteMessage(
   symptom: string,
   optionLabel?: string,
 ): string {
+  if (serviceKey === 'liberacion') {
+    return [
+      `Hola, quiero consultar la liberación de mi ${modelName} en ReparaCel Tapachula.`,
+      `Modelo: ${modelName}.`,
+      'El equipo funciona correctamente; solo quiero utilizarlo con otra compañía.',
+      'Compañía de origen o actual: ___.',
+      'Compañía con la que quiero utilizarlo: ___.',
+      'Si necesitan algún dato adicional para comprobar la compatibilidad, indíquenme cuál. Por favor, confirmen si la liberación es viable y su costo antes de iniciar. No autorizaré ningún proceso hasta conocer el precio.',
+    ].join('\n');
+  }
+
   const serviceLabel = optionLabel
     ? `${serviceTitle} (opción consultada: ${optionLabel})`
     : serviceTitle;
@@ -125,14 +136,15 @@ export function serviceQuoteMessage(
     `Situación que presenta: ${symptom}.`,
   ];
 
-  if (serviceKey === 'liberacion') {
-    lines.push('Quiero utilizar el equipo con otra compañía. Si necesitan confirmar el operador de origen o la compañía que deseo utilizar, indíquenme qué dato debo proporcionar.');
+  const requiresAdvancedDiagnostic = ['tarjeta_logica', 'senal', 'humedad'].includes(serviceKey);
+  if (requiresAdvancedDiagnostic) {
+    lines.push(
+      'Por favor, díganme si con estos datos pueden darme una cotización inicial o si el caso requiere diagnóstico especializado.',
+      'Entiendo que, cuando se necesita diagnóstico especializado, puede costar de $250 a $500 MXN según la complejidad. Antes de iniciar, confírmenme si aplica y el importe exacto, y esperen mi autorización. Si acepto la reparación con ReparaCel, el diagnóstico se descuenta íntegramente del total.',
+    );
+  } else {
+    lines.push('Por favor, confírmenme precio, disponibilidad y tiempo estimado antes de iniciar cualquier trabajo. No autorizo servicios adicionales sin conocer su costo.');
   }
-
-  lines.push(
-    'Por favor, díganme si con estos datos pueden darme una cotización inicial o si el caso requiere diagnóstico especializado.',
-    'Entiendo que, cuando se necesita diagnóstico especializado, puede costar de $250 a $500 MXN según la complejidad. Antes de iniciar, confírmenme si aplica y el importe exacto, y esperen mi autorización. Si acepto la reparación con ReparaCel, el diagnóstico se descuenta íntegramente del total.',
-  );
 
   return lines.join('\n');
 }
@@ -466,11 +478,11 @@ const SERVICE_COPY: Record<ServiceKey, ServiceCopy> = {
     icon: Unlock,
     waPhrase: 'liberación para usar con otra compañía',
     quoteLead:
-      '¿Quieres usar tu iPhone con otra compañía? Primero verificamos el modelo, el operador de origen y el tipo de bloqueo para saber si existe una vía de liberación compatible. No todos los bloqueos se resuelven de la misma forma y el costo puede variar según el operador y las condiciones del equipo; por eso confirmamos la viabilidad y el precio antes de iniciar.',
+      'Si tu iPhone funciona correctamente y solo quieres utilizarlo con otra compañía, no necesitas un diagnóstico de tarjeta lógica ni desmontar el equipo. Revisamos el modelo, la compañía de origen y el tipo de bloqueo para confirmar si existe una opción de liberación compatible. Te informamos la viabilidad y el costo antes de iniciar cualquier gestión.',
     quoteBullets: [
-      'Revisión del modelo, IMEI y compañía de origen',
-      'Confirmación de disponibilidad antes de cotizar',
-      'Verificación del equipo al terminar',
+      'Identificación del modelo y operador de origen',
+      'Comprobación de compatibilidad para el cambio de compañía',
+      'Confirmación del precio antes de iniciar la liberación',
     ],
   },
   tarjeta: {
@@ -611,7 +623,36 @@ function turnaroundOf(price: CatalogPrice): string | null {
   return formatHours(price.turnaroundMinHours, price.turnaroundMaxHours);
 }
 
-function buildOptions(key: ServiceKey, rows: CatalogPrice[]): ServiceOption[] {
+function reprogrammingPriceForModel(modelName: string): number {
+  const generation = Number(modelName.match(/^iPhone\s+(\d+)/i)?.[1] ?? 0);
+  return generation >= 15 ? 1000 : 500;
+}
+
+function buildOptions(key: ServiceKey, rows: CatalogPrice[], modelName: string): ServiceOption[] {
+  if (key === 'reprogramacion') {
+    const first = rows[0];
+    return [
+      {
+        key: 'reprogramacion',
+        label: '',
+        tag: '',
+        short: '',
+        price: reprogrammingPriceForModel(modelName),
+        description: first
+          ? detailText(first)
+          : `Servicio opcional para quitar el aviso de pieza desconocida en ${modelName}. Se verifica la compatibilidad del equipo y de la pieza, y solo se realiza con tu autorización. No está incluido en el cambio de pantalla o batería.`,
+        included: first?.includedItems ?? [
+          'Revisión de compatibilidad del modelo y la pieza',
+          'Reprogramación con autorización del cliente',
+          'Verificación del aviso después del proceso',
+        ],
+        waText: SERVICE_COPY[key].waPhrase,
+        arrival: first ? turnaroundOf(first) : null,
+        availability: first?.partAvailability ?? null,
+      },
+    ];
+  }
+
   if (key === 'pantalla') {
     return [...rows]
       .sort((a, b) => {
@@ -700,7 +741,7 @@ function buildOptions(key: ServiceKey, rows: CatalogPrice[]): ServiceOption[] {
 }
 
 /** Construye la lista completa de servicios (con y sin precio) para un modelo. */
-export function buildServices(prices: CatalogPrice[]): ResolvedService[] {
+export function buildServices(prices: CatalogPrice[], modelName: string): ResolvedService[] {
   const grouped = new Map<ServiceKey, CatalogPrice[]>();
   for (const price of prices) {
     const key = serviceKeyForPrice(price);
@@ -713,7 +754,10 @@ export function buildServices(prices: CatalogPrice[]): ResolvedService[] {
   return SERVICE_ORDER.map((key) => {
     const copy = SERVICE_COPY[key];
     const rows = grouped.get(key) ?? [];
-    const options = rows.length > 0 ? buildOptions(key, rows) : [];
+    const options =
+      rows.length > 0 || key === 'reprogramacion'
+        ? buildOptions(key, rows, modelName)
+        : [];
     const first = rows[0];
 
     return {
@@ -768,7 +812,7 @@ function buildModel(seed: ModelSeed): CatalogModel | null {
   if (!image) return null;
 
   const prices = PRICES_BY_MODEL.get(seed.name) ?? [];
-  const services = buildServices(prices);
+  const services = buildServices(prices, seed.name);
   const screen = services.find((service) => service.key === 'pantalla');
   const battery = services.find((service) => service.key === 'bateria');
   const normalized = normalizeText(seed.name);
@@ -848,5 +892,9 @@ export const CATALOG_STATS = {
   minScreen: Math.min(...MODELS.map((model) => model.screenFrom ?? Infinity)),
   minBattery: Math.min(...MODELS.map((model) => model.batteryFrom ?? Infinity)),
   minScreenModel: MODELS.find((model) => model.screenFrom === Math.min(...MODELS.map((m) => m.screenFrom ?? Infinity)))?.name ?? '',
-  totalPublishedPrices: PRICES.length,
+  totalPublishedPrices: MODELS.reduce(
+    (total, model) =>
+      total + model.services.reduce((serviceTotal, service) => serviceTotal + service.options.length, 0),
+    0,
+  ),
 } as const;

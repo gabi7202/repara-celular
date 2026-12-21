@@ -27,10 +27,8 @@ interface ServiceAccordionProps {
 
 const ADVANCED_DIAGNOSTIC_SERVICES: ServiceKey[] = [
   'tarjeta_logica',
-  'liberacion',
   'senal',
   'humedad',
-  'reprogramacion',
 ];
 
 const DEFAULT_SYMPTOM = 'Necesito orientación para identificar la falla';
@@ -72,11 +70,7 @@ const SERVICE_SYMPTOMS: Record<ServiceKey, string[]> = {
     'Se calienta o parece tener un corto',
     'Dejó de funcionar después de mojarse',
   ],
-  liberacion: [
-    'Quiero utilizarlo con otra compañía',
-    'Aparece “SIM no compatible” o bloqueo de operador',
-    'No acepta la SIM de la compañía que quiero utilizar',
-  ],
+  liberacion: [],
   tarjeta: [
     'Quiero configurar una tarjeta SIM',
     'Quiero activar o configurar una eSIM',
@@ -380,36 +374,38 @@ export function ServiceAccordion({ model, service, open, onToggle }: ServiceAcco
                 </div>
               ) : null}
 
-              <div className="mt-5 rounded-2xl bg-paper/80 p-4 ring-1 ring-slate-200/70 sm:p-5">
-                <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-slate-500">
-                  ¿Qué situación describe mejor tu equipo?
-                </p>
-                <p className="mt-1 text-[12.5px] leading-relaxed text-slate-500">
-                  Selecciona una opción. El modelo y el servicio ya están identificados en el mensaje.
-                </p>
-                <div className="mt-3 flex flex-wrap gap-2" role="radiogroup" aria-label="Síntoma o situación del equipo">
-                  {symptomOptions.map((symptom) => {
-                    const checked = selectedSymptom === symptom;
-                    return (
-                      <button
-                        key={symptom}
-                        type="button"
-                        role="radio"
-                        aria-checked={checked}
-                        onClick={() => setSelectedSymptom(symptom)}
-                        className={cx(
-                          'rounded-full border px-3 py-2 text-left text-[12.5px] font-semibold transition',
-                          checked
-                            ? 'border-brand bg-blue-50 text-brand ring-2 ring-brand/15'
-                            : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300',
-                        )}
-                      >
-                        {symptom}
-                      </button>
-                    );
-                  })}
+              {service.key !== 'liberacion' && (
+                <div className="mt-5 rounded-2xl bg-paper/80 p-4 ring-1 ring-slate-200/70 sm:p-5">
+                  <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-slate-500">
+                    ¿Qué situación describe mejor tu equipo?
+                  </p>
+                  <p className="mt-1 text-[12.5px] leading-relaxed text-slate-500">
+                    Selecciona una opción. El modelo y el servicio ya están identificados en el mensaje.
+                  </p>
+                  <div className="mt-3 flex flex-wrap gap-2" role="radiogroup" aria-label="Síntoma o situación del equipo">
+                    {symptomOptions.map((symptom) => {
+                      const checked = selectedSymptom === symptom;
+                      return (
+                        <button
+                          key={symptom}
+                          type="button"
+                          role="radio"
+                          aria-checked={checked}
+                          onClick={() => setSelectedSymptom(symptom)}
+                          className={cx(
+                            'rounded-full border px-3 py-2 text-left text-[12.5px] font-semibold transition',
+                            checked
+                              ? 'border-brand bg-blue-50 text-brand ring-2 ring-brand/15'
+                              : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300',
+                          )}
+                        >
+                          {symptom}
+                        </button>
+                      );
+                    })}
+                  </div>
                 </div>
-              </div>
+              )}
 
               <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <a

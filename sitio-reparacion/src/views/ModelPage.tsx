@@ -234,7 +234,8 @@ export function ModelPage({ slug }: { slug: string }) {
               </p>
               <p className="mt-2 text-[12.5px] leading-relaxed text-slate-600">
                 Siempre te confirmamos el importe y pedimos tu autorización antes de comenzar. Si realizas la reparación
-                con ReparaCel, descontamos íntegramente el diagnóstico del total.
+                con ReparaCel, descontamos íntegramente el diagnóstico del total. La liberación de operador es diferente:
+                solo verificamos compatibilidad y no requiere este diagnóstico técnico.
               </p>
             </div>
 

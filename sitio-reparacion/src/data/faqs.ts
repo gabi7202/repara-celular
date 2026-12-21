@@ -27,7 +27,17 @@ export const FAQS: FaqItem[] = [
   {
     question: '¿El diagnóstico técnico tiene costo?',
     answer:
-      'No todos los servicios requieren un diagnóstico avanzado. En reparaciones de tarjeta lógica, fallas de señal, humedad o algunos casos de liberación, puede ser necesario hacer pruebas técnicas más profundas y, en ocasiones, abrir o desmontar el equipo. Cuando se necesita ese diagnóstico, puede costar entre $250 y $500 MXN, según la complejidad. Siempre te informamos el importe y pedimos tu autorización antes de comenzar. Si autorizas la reparación con ReparaCel, el costo del diagnóstico se descuenta del total.',
+      'No todos los servicios requieren un diagnóstico avanzado. En reparaciones de tarjeta lógica, fallas de señal o humedad, puede ser necesario hacer pruebas técnicas más profundas y, en ocasiones, abrir o desmontar el equipo. Cuando se necesita ese diagnóstico, puede costar entre $250 y $500 MXN, según la complejidad. Siempre te informamos el importe y pedimos tu autorización antes de comenzar. Si autorizas la reparación con ReparaCel, el costo del diagnóstico se descuenta del total. La liberación de operador no está incluida en estos casos: se cotiza comprobando compatibilidad.',
+  },
+  {
+    question: '¿La liberación de operador requiere diagnóstico técnico?',
+    answer:
+      'No. Si tu iPhone funciona correctamente y solo quieres utilizarlo con otra compañía, no hace falta revisar la tarjeta lógica ni desmontar el equipo. Verificamos el modelo, el operador de origen y el tipo de bloqueo para confirmar si la liberación es viable y cuánto cuesta. No iniciamos el proceso sin tu autorización.',
+  },
+  {
+    question: '¿Cuánto cuesta la reprogramación de pieza?',
+    answer:
+      'La reprogramación para quitar el aviso de pieza desconocida cuesta $500 MXN en modelos anteriores al iPhone 15 y $1,000 MXN en iPhone 15 y posteriores. Es un servicio opcional, se contrata por separado y no está incluido en el cambio de pantalla o batería.',
   },
   {
     question: '¿También reparan celulares Android?',
