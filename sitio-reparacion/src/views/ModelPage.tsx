@@ -221,9 +221,22 @@ export function ModelPage({ slug }: { slug: string }) {
               ¿Qué necesita tu <span className="text-brand">{model.name}</span>?
             </h2>
             <p className="mt-2.5 max-w-xl text-[14.5px] leading-relaxed text-slate-600 sm:text-[15.5px]">
-              Toca un servicio para ver opciones, precios y qué incluye. Cuando lo tengas claro,
-              cotiza por WhatsApp con un mensaje ya preparado.
+              Elige el servicio y la situación que más se parezca a lo que le ocurre a tu equipo.
+              WhatsApp recibirá el modelo y los datos seleccionados, sin que tengas que redactar el mensaje.
             </p>
+
+            <div className="mt-4 rounded-2xl border border-blue-100 bg-blue-50/70 p-4 sm:p-5">
+              <p className="text-[13px] font-extrabold text-ink">La cotización puede ser sin costo o requerir diagnóstico</p>
+              <p className="mt-1.5 text-[13px] leading-relaxed text-slate-700">
+                Cuando podemos identificar el trabajo con el modelo y la falla, te damos una cotización inicial sin costo.
+                Si el caso necesita pruebas técnicas o desmontaje, el diagnóstico especializado puede costar de
+                <strong> $250 a $500 MXN</strong>, según la complejidad.
+              </p>
+              <p className="mt-2 text-[12.5px] leading-relaxed text-slate-600">
+                Siempre te confirmamos el importe y pedimos tu autorización antes de comenzar. Si realizas la reparación
+                con ReparaCel, descontamos íntegramente el diagnóstico del total.
+              </p>
+            </div>
 
             <div className="mt-5 space-y-3 sm:mt-6">
               {model.services.map((service) => (
@@ -268,7 +281,7 @@ export function ModelPage({ slug }: { slug: string }) {
                 className="inline-flex h-11 shrink-0 items-center justify-center gap-2 rounded-full bg-ink px-4 text-[13px] font-bold text-white transition hover:bg-ink-soft active:scale-[0.98]"
               >
                 <WhatsAppIcon className="h-4 w-4 text-emerald-300" />
-                Preguntar
+                Cotizar mi revisión
               </a>
             </div>
 

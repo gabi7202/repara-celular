@@ -8,7 +8,7 @@ import {
   TriangleAlert,
 } from 'lucide-react';
 import {
-  quoteMessage,
+  serviceQuoteMessage,
   whatsAppUrl,
   type CatalogModel,
   type ResolvedService,
@@ -32,6 +32,62 @@ const ADVANCED_DIAGNOSTIC_SERVICES: ServiceKey[] = [
   'humedad',
   'reprogramacion',
 ];
+
+const DEFAULT_SYMPTOM = 'Necesito orientación para identificar la falla';
+
+const SERVICE_SYMPTOMS: Record<ServiceKey, string[]> = {
+  pantalla: [
+    'La pantalla está rota o estrellada',
+    'No da imagen, tiene líneas o manchas',
+    'El táctil no responde',
+  ],
+  bateria: [
+    'Se descarga muy rápido',
+    'Se apaga o no retiene la carga',
+    'Se calienta o la batería parece inflada',
+  ],
+  tapa: [
+    'La tapa trasera está rota o estrellada',
+    'Está dañado el cristal de las cámaras',
+    'La tapa está despegada o levantada',
+  ],
+  carga: [
+    'No carga',
+    'Carga de forma intermitente o el cable queda flojo',
+    'Carga muy lento o no reconoce el cable',
+  ],
+  senal: [
+    'Aparece “Sin servicio” o no tengo señal',
+    'No reconoce la SIM o eSIM',
+    'No funcionan los datos móviles, Wi-Fi o Bluetooth',
+  ],
+  humedad: [
+    'Tuvo contacto con agua o algún líquido',
+    'Se apagó después de mojarse',
+    'No enciende o no carga después del contacto con líquido',
+  ],
+  tarjeta_logica: [
+    'No enciende',
+    'Se reinicia o se apaga solo',
+    'Se calienta o parece tener un corto',
+    'Dejó de funcionar después de mojarse',
+  ],
+  liberacion: [
+    'Quiero utilizarlo con otra compañía',
+    'Aparece “SIM no compatible” o bloqueo de operador',
+    'No acepta la SIM de la compañía que quiero utilizar',
+  ],
+  tarjeta: [
+    'Quiero configurar una tarjeta SIM',
+    'Quiero activar o configurar una eSIM',
+    'No reconoce la SIM o no tengo datos móviles',
+  ],
+  reprogramacion: [
+    'Aparece el aviso “Pieza desconocida”',
+    'El aviso apareció después de cambiar la pantalla',
+    'El aviso apareció después de cambiar la batería',
+  ],
+};
 
 function cheapestOption(options: ServiceOption[]): ServiceOption {
   return options.reduce((best, option) => (option.price < best.price ? option : best), options[0]);
@@ -93,6 +149,7 @@ export function ServiceAccordion({ model, service, open, onToggle }: ServiceAcco
     if (service.options.length === 0) return '';
     return cheapestOption(service.options).key;
   });
+  const [selectedSymptom, setSelectedSymptom] = useState<string>(DEFAULT_SYMPTOM);
 
   const Icon = service.icon;
   const hasSelector = service.options.length > 1;
@@ -103,8 +160,16 @@ export function ServiceAccordion({ model, service, open, onToggle }: ServiceAcco
   const requiresAdvancedDiagnostic = ADVANCED_DIAGNOSTIC_SERVICES.includes(service.key);
   const buttonId = `servicio-btn-${service.key}`;
   const panelId = `servicio-panel-${service.key}`;
-  const ctaText = selected ? selected.waText : service.waPhrase;
-  const ctaUrl = whatsAppUrl(quoteMessage(ctaText, model.name));
+  const symptomOptions = [DEFAULT_SYMPTOM, ...SERVICE_SYMPTOMS[service.key]];
+  const ctaUrl = whatsAppUrl(
+    serviceQuoteMessage(
+      service.key,
+      service.title,
+      model.name,
+      selectedSymptom,
+      selected?.label || undefined,
+    ),
+  );
 
   return (
     <div
@@ -315,6 +380,37 @@ export function ServiceAccordion({ model, service, open, onToggle }: ServiceAcco
                 </div>
               ) : null}
 
+              <div className="mt-5 rounded-2xl bg-paper/80 p-4 ring-1 ring-slate-200/70 sm:p-5">
+                <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-slate-500">
+                  ¿Qué situación describe mejor tu equipo?
+                </p>
+                <p className="mt-1 text-[12.5px] leading-relaxed text-slate-500">
+                  Selecciona una opción. El modelo y el servicio ya están identificados en el mensaje.
+                </p>
+                <div className="mt-3 flex flex-wrap gap-2" role="radiogroup" aria-label="Síntoma o situación del equipo">
+                  {symptomOptions.map((symptom) => {
+                    const checked = selectedSymptom === symptom;
+                    return (
+                      <button
+                        key={symptom}
+                        type="button"
+                        role="radio"
+                        aria-checked={checked}
+                        onClick={() => setSelectedSymptom(symptom)}
+                        className={cx(
+                          'rounded-full border px-3 py-2 text-left text-[12.5px] font-semibold transition',
+                          checked
+                            ? 'border-brand bg-blue-50 text-brand ring-2 ring-brand/15'
+                            : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300',
+                        )}
+                      >
+                        {symptom}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
               <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <a
                   href={ctaUrl}
@@ -323,11 +419,10 @@ export function ServiceAccordion({ model, service, open, onToggle }: ServiceAcco
                   className="inline-flex h-12 w-full items-center justify-center gap-2.5 rounded-2xl bg-wa px-5 text-[14.5px] font-bold text-white shadow-wa transition-all duration-200 hover:bg-wa-dark active:scale-[0.98] sm:w-auto"
                 >
                   <WhatsAppIcon className="h-5 w-5" />
-                  Solicitar diagnóstico y cotización
+                  Solicitar cotización
                 </a>
                 <p className="text-[12.5px] leading-snug text-slate-500">
-                  Se abre WhatsApp con tu <span className="font-semibold text-slate-600">{model.name}</span>{' '}
-                  y el mensaje listo para enviar.
+                  WhatsApp se abrirá con tu modelo, servicio, opción de pieza y situación ya cargados.
                 </p>
               </div>
             </div>

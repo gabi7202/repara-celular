@@ -73,18 +73,68 @@ export function whatsAppUrl(message: string): string {
 }
 
 export function quoteMessage(serviceText: string, modelName: string): string {
-  return `Hola, quiero cotizar ${serviceText} para mi ${modelName} en ReparaCel Tapachula.`;
+  return [
+    `Hola, quiero solicitar una cotización para mi ${modelName} en ReparaCel Tapachula.`,
+    `Servicio que necesito: ${serviceText}.`,
+    'Situación: necesito orientación para identificar el origen exacto de la falla.',
+    'Por favor, confírmenme si con esta información basta para una cotización inicial o si hace falta una revisión técnica.',
+    'Entiendo que, cuando se requiere diagnóstico especializado, puede costar de $250 a $500 MXN. Antes de realizarlo, confírmenme el importe y esperen mi autorización. Si acepto la reparación con ReparaCel, el diagnóstico se descuenta del total.',
+  ].join('\n');
 }
 
+/** Mensaje general: el cliente solo debe completar los datos que el sitio no conoce. */
 export function generalMessage(modelName?: string): string {
-  return modelName
-    ? `Hola, quiero cotizar una reparación para mi ${modelName} en ReparaCel Tapachula.`
-    : 'Hola, quiero cotizar una reparación de iPhone en ReparaCel Tapachula.';
+  return [
+    `Hola, quiero solicitar una cotización para ${modelName ? `mi ${modelName}` : 'mi celular'} en ReparaCel Tapachula.`,
+    modelName ? `Modelo: ${modelName}.` : 'Marca y modelo: todavía no los he indicado; puedo compartirlos en este chat.',
+    'Servicio o problema: pantalla, batería, centro de carga, señal, humedad, no enciende, liberación u otro.',
+    'Situación: necesito orientación para identificar qué reparación corresponde.',
+    'Por favor, confírmenme si pueden darme una cotización inicial o si el caso requiere diagnóstico técnico.',
+    'Entiendo que, cuando se necesita diagnóstico especializado, puede costar de $250 a $500 MXN. Me deben confirmar el importe y solicitar mi autorización antes de comenzar; si acepto la reparación con ReparaCel, se descuenta del total.',
+  ].join('\n');
 }
 
 /** Mensaje para cotizar un celular Android (sin precios publicados, solo por WhatsApp). */
 export function androidMessage(): string {
-  return 'Hola, quiero cotizar la reparación de mi celular Android en ReparaCel Tapachula. Marca y modelo: ___ Falla: ___';
+  return [
+    'Hola, quiero solicitar una cotización para mi celular Android en ReparaCel Tapachula.',
+    'Marca y modelo: todavía no los he indicado; puedo compartirlos en este chat.',
+    'Servicio o problema: pantalla, batería, centro de carga, humedad, señal, no enciende u otro.',
+    'Situación: necesito orientación para identificar qué reparación corresponde.',
+    'Por favor, confírmenme si pueden darme una cotización inicial o si hace falta un diagnóstico técnico.',
+    'Entiendo que, cuando se necesita diagnóstico especializado, puede costar de $250 a $500 MXN. Confírmenme el importe y esperen mi autorización antes de comenzar; si acepto la reparación, se descuenta del total.',
+  ].join('\n');
+}
+
+/** Mensaje específico desde cada servicio de la ficha de un modelo. */
+export function serviceQuoteMessage(
+  serviceKey: ServiceKey,
+  serviceTitle: string,
+  modelName: string,
+  symptom: string,
+  optionLabel?: string,
+): string {
+  const serviceLabel = optionLabel
+    ? `${serviceTitle} (opción consultada: ${optionLabel})`
+    : serviceTitle;
+
+  const lines = [
+    `Hola, quiero solicitar una cotización para mi ${modelName} en ReparaCel Tapachula.`,
+    `Modelo: ${modelName}.`,
+    `Servicio: ${serviceLabel}.`,
+    `Situación que presenta: ${symptom}.`,
+  ];
+
+  if (serviceKey === 'liberacion') {
+    lines.push('Quiero utilizar el equipo con otra compañía. Si necesitan confirmar el operador de origen o la compañía que deseo utilizar, indíquenme qué dato debo proporcionar.');
+  }
+
+  lines.push(
+    'Por favor, díganme si con estos datos pueden darme una cotización inicial o si el caso requiere diagnóstico especializado.',
+    'Entiendo que, cuando se necesita diagnóstico especializado, puede costar de $250 a $500 MXN según la complejidad. Antes de iniciar, confírmenme si aplica y el importe exacto, y esperen mi autorización. Si acepto la reparación con ReparaCel, el diagnóstico se descuenta íntegramente del total.',
+  );
+
+  return lines.join('\n');
 }
 
 /** Mensaje general para coordinar recolección opcional. */

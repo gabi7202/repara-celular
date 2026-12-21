@@ -56,7 +56,8 @@ Cada ficha muestra 10 servicios. Los importes están en pesos mexicanos (MXN), s
 - **Centro de carga:** el único precio publicado de este servicio está en el iPhone 12, $890 MXN (sustitución de flex Lightning con micrófonos inferiores y prueba de amperaje rápido PD 20W). En los demás modelos se cotiza por WhatsApp.
 - **Reprogramación de pieza:** $1,000 MXN en los 26 modelos con precios publicados. Es un servicio opcional para quitar el aviso de «pieza desconocida»; se contrata por separado y no está incluido en el cambio de pantalla.
 - **Siempre a cotizar (sin tarifa publicada):** tapa trasera, problemas de señal, daño por humedad, **reparación de tarjeta lógica**, **liberación** y configuración de SIM/eSIM. En los 5 modelos sin precios publicados, todos los servicios se cotizan por WhatsApp.
-- **Etiquetas de la interfaz:** los servicios sin precio muestran «A cotizar» o «Diagnóstico previo» según el trabajo; el botón inicia la solicitud de diagnóstico y cotización. Los modelos sin tarifas muestran «Este modelo se cotiza por WhatsApp».
+- **Cotización por WhatsApp:** en las fichas de iPhone, cada servicio permite seleccionar el síntoma más cercano. El mensaje se precarga con modelo, servicio, opción de pieza y situación; el visitante no necesita redactarlo desde cero.
+- **Etiquetas de la interfaz:** los servicios sin precio muestran «A cotizar» o «Diagnóstico previo» según el trabajo; el botón inicia la solicitud de cotización con contexto. Los modelos sin tarifas muestran «Este modelo se cotiza por WhatsApp».
 - **Daño por humedad:** si el iPhone se mojó, no lo cargues ni lo prendas porque la electricidad acelera la corrosión; escríbenos lo antes posible. La revisión y el precio se confirman después del diagnóstico.
 
 ### Liberación (para usar con otra compañía)
