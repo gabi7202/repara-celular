@@ -628,7 +628,41 @@ function reprogrammingPriceForModel(modelName: string): number {
   return generation >= 15 ? 1000 : 500;
 }
 
+/** Precio fijo de tapa trasera para series 14, 15 y 16. Pro Max tiene prioridad. */
+function rearCoverPriceForModel(modelName: string): number | null {
+  if (/Pro Max$/i.test(modelName)) return 1700;
+  const match = /^iPhone (14|15|16)(?: (Plus|Pro))?$/i.exec(modelName);
+  if (!match) return null;
+  return match[2] ? 1600 : 1500;
+}
+
 function buildOptions(key: ServiceKey, rows: CatalogPrice[], modelName: string): ServiceOption[] {
+  if (key === 'tapa') {
+    const price = rearCoverPriceForModel(modelName);
+    if (price == null) return [];
+    const first = rows[0];
+    return [
+      {
+        key: 'tapa',
+        label: '',
+        tag: '',
+        short: '',
+        price,
+        description: first
+          ? detailText(first)
+          : `Cambio de tapa trasera para ${modelName}. Se revisa el estado de la carcasa, el cristal de cámara y el marco; incluye ajuste y prueba de cámaras al terminar.`,
+        included: first?.includedItems ?? [
+          'Revisión de tapa, cristal de cámara y marco',
+          'Reemplazo de tapa trasera',
+          'Prueba de cámaras y ajuste al terminar',
+        ],
+        waText: SERVICE_COPY[key].waPhrase,
+        arrival: first ? turnaroundOf(first) : null,
+        availability: first?.partAvailability ?? null,
+      },
+    ];
+  }
+
   if (key === 'reprogramacion') {
     const first = rows[0];
     return [
@@ -755,7 +789,7 @@ export function buildServices(prices: CatalogPrice[], modelName: string): Resolv
     const copy = SERVICE_COPY[key];
     const rows = grouped.get(key) ?? [];
     const options =
-      rows.length > 0 || key === 'reprogramacion'
+      rows.length > 0 || key === 'reprogramacion' || key === 'tapa'
         ? buildOptions(key, rows, modelName)
         : [];
     const first = rows[0];
@@ -792,6 +826,7 @@ export interface CatalogModel {
   services: ResolvedService[];
   screenFrom: number | null;
   batteryFrom: number | null;
+  tapaFrom: number | null;
   pricedCount: number;
   hasPublishedPrices: boolean;
 }
@@ -815,6 +850,7 @@ function buildModel(seed: ModelSeed): CatalogModel | null {
   const services = buildServices(prices, seed.name);
   const screen = services.find((service) => service.key === 'pantalla');
   const battery = services.find((service) => service.key === 'bateria');
+  const tapa = services.find((service) => service.key === 'tapa');
   const normalized = normalizeText(seed.name);
 
   return {
@@ -827,6 +863,7 @@ function buildModel(seed: ModelSeed): CatalogModel | null {
     services,
     screenFrom: screen?.priceFrom ?? null,
     batteryFrom: battery?.priceFrom ?? null,
+    tapaFrom: tapa?.priceFrom ?? null,
     pricedCount: services.filter((service) => service.priceFrom != null).length,
     hasPublishedPrices: services.some((service) => service.priceFrom != null),
   };

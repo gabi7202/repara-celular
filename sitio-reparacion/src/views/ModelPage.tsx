@@ -6,6 +6,7 @@ import {
   Bot,
   ChevronRight,
   Info,
+  Layers,
   ScanSearch,
   Smartphone,
   Store,
@@ -146,6 +147,22 @@ export function ModelPage({ slug }: { slug: string }) {
                           </span>
                           <span className="font-display text-[17px] font-extrabold tracking-tight text-ink">
                             {formatMxn(model.batteryFrom)}
+                          </span>
+                        </span>
+                      </div>
+                    )}
+                    {model.tapaFrom != null && (
+                      <div className="flex items-center justify-between gap-3 border-t border-slate-200/70 px-4 py-3 lg:py-2.5">
+                        <span className="flex items-center gap-2.5 text-[13.5px] font-semibold text-slate-600">
+                          <Layers className="h-4 w-4 text-brand" />
+                          Tapa trasera
+                        </span>
+                        <span className="whitespace-nowrap text-right">
+                          <span className="text-[11.5px] font-semibold text-slate-400">
+                            precio{' '}
+                          </span>
+                          <span className="font-display text-[17px] font-extrabold tracking-tight text-ink">
+                            {formatMxn(model.tapaFrom)}
                           </span>
                         </span>
                       </div>

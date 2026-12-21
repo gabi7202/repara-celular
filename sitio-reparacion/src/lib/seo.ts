@@ -40,11 +40,15 @@ export function modelTitle(model: CatalogModel): string {
 }
 
 export function modelDescription(model: CatalogModel): string {
+  const tapaText = model.tapaFrom != null
+    ? `, tapa trasera a ${formatMxn(model.tapaFrom)}`
+    : ', tapa trasera a cotizar';
+
   return model.screenFrom != null
-    ? `Reparación de ${model.name} en Tapachula: pantalla desde ${formatMxn(model.screenFrom)}${
+    ? `Reparación de ${model.name} en Tapachula: pantalla desde ${formatMxn(model.screenFrom)}${ 
         model.batteryFrom != null ? `, batería desde ${formatMxn(model.batteryFrom)}` : ''
-      }, tapa trasera, humedad, señal y más. Cotiza por WhatsApp en ReparaCel.`
-    : `Reparación de ${model.name} en Tapachula: pantalla, batería, tapa trasera, humedad, problemas de señal y más. Cotiza por WhatsApp en ReparaCel.`;
+      }${tapaText}, humedad, señal y más. Cotiza por WhatsApp en ReparaCel.`
+    : `Reparación de ${model.name} en Tapachula: pantalla, batería${tapaText}, humedad, problemas de señal y más. Cotiza por WhatsApp en ReparaCel.`;
 }
 
 /** URL absoluta a partir de una ruta interna ("/reparacion-iphone/14-pro/"). */

@@ -207,7 +207,7 @@ export function ServiceAccordion({ model, service, open, onToggle }: ServiceAcco
             {service.priceFrom != null ? (
               <span className="flex flex-col items-end">
                 <span className="text-[9.5px] font-bold uppercase tracking-[0.14em] text-slate-400 sm:text-[10px]">
-                  {service.key === 'reprogramacion' ? 'Precio' : 'Desde'}
+                  {service.key === 'reprogramacion' || service.key === 'tapa' ? 'Precio' : 'Desde'}
                 </span>
                 <span className="font-display text-[17px] font-extrabold leading-none tracking-tight text-ink sm:text-[21px]">
                   {formatMxn(service.priceFrom)}

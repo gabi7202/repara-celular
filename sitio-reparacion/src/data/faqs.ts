@@ -35,6 +35,11 @@ export const FAQS: FaqItem[] = [
       'No. Si tu iPhone funciona correctamente y solo quieres utilizarlo con otra compañía, no hace falta revisar la tarjeta lógica ni desmontar el equipo. Verificamos el modelo, el operador de origen y el tipo de bloqueo para confirmar si la liberación es viable y cuánto cuesta. No iniciamos el proceso sin tu autorización.',
   },
   {
+    question: '¿Cuánto cuesta el cambio de tapa trasera?',
+    answer:
+      'El cambio de tapa trasera cuesta $1,500 MXN en iPhone 14, 15 y 16; $1,600 MXN en los modelos Plus y Pro de esas generaciones; y $1,700 MXN en cualquier modelo Pro Max. Para otros modelos, consúltanos por WhatsApp para confirmar el precio.',
+  },
+  {
     question: '¿Cuánto cuesta la reprogramación de pieza?',
     answer:
       'La reprogramación para quitar el aviso de pieza desconocida cuesta $500 MXN en modelos anteriores al iPhone 15 y $1,000 MXN en iPhone 15 y posteriores. Es un servicio opcional, se contrata por separado y no está incluido en el cambio de pantalla o batería.',
