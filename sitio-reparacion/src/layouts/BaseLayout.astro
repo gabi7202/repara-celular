@@ -170,7 +170,7 @@ const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\
 
         if (routeModel && routePath.startsWith('/reparacion-iphone/')) {
           if (!intent || intent.path !== routePath || intent.stage === 'contact_opened') {
-            intent = { model: routeModel, service: '', option: '', path: routePath, updatedAt: Date.now(), stage: 'model', optedIn: false, dismissed: false, dueAt: 0, notified: false };
+            intent = { model: routeModel, service: '', option: '', path: routePath, updatedAt: Date.now(), stage: 'model', optedIn: ('Notification' in window && Notification.permission === 'granted'), dismissed: false, dueAt: 0, notified: false };
             write(intent);
           } else {
             intent.model = routeModel;
@@ -200,7 +200,7 @@ const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\
           const wait = Math.max(0, current.dueAt - Date.now());
           window.setTimeout(() => {
             const latest = read();
-            if (!latest?.optedIn || latest.notified || latest.stage === 'contact_opened' || Notification.permission !== 'granted') return;
+            if (!latest?.optedIn || latest.notified || latest.stage === 'contact_opened' || latest.dueAt > Date.now() || Notification.permission !== 'granted') return;
             try {
               const note = new Notification('ReparaCel · Tu cotización sigue aquí', {
                 body: [latest.model, latest.service].filter(Boolean).join(' · ') + '. Puedes retomar tu consulta cuando quieras.',
@@ -221,8 +221,10 @@ const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\
           const serviceButton = target.closest('[data-intent-service]');
           if (serviceButton && routeModel) {
             const service = serviceButton.getAttribute('data-intent-service') || '';
-            updateIntent({ model: routeModel, service, option: '', path: routePath, stage: 'service', dismissed: false });
-            if (!intent.optedIn) window.setTimeout(showPrompt, 9000);
+            const dueAt = intent?.optedIn ? Date.now() + 30 * 60 * 1000 : 0;
+            updateIntent({ model: routeModel, service, option: '', path: routePath, stage: 'service', dismissed: false, notified: false, dueAt });
+            if (dueAt) scheduleReminder();
+            else window.setTimeout(showPrompt, 9000);
           }
 
           const optionButton = target.closest('[data-intent-option]');
