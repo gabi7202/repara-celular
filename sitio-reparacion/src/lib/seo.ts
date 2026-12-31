@@ -18,11 +18,11 @@ import { formatMxn } from './format';
 /* Textos SEO                                                                 */
 /* -------------------------------------------------------------------------- */
 
-export const HOME_TITLE = 'Reparación de iPhone en Tapachula | Precios claros · ReparaCel';
+export const HOME_TITLE = 'Reparación de celulares en Tapachula a tu ubicación | ReparaCel';
 export const HOME_DESCRIPTION =
-  'Reparación de celulares en Tapachula: precios claros, recolección GRATIS en colonias y hoteles para visitantes. Pagas al recibir.';
+  'Reparación de celulares en Tapachula con atención coordinada, recogida en colonias participantes y hoteles para visitantes. Cotiza por WhatsApp.';
 export const HOME_OG_ALT =
-  'Reparación de iPhone en Tapachula: elige tu modelo y cotiza por WhatsApp en ReparaCel. También reparamos Android.';
+  'ReparaCel coordina la reparación de iPhone y Android en Tapachula: consulta opciones, precio y recogida desde tu ubicación.';
 
 export const HUB_TITLE = 'Reparación de iPhone por modelo en Tapachula · ReparaCel';
 export const HUB_DESCRIPTION =
