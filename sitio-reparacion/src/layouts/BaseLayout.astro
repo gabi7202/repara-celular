@@ -198,17 +198,23 @@ const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\
           const current = read();
           if (!current?.optedIn || current.notified || !current.dueAt || Notification.permission !== 'granted') return;
           const wait = Math.max(0, current.dueAt - Date.now());
-          window.setTimeout(() => {
+          window.setTimeout(async () => {
             const latest = read();
             if (!latest?.optedIn || latest.notified || latest.stage === 'contact_opened' || latest.dueAt > Date.now() || Notification.permission !== 'granted') return;
             try {
-              const note = new Notification('ReparaCel · Tu cotización sigue aquí', {
-                body: [latest.model, latest.service].filter(Boolean).join(' · ') + '. Puedes retomar tu consulta cuando quieras.',
+              const options = {
+                body: [latest.model, latest.service, latest.option].filter(Boolean).join(' · ') + '. Puedes retomar tu consulta cuando quieras.',
                 icon: '/logo-reparacel.png',
                 tag: 'reparacel-cotizacion',
                 data: { url: latest.path || '/' }
-              });
-              note.onclick = () => { window.focus(); window.location.href = latest.path || '/'; note.close(); };
+              };
+              if ('serviceWorker' in navigator) {
+                const registration = await navigator.serviceWorker.register('/notifications-sw.js', { scope: '/notifications/' });
+                await registration.showNotification('ReparaCel · Tu cotización sigue aquí', options);
+              } else {
+                const note = new Notification('ReparaCel · Tu cotización sigue aquí', options);
+                note.onclick = () => { window.focus(); window.location.href = latest.path || '/'; note.close(); };
+              }
               write({ ...latest, notified: true, dueAt: 0 });
             } catch { /* El navegador puede bloquear notificaciones aunque exista permiso. */ }
           }, wait);
