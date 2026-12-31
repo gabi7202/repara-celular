@@ -14,7 +14,7 @@ Sitio estático generado con **Astro** para **ReparaCel Tapachula**, enfocado en
 - [Tailwind CSS v4](https://tailwindcss.com/) mediante `@tailwindcss/vite` (configuración por CSS en `src/index.css`)
 - `lucide-react` para iconografía
 - [`@astrojs/sitemap`](https://docs.astro.build/en/guides/integrations-guide/sitemap/) para `sitemap-index.xml` y `sitemap-0.xml`
-- Navegación multipágina con enlaces nativos `<a href>`; sin router SPA ni JavaScript global de React
+- Navegación multipágina con enlaces nativos `<a href>`; microtransiciones CSS y recordatorio contextual local con permiso explícito del navegador
 - Fuentes: Bricolage Grotesque (títulos) y Plus Jakarta Sans (texto) vía Google Fonts
 - **Node.js:** `>=22.23.4` (probado con Node 24; ver `.nvmrc`)
 
@@ -66,6 +66,7 @@ public/
   robots.txt                Allow total + Sitemap: /sitemap-index.xml
   llms.txt                  Resumen para asistentes de IA: identidad, rutas, catálogo, precios y guía
   sw.js                     Limpieza del service worker de la web anterior (TapaTech)
+  notifications-sw.js       Notificaciones locales consentidas; alcance /notifications/
 scripts/                    Mantenimiento opcional (no se usa en el build)
   extract-catalog.py        Regenera src/data/iphone-catalog.json desde el proyecto original
   prepare-assets.py         Recorta y optimiza imágenes de modelos, hero y logo
