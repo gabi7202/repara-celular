@@ -16,6 +16,7 @@ import {
   Hero,
   HowItWorksSection,
   TrustSection,
+  VisitorServiceSection,
 } from '../views/HomeSections';
 
 // Datos estructurados estáticos de la home: negocio local + preguntas frecuentes.
@@ -35,6 +36,7 @@ const jsonLd = [localBusinessJsonLd(), faqPageJsonLd()];
   <!-- Islas interactivas: solo estas dos descargan JavaScript. -->
   <CatalogSection client:load />
   <AndroidBand />
+  <VisitorServiceSection />
   <HowItWorksSection />
   <DigitalSection />
   <TrustSection />
