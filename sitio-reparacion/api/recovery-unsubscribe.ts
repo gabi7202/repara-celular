@@ -1,8 +1,10 @@
 import { bodyOf, hmac, json, loadLead, saveLead, signatureMatches } from './_shared';
 
 export default async function handler(req: any, res: any) {
-  const id = String(req.query?.id || '');
-  const signature = String(req.query?.sig || '');
+  if (req.method !== 'GET' && req.method !== 'POST') return json(res, 405, { ok: false });
+  const body = bodyOf(req);
+  const id = String(req.query?.id || body.id || '');
+  const signature = String(req.query?.sig || body.sig || '');
   if (!/^[0-9a-f-]{36}$/i.test(id)) return json(res, 400, { ok: false });
   try {
     const lead = await loadLead(id);
