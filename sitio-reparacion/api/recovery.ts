@@ -46,7 +46,8 @@ export default async function handler(req: any, res: any) {
     return json(res, 400, { ok: false, message: 'No pudimos identificar la ficha consultada.' });
   }
   if (!env('UPSTASH_REDIS_REST_URL') || !env('UPSTASH_REDIS_REST_TOKEN') ||
-      !env('QSTASH_TOKEN') || !env('RECOVERY_WEBHOOK_SECRET')) {
+      !env('QSTASH_TOKEN') || !env('RECOVERY_WEBHOOK_SECRET') ||
+      !env('RESEND_API_KEY') || !env('RECOVERY_FROM_EMAIL')) {
     return json(res, 503, { ok: false, message: 'El sistema de seguimiento todavía no está conectado. Puedes continuar con tu cotización por WhatsApp.' });
   }
 
