@@ -80,7 +80,7 @@ export function Hero() {
           </p>
           <p className="mt-2 max-w-xl animate-fade-up text-[15.5px] leading-relaxed text-slate-600 [animation-delay:160ms] sm:text-[17px]">
             Coordinamos la recogida de tu celular, confirmamos contigo la reparación y te
-            lo devolvemos. Atención en hoteles, domicilios y zonas participantes de Tapachula.
+            lo devolvemos. Consulta la cobertura para hoteles, domicilios y colonias participantes de Tapachula.
             Consulta opciones y precios según tu modelo.
           </p>
 
