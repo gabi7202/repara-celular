@@ -447,7 +447,7 @@ interface DigitalPerk {
 const DIGITAL_PERKS: DigitalPerk[] = [
   {
     Icon: Store,
-    title: 'Atención desde tu ubicación',
+    title: 'Recogida coordinada',
     text: 'En lugar de hacerte perder tiempo buscando un taller, coordinamos contigo el punto y horario de recogida según la cobertura disponible.',
   },
   {
@@ -482,12 +482,12 @@ export function DigitalSection() {
           <Reveal>
             <span className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-brand ring-1 ring-blue-200/70 shadow-sm">
               <span className="h-1.5 w-1.5 rounded-full bg-brand" />
-              Ventaja digital
+              Una forma más cómoda de reparar
             </span>
             <h2 className="mt-4 font-display text-[32px] font-extrabold leading-[1.04] tracking-[-0.035em] text-ink sm:text-[42px] xl:text-[46px]">
-              La opción digital{' '}
+              Reparación coordinada,{' '}
               <span className="block bg-linear-to-r from-brand to-cyan bg-clip-text text-transparent">
-                a tu ritmo
+                donde estés
               </span>
             </h2>
             <p className="mt-4 max-w-xl text-[15.5px] leading-relaxed text-slate-600 sm:text-[17px]">
