@@ -178,7 +178,7 @@ const STEPS: Step[] = [
   {
     num: '02',
     title: 'Revisa opciones y precios',
-    text: 'Compara calidades de pantalla o batería, revisa qué incluye cada servicio y cuánto tarda.',
+    text: 'Compara opciones de pantalla o batería, revisa qué incluye cada servicio y consulta el tiempo estimado.',
     Icon: ListChecks,
   },
   {
@@ -276,14 +276,13 @@ export function HowItWorksSection() {
             Así de fácil
           </span>
           <h2 className="mt-4 font-display text-[34px] font-extrabold leading-[1.05] tracking-[-0.035em] text-ink sm:text-[46px]">
-            Reparar tu iPhone,{' '}
+            Coordinar tu reparación,{' '}
             <span className="block bg-linear-to-r from-brand to-cyan bg-clip-text text-transparent">
               en tres pasos
             </span>
           </h2>
           <p className="mt-4 text-[15.5px] leading-relaxed text-slate-600 sm:text-[17px]">
-            Sin registros ni vueltas: elige tu modelo, revisa las opciones y escríbenos con el
-            mensaje ya listo.
+            Cuéntanos qué equipo tienes y dónde te encuentras. Te orientamos, confirmamos el alcance y coordinamos la atención.
           </p>
         </Reveal>
 
@@ -492,13 +491,10 @@ export function DigitalSection() {
               </span>
             </h2>
             <p className="mt-4 max-w-xl text-[15.5px] leading-relaxed text-slate-600 sm:text-[17px]">
-              No necesitas organizar tu día alrededor de una visita al taller. Coordinamos la atención desde tu ubicación, con información clara del servicio, precio y horario antes de comenzar. no se
-              trasladan a tu bolsillo.
+              No necesitas organizar tu día alrededor de una visita al taller. Coordinamos la atención desde tu ubicación y te compartimos la información del servicio, el precio y el horario antes de comenzar.
             </p>
             <p className="mt-3 max-w-xl text-[15.5px] leading-relaxed text-slate-600 sm:text-[17px]">
-              Pagas por la pieza que eliges y el trabajo, no por el local. Además, en las colonias
-              prioritarias tienes recolección y entrega GRATIS: recogemos tu equipo y te lo devolvemos
-              después de repararlo, con horario coordinado por WhatsApp.
+              En las colonias prioritarias, la recogida y la entrega no tienen costo. En hoteles y otras ubicaciones, confirmamos contigo la cobertura y el horario antes de agendar.
             </p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
               <a
