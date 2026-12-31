@@ -3,6 +3,7 @@ import {
   BadgeCheck,
   Bot,
   CheckCircle2,
+  Clock3,
   ChevronRight,
   Globe,
   Layers,
