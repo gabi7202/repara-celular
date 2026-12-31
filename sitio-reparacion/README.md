@@ -4,7 +4,7 @@ Sitio estático generado con **Astro** para **ReparaCel Tapachula**, enfocado en
 
 - **iPhone primero, Android incluido:** el catálogo con precios es solo de iPhone; los celulares Android (Samsung, Motorola, Xiaomi y otras marcas) se cotizan por WhatsApp para no dejar fuera ese mercado.
 - **WhatsApp:** +52 983 406 6176 (`wa.me/529834066176`). Las respuestas en WhatsApp las genera un agente de IA; si necesitas un humano, escribe «soporte».
-- **Ventaja digital:** sin local en plaza ni renta que encarezca la reparación, con **recolección y entrega GRATIS** en las seis colonias prioritarias publicadas.
+- **Posicionamiento:** ReparaCel — Reparación coordinada, donde estés. La propuesta prioriza comodidad, recogida y devolución programadas, atención a visitantes en hoteles y recogida gratuita en seis colonias prioritarias. No competir por precio frente a talleres en plazas.
 - **Ubicación:** Tapachula, Chiapas · lunes a domingo de 9:00 a 19:30
 
 ## Stack
