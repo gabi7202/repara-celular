@@ -1,0 +1,139 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE, whatsAppUrl } from '../../lib/catalog';
+
+const path = '/reparacion-de-celulares-para-visitantes-tapachula/';
+const title = 'Reparación de celulares en hoteles de Tapachula | ReparaCel';
+const description = '¿Visitas Tapachula? Recogemos tu iPhone o celular en tu hotel, lo reparamos y te lo devolvemos sin costo de traslado. Pagas al recibir: tarjeta, transferencia o efectivo.';
+const visitorMessage = [
+  'Hola, estoy de visita en Tapachula y necesito reparar mi celular.',
+  'Hotel y ubicación: ___.',
+  'Marca y modelo: ___.',
+  'Falla: ___.',
+  'Quiero consultar la recogida y entrega gratuita en mi hotel.',
+  'Por favor, confirmen disponibilidad, precio y horario. Entiendo que el pago se realiza al recibir el equipo reparado y puedo pagar con tarjeta, transferencia o efectivo.',
+].join('\\n');
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: 'Reparación de celulares para visitantes en hoteles de Tapachula',
+    serviceType: 'Reparación de iPhone y celulares con recogida y entrega en hotel',
+    description,
+    areaServed: { '@type': 'City', name: 'Tapachula', containedInPlace: { '@type': 'State', name: 'Chiapas' } },
+    provider: {
+      '@type': 'LocalBusiness',
+      name: SITE.name,
+      url: SITE.url,
+      telephone: SITE.phoneLabel,
+      address: { '@type': 'PostalAddress', addressLocality: 'Tapachula', addressRegion: 'Chiapas', addressCountry: 'MX' },
+    },
+    availableChannel: { '@type': 'ServiceChannel', serviceLocation: { '@type': 'Place', name: 'Hoteles de Tapachula, previa coordinación' } },
+    offers: { '@type': 'Offer', name: 'Recogida y entrega en hotel', price: '0', priceCurrency: 'MXN', description: 'Recogida y devolución gratuitas en hoteles de Tapachula, previa confirmación de disponibilidad.' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      { '@type': 'Question', name: '¿Pueden recoger mi celular en el hotel donde me hospedo en Tapachula?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Coordinamos por WhatsApp la recogida de tu celular en tu hotel y, una vez reparado, la devolución. El servicio de recogida y entrega es gratuito, previa confirmación de disponibilidad y horario.' } },
+      { '@type': 'Question', name: '¿Cuándo debo pagar la reparación?', acceptedAnswer: { '@type': 'Answer', text: 'Pagas cuando recibes tu celular reparado. Aceptamos tarjeta, transferencia bancaria o efectivo. El precio se confirma contigo antes de realizar la reparación.' } },
+      { '@type': 'Question', name: '¿Atienden a visitantes que hablan inglés?', acceptedAnswer: { '@type': 'Answer', text: 'Sí, puedes escribirnos por WhatsApp en inglés para consultar disponibilidad, coordinar la recogida y recibir información sobre tu reparación.' } },
+    ],
+  },
+];
+---
+
+<BaseLayout title={title} description={description} path={path} jsonLd={jsonLd}>
+  <section class="relative isolate overflow-hidden py-16 sm:py-24">
+    <div aria-hidden class="pointer-events-none absolute inset-0 -z-10">
+      <div class="absolute inset-0 bg-grid-soft mask-fade-b opacity-60"></div>
+      <div class="absolute -right-24 top-0 h-96 w-96 rounded-full bg-cyan-200/50 blur-3xl"></div>
+      <div class="absolute -left-24 bottom-0 h-80 w-80 rounded-full bg-emerald-200/35 blur-3xl"></div>
+    </div>
+    <div class="mx-auto max-w-[1050px] px-4 sm:px-6 lg:px-8">
+      <nav aria-label="Ruta de navegación" class="text-[12.5px] font-medium text-slate-500">
+        <a href="/" class="hover:text-ink">Inicio</a><span class="px-2">/</span><span aria-current="page" class="font-semibold text-ink">Atención a visitantes</span>
+      </nav>
+      <span class="mt-7 inline-flex items-center gap-2 rounded-full bg-emerald-50 px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-emerald-800 ring-1 ring-emerald-200">
+        Atención especial a visitantes · Tapachula
+      </span>
+      <h1 class="mt-5 max-w-4xl font-display text-[38px] font-extrabold leading-[1.02] tracking-[-0.04em] text-ink sm:text-[56px]">
+        Reparación de celulares en tu hotel en Tapachula
+      </h1>
+      <p class="mt-6 max-w-3xl text-[16px] leading-relaxed text-slate-600 sm:text-[18px]">
+        ¿Estás visitando nuestra ciudad y tu iPhone o celular necesita reparación? No tienes que
+        desplazarte ni interrumpir tu viaje. Podemos acudir a tu hotel, recoger tu equipo,
+        repararlo y devolvértelo. Queremos contribuir a que tu estancia en Tapachula sea lo más
+        cómoda y agradable posible.
+      </p>
+      <div class="mt-7 inline-flex items-center gap-2 rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-[14px] font-extrabold text-emerald-900">
+        <span aria-hidden="true">✓</span> Recogida y entrega en hotel GRATIS
+      </div>
+      <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+        <a href={whatsAppUrl(visitorMessage)} target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[54px] items-center justify-center gap-2.5 rounded-2xl bg-ink px-6 py-3 text-[14.5px] font-bold text-white shadow-cta transition hover:-translate-y-0.5 hover:bg-ink-soft">
+          Solicitar atención desde mi hotel
+        </a>
+        <a href="/reparacion-iphone/" class="inline-flex min-h-[54px] items-center justify-center rounded-2xl bg-white px-6 py-3 text-[14.5px] font-bold text-ink shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:ring-brand/30">
+          Consultar catálogo de iPhone
+        </a>
+      </div>
+      <p class="mt-4 max-w-3xl text-[12.5px] leading-relaxed text-slate-500">
+        La recogida y devolución son gratuitas en hoteles de Tapachula, previa confirmación de
+        disponibilidad y horario por WhatsApp. El precio de la reparación se confirma antes de
+        comenzar y no realizamos trabajos adicionales sin tu autorización.
+      </p>
+    </div>
+  </section>
+
+  <section class="border-y border-slate-200/70 bg-white py-14 sm:py-20">
+    <div class="mx-auto grid max-w-[1050px] gap-8 px-4 sm:px-6 lg:grid-cols-2 lg:gap-14 lg:px-8">
+      <div>
+        <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-brand">Una solución durante tu viaje</p>
+        <h2 class="mt-3 font-display text-[30px] font-extrabold leading-tight tracking-[-0.03em] text-ink sm:text-[38px]">Así funciona el servicio</h2>
+        <ol class="mt-6 space-y-5">
+          <li class="flex gap-4"><span class="font-display text-2xl font-extrabold text-brand">01</span><div><strong class="text-ink">Escríbenos por WhatsApp</strong><p class="mt-1 text-[14px] leading-relaxed text-slate-600">Indica el hotel donde te hospedas, la marca, el modelo y qué le sucede a tu celular.</p></div></li>
+          <li class="flex gap-4"><span class="font-display text-2xl font-extrabold text-brand">02</span><div><strong class="text-ink">Coordinamos la recogida</strong><p class="mt-1 text-[14px] leading-relaxed text-slate-600">Confirmamos disponibilidad y horario para acudir a tu hotel. No necesitas buscar un taller.</p></div></li>
+          <li class="flex gap-4"><span class="font-display text-2xl font-extrabold text-brand">03</span><div><strong class="text-ink">Revisamos y confirmamos el precio</strong><p class="mt-1 text-[14px] leading-relaxed text-slate-600">Te explicamos la reparación y el costo. Solo comenzamos cuando lo autorizas.</p></div></li>
+          <li class="flex gap-4"><span class="font-display text-2xl font-extrabold text-brand">04</span><div><strong class="text-ink">Te lo devolvemos y pagas al recibir</strong><p class="mt-1 text-[14px] leading-relaxed text-slate-600">La entrega en tu hotel no tiene costo. Pagas al recibir el equipo reparado.</p></div></li>
+        </ol>
+      </div>
+      <div class="rounded-[28px] bg-paper p-6 ring-1 ring-slate-200/80 sm:p-8">
+        <h2 class="font-display text-[24px] font-extrabold text-ink">Formas de pago</h2>
+        <p class="mt-2 text-[14px] leading-relaxed text-slate-600">No necesitas pagar por adelantado la reparación. El pago se realiza cuando recibes tu celular reparado.</p>
+        <ul class="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <li class="rounded-2xl bg-white p-4 text-center ring-1 ring-slate-200"><strong class="text-[14px] text-ink">Tarjeta</strong></li>
+          <li class="rounded-2xl bg-white p-4 text-center ring-1 ring-slate-200"><strong class="text-[14px] text-ink">Transferencia</strong></li>
+          <li class="rounded-2xl bg-white p-4 text-center ring-1 ring-slate-200"><strong class="text-[14px] text-ink">Efectivo</strong></li>
+        </ul>
+        <div class="mt-8 border-t border-slate-200 pt-6">
+          <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-brand">For visitors · English</p>
+          <h2 class="mt-2 font-display text-[23px] font-extrabold leading-tight text-ink">iPhone repair at your hotel in Tapachula</h2>
+          <p class="mt-3 text-[14px] leading-relaxed text-slate-600">
+            Visiting Tapachula? We can pick up your iPhone or cell phone at your hotel, arrange the
+            repair and return it to you. Hotel pickup and delivery are free, subject to availability
+            and scheduling. You approve the repair price before work begins and pay when your
+            repaired phone is returned. We accept card, bank transfer or cash.
+          </p>
+          <a href={whatsAppUrl('Hello, I am visiting Tapachula and need a phone repair. My hotel: ___. Phone model: ___. Problem: ___. Could you confirm free hotel pickup and delivery availability, schedule and repair estimate? I will pay when the repaired phone is returned.')} target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex min-h-[48px] items-center justify-center rounded-xl bg-wa px-5 py-3 text-[13.5px] font-bold text-white shadow-wa transition hover:bg-wa-dark">
+            Contact us on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14 sm:py-20">
+    <div class="mx-auto max-w-[900px] px-4 sm:px-6 lg:px-8">
+      <h2 class="font-display text-[30px] font-extrabold tracking-[-0.03em] text-ink sm:text-[36px]">Preguntas frecuentes</h2>
+      <div class="mt-7 divide-y divide-slate-200 rounded-2xl bg-white px-5 ring-1 ring-slate-200/80">
+        <details class="py-5"><summary class="cursor-pointer font-bold text-ink">¿La recogida y entrega en el hotel tienen algún costo?</summary><p class="mt-3 text-[14px] leading-relaxed text-slate-600">No. La recogida y la devolución en hoteles de Tapachula son gratuitas. Es necesario confirmar disponibilidad y horario por WhatsApp.</p></details>
+        <details class="py-5"><summary class="cursor-pointer font-bold text-ink">¿Tengo que pagar antes de que reparen mi celular?</summary><p class="mt-3 text-[14px] leading-relaxed text-slate-600">No. Primero revisamos el equipo y confirmamos el precio. Pagas cuando recibes tu celular reparado.</p></details>
+        <details class="py-5"><summary class="cursor-pointer font-bold text-ink">¿Qué formas de pago aceptan?</summary><p class="mt-3 text-[14px] leading-relaxed text-slate-600">Puedes pagar con tarjeta, transferencia bancaria o efectivo al recibir tu equipo.</p></details>
+        <details class="py-5"><summary class="cursor-pointer font-bold text-ink">¿Puedo comunicarme en inglés?</summary><p class="mt-3 text-[14px] leading-relaxed text-slate-600">Sí. Puedes escribirnos en inglés por WhatsApp para consultar la atención a visitantes y coordinar el servicio.</p></details>
+      </div>
+      <div class="mt-8 text-center">
+        <a href={whatsAppUrl(visitorMessage)} target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[52px] items-center justify-center rounded-2xl bg-ink px-6 py-3 text-[14px] font-bold text-white shadow-cta transition hover:bg-ink-soft">Coordinar recogida en mi hotel</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
