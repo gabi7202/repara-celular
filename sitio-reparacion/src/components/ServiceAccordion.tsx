@@ -402,6 +402,27 @@ export function ServiceAccordion({ model, service, open, onToggle }: ServiceAcco
               ) : selected ? (
                 <div className="rounded-2xl bg-paper/80 p-4 ring-1 ring-slate-200/70 sm:p-5">
                   <OptionDetail option={selected} />
+                  <div className="mt-4 flex justify-end">
+                    <a
+                      href={whatsAppUrl(
+                        serviceQuoteMessage(
+                          service.key,
+                          service.title,
+                          model.name,
+                          selectedSymptom === DEFAULT_SYMPTOM
+                            ? (SERVICE_SYMPTOMS[service.key]?.[0] ?? DEFAULT_SYMPTOM)
+                            : selectedSymptom,
+                          selected.label || undefined,
+                        ),
+                      )}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-10 items-center justify-center gap-2 rounded-xl bg-wa px-4 py-2 text-[13px] font-bold text-white shadow-wa transition hover:bg-wa-dark"
+                    >
+                      <WhatsAppIcon className="h-4 w-4" />
+                      Solicitar servicio
+                    </a>
+                  </div>
                 </div>
               ) : null}
 
