@@ -167,6 +167,7 @@ export function ServiceAccordion({ model, service, open, onToggle }: ServiceAcco
 
   return (
     <div
+      data-intent-service={service.title}
       className={cx(
         'overflow-hidden rounded-[24px] bg-white transition-all duration-300 sm:rounded-[26px]',
         open
