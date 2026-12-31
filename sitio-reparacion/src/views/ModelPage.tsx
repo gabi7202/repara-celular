@@ -38,7 +38,7 @@ export function ModelPage({ slug }: { slug: string }) {
   if (!model) return null;
 
   return (
-    <article>
+    <article data-intent-model={model.name}>
       {/* Volver al catálogo */}
       <div className="mx-auto max-w-[1200px] px-4 pt-6 sm:px-6 sm:pt-8 lg:px-8">
         <div className="flex flex-wrap items-center justify-between gap-3">
