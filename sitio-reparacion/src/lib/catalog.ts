@@ -69,7 +69,9 @@ export const SITE = {
 } as const;
 
 export function whatsAppUrl(message: string): string {
-  return `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(message)}`;
+  const url = new URL(`https://wa.me/${WA_PHONE}`);
+  url.searchParams.set('text', message);
+  return url.toString();
 }
 
 export function quoteMessage(serviceText: string, modelName: string): string {
