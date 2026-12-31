@@ -22,9 +22,8 @@ export function Footer() {
           <div>
             <Brand />
             <p className="mt-5 max-w-sm text-[14px] leading-relaxed text-slate-600">
-              Reparación de iPhone en Tapachula, Chiapas. Elige tu modelo, revisa los servicios
-              con precios claros y cotiza por WhatsApp. ¿Tienes Android? También lo reparamos y lo
-              cotizamos por WhatsApp.
+              ReparaCel coordina la reparación de iPhone y Android en Tapachula. Consulta opciones,
+              confirma el precio antes de comenzar y pregunta por la recogida desde tu ubicación.
             </p>
             <div className="mt-4 flex flex-wrap gap-2">
               <p className="inline-flex items-center gap-2 rounded-full bg-paper px-3.5 py-1.5 text-[11.5px] font-bold uppercase tracking-[0.12em] text-slate-600 ring-1 ring-slate-200/80">
