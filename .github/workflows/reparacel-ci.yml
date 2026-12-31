@@ -1,0 +1,37 @@
+name: ReparaCel checks
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "sitio-reparacion/**"
+      - ".github/workflows/reparacel-ci.yml"
+  pull_request:
+    paths:
+      - "sitio-reparacion/**"
+      - ".github/workflows/reparacel-ci.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: sitio-reparacion
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: sitio-reparacion/.nvmrc
+          cache: npm
+          cache-dependency-path: sitio-reparacion/package-lock.json
+      - name: Install dependencies
+        run: npm ci
+      - name: TypeScript checks
+        run: npm run lint
+      - name: Astro production build
+        run: npm run build
