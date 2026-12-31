@@ -4,7 +4,6 @@ import {
   Bot,
   CheckCircle2,
   ChevronRight,
-  Clock3,
   Globe,
   Layers,
   ListChecks,
@@ -149,19 +148,6 @@ export function Hero() {
             />
 
             <div className="relative aspect-[5/5.4] sm:aspect-[5/5.15]">
-              {/* Tarjeta superior */}
-              <div className="absolute left-4 top-4 z-20 flex items-center gap-3 rounded-2xl bg-white/10 py-2.5 pl-2.5 pr-4 text-white ring-1 ring-white/15 backdrop-blur-xl sm:left-6 sm:top-6">
-                <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-white/15 text-cyan-200">
-                  <Smartphone className="h-[18px] w-[18px]" />
-                </span>
-                <span>
-                  <span className="block text-[13px] font-bold leading-tight">Elige tu modelo</span>
-                  <span className="mt-0.5 block text-[11px] font-medium text-blue-100/75">
-                    {CATALOG_STATS.totalModels} modelos de iPhone
-                  </span>
-                </span>
-              </div>
-
               <img
                 src={heroRojo}
                 alt="iPhone 18 Pro, vista frontal y trasera"
@@ -169,26 +155,9 @@ export function Hero() {
                 height={1126}
                 fetchPriority="high"
                 draggable={false}
-                className="absolute -bottom-[2%] left-1/2 w-[80%] max-w-none -translate-x-1/2 animate-float-slow drop-shadow-[0_40px_50px_rgba(0,0,0,0.5)] sm:w-[78%]"
+                className="absolute -bottom-[2%] left-1/2 w-[86%] max-w-none -translate-x-1/2 animate-float-slow grayscale drop-shadow-[0_40px_50px_rgba(0,0,0,0.5)] sm:w-[84%]"
               />
 
-              {/* Tarjeta inferior */}
-              <div className="absolute bottom-4 right-4 z-20 flex items-center gap-3 rounded-2xl bg-white p-3 pr-4 shadow-[0_24px_45px_-20px_rgba(0,0,0,0.5)] sm:bottom-6 sm:right-6">
-                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50 text-brand">
-                  <Clock3 className="h-5 w-5" />
-                </span>
-                <span>
-                  <span className="block text-[9.5px] font-bold uppercase tracking-[0.14em] text-slate-400 sm:text-[10px]">
-                    Tiempo estimado
-                  </span>
-                  <span className="mt-0.5 block font-display text-[16px] font-extrabold leading-none tracking-tight text-ink sm:text-[17px]">
-                    1 a 1.5 horas
-                  </span>
-                  <span className="mt-1 block text-[10.5px] font-medium text-slate-500">
-                    en servicios con precio publicado
-                  </span>
-                </span>
-              </div>
             </div>
           </div>
         </div>
