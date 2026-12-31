@@ -140,6 +140,36 @@
   transform: translateY(0);
 }
 
+/* Modal central de recuperación: entrada elegante, contraste y foco accesible. */
+.reparacel-modal {
+  animation: reparacel-backdrop-in 220ms ease-out both;
+}
+.reparacel-modal-card {
+  animation: reparacel-card-in 300ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.reparacel-reminder-orbit {
+  animation: reparacel-orbit 5s ease-in-out infinite;
+}
+@keyframes reparacel-backdrop-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes reparacel-card-in {
+  from { opacity: 0; transform: translateY(18px) scale(0.975); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes reparacel-orbit {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reparacel-modal,
+  .reparacel-modal-card,
+  .reparacel-reminder-orbit {
+    animation: none !important;
+  }
+}
+
 /* Microinteracciones táctiles y transiciones entre páginas: discretas y respetuosas. */
 @view-transition {
   navigation: auto;
