@@ -180,6 +180,7 @@ export function ServiceAccordion({ model, service, open, onToggle }: ServiceAcco
           id={buttonId}
           aria-expanded={open}
           aria-controls={panelId}
+          data-intent-service={service.title}
           onClick={onToggle}
           className="flex w-full items-center gap-3 p-4 text-left sm:gap-4 sm:p-5"
         >
@@ -335,6 +336,7 @@ export function ServiceAccordion({ model, service, open, onToggle }: ServiceAcco
                               type="button"
                               role="radio"
                               aria-checked={checked}
+                              data-intent-option={option.label}
                               onClick={() => setSelectedKey(option.key)}
                               className="flex min-w-0 flex-1 items-start gap-3 text-left"
                             >
