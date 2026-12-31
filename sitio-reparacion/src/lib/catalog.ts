@@ -89,10 +89,8 @@ export function generalMessage(modelName?: string): string {
   return [
     `Hola, quiero solicitar una cotización para ${modelName ? `mi ${modelName}` : 'mi celular'} en ReparaCel Tapachula.`,
     modelName ? `Modelo: ${modelName}.` : 'Marca y modelo: todavía no los he indicado; puedo compartirlos en este chat.',
-    'Servicio o problema: pantalla, batería, centro de carga, señal, humedad, no enciende, liberación u otro.',
-    'Situación: necesito orientación para identificar qué reparación corresponde.',
-    'Por favor, confírmenme si pueden darme una cotización inicial o si el caso requiere diagnóstico técnico.',
-    'Entiendo que, cuando se necesita diagnóstico especializado, puede costar de $250 a $500 MXN. Me deben confirmar el importe y solicitar mi autorización antes de comenzar; si acepto la reparación con ReparaCel, se descuenta del total.',
+    'Servicio que necesito: cambio de pantalla, batería, tapa trasera, centro de carga, reprogramación, configuración SIM/eSIM o liberación.',
+    'Por favor, confírmenme disponibilidad, precio y tiempo estimado antes de iniciar. No autorizo trabajos adicionales sin conocer su costo.',
   ].join('\n');
 }
 
@@ -101,10 +99,8 @@ export function androidMessage(): string {
   return [
     'Hola, quiero solicitar una cotización para mi celular Android en ReparaCel Tapachula.',
     'Marca y modelo: todavía no los he indicado; puedo compartirlos en este chat.',
-    'Servicio o problema: pantalla, batería, centro de carga, humedad, señal, no enciende u otro.',
-    'Situación: necesito orientación para identificar qué reparación corresponde.',
-    'Por favor, confírmenme si pueden darme una cotización inicial o si hace falta un diagnóstico técnico.',
-    'Entiendo que, cuando se necesita diagnóstico especializado, puede costar de $250 a $500 MXN. Confírmenme el importe y esperen mi autorización antes de comenzar; si acepto la reparación, se descuenta del total.',
+    'Servicio que necesito: cambio de pantalla, batería, tapa trasera, centro de carga, reprogramación, configuración SIM/eSIM o liberación.',
+    'Por favor, confírmenme disponibilidad, precio y tiempo estimado antes de iniciar. No autorizo trabajos adicionales sin conocer su costo.',
   ].join('\n');
 }
 
@@ -360,6 +356,8 @@ const SERVICE_ORDER: ServiceKey[] = [
   'bateria',
   'tapa',
   'carga',
+  'reprogramacion',
+  'tarjeta',
   'liberacion',
 ];
 
