@@ -18,7 +18,7 @@ import { formatMxn } from './format';
 /* Textos SEO                                                                 */
 /* -------------------------------------------------------------------------- */
 
-export const HOME_TITLE = 'Reparación de celulares en Tapachula a tu ubicación | ReparaCel';
+export const HOME_TITLE = 'Reparación de celulares en Tapachula | ReparaCel';
 export const HOME_DESCRIPTION =
   'Reparación de celulares en Tapachula con atención coordinada, recogida en colonias participantes y hoteles para visitantes. Cotiza por WhatsApp.';
 export const HOME_OG_ALT =
