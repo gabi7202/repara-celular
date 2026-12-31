@@ -307,60 +307,91 @@ export function ServiceAccordion({ model, service, open, onToggle }: ServiceAcco
                   >
                     {service.options.map((option) => {
                       const checked = option.key === selected.key;
+                      const optionSymptom =
+                        selectedSymptom === DEFAULT_SYMPTOM
+                          ? (SERVICE_SYMPTOMS[service.key]?.[0] ?? DEFAULT_SYMPTOM)
+                          : selectedSymptom;
+                      const optionUrl = whatsAppUrl(
+                        serviceQuoteMessage(
+                          service.key,
+                          service.title,
+                          model.name,
+                          optionSymptom,
+                          option.label || undefined,
+                        ),
+                      );
                       return (
-                        <button
+                        <div
                           key={option.key}
-                          type="button"
-                          role="radio"
-                          aria-checked={checked}
-                          onClick={() => setSelectedKey(option.key)}
                           className={cx(
-                            'flex w-full items-start gap-3 rounded-2xl border p-3.5 text-left transition-all duration-200 sm:p-4',
+                            'rounded-2xl border p-3.5 transition-all duration-200 sm:p-4',
                             checked
                               ? 'border-brand/50 bg-blue-50/50 shadow-[0_14px_30px_-24px_rgba(11,99,246,0.7)] ring-2 ring-brand/15'
-                              : 'border-slate-200 bg-white hover:border-slate-300 hover:bg-paper/60',
+                              : 'border-slate-200 bg-white hover:border-slate-300',
                           )}
                         >
-                          <span
-                            aria-hidden
-                            className={cx(
-                              'mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 transition-colors',
-                              checked ? 'border-brand' : 'border-slate-300',
-                            )}
-                          >
-                            {checked && <span className="h-2.5 w-2.5 rounded-full bg-brand" />}
-                          </span>
-                          <span className="min-w-0 flex-1">
-                            <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
-                              <span className="text-[15px] font-bold tracking-tight text-ink">
-                                {option.label}
+                          <div className="flex items-start gap-3">
+                            <button
+                              type="button"
+                              role="radio"
+                              aria-checked={checked}
+                              onClick={() => setSelectedKey(option.key)}
+                              className="flex min-w-0 flex-1 items-start gap-3 text-left"
+                            >
+                              <span
+                                aria-hidden
+                                className={cx(
+                                  'mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 transition-colors',
+                                  checked ? 'border-brand' : 'border-slate-300',
+                                )}
+                              >
+                                {checked && <span className="h-2.5 w-2.5 rounded-full bg-brand" />}
                               </span>
-                              {option.tag && normalizeText(option.tag) !== normalizeText(option.label) && (
-                                <span
-                                  className={cx(
-                                    'rounded-full px-2 py-0.5 text-[10.5px] font-bold uppercase tracking-wide ring-1',
-                                    checked
-                                      ? 'bg-white text-brand ring-brand/20'
-                                      : 'bg-paper text-slate-500 ring-slate-200',
+                              <span className="min-w-0 flex-1">
+                                <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                                  <span className="text-[15px] font-bold tracking-tight text-ink">
+                                    {option.label}
+                                  </span>
+                                  {option.tag && normalizeText(option.tag) !== normalizeText(option.label) && (
+                                    <span
+                                      className={cx(
+                                        'rounded-full px-2 py-0.5 text-[10.5px] font-bold uppercase tracking-wide ring-1',
+                                        checked
+                                          ? 'bg-white text-brand ring-brand/20'
+                                          : 'bg-paper text-slate-500 ring-slate-200',
+                                      )}
+                                    >
+                                      {option.tag}
+                                    </span>
                                   )}
-                                >
-                                  {option.tag}
                                 </span>
-                              )}
+                                <span className="mt-1 block text-[13px] leading-snug text-slate-500">
+                                  {option.short}
+                                </span>
+                              </span>
+                            </button>
+                            <span className="shrink-0 text-right">
+                              <span className="block font-display text-[18px] font-extrabold leading-none tracking-tight text-ink sm:text-xl">
+                                {formatMxn(option.price)}
+                              </span>
+                              <span className="mt-1 block text-[10.5px] font-semibold text-slate-400">
+                                MXN
+                              </span>
                             </span>
-                            <span className="mt-1 block text-[13px] leading-snug text-slate-500">
-                              {option.short}
-                            </span>
-                          </span>
-                          <span className="shrink-0 text-right">
-                            <span className="block font-display text-[18px] font-extrabold leading-none tracking-tight text-ink sm:text-xl">
-                              {formatMxn(option.price)}
-                            </span>
-                            <span className="mt-1 block text-[10.5px] font-semibold text-slate-400">
-                              MXN
-                            </span>
-                          </span>
-                        </button>
+                          </div>
+                          <div className="mt-3 flex justify-end">
+                            <a
+                              href={optionUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex min-h-9 items-center justify-center gap-2 rounded-xl bg-wa px-3.5 py-2 text-[12.5px] font-bold text-white shadow-wa transition hover:bg-wa-dark"
+                              aria-label={`Solicitar ${service.title} ${option.label} para ${model.name} por WhatsApp`}
+                            >
+                              <WhatsAppIcon className="h-4 w-4" />
+                              Solicitar servicio
+                            </a>
+                          </div>
+                        </div>
                       );
                     })}
                   </div>
