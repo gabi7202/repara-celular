@@ -8,7 +8,6 @@ import {
   Globe,
   Hotel,
   CreditCard,
-  MapPin,
   ShieldCheck,
   Layers,
   ListChecks,
