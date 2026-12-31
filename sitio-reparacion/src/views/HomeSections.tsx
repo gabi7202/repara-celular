@@ -129,37 +129,28 @@ export function Hero() {
           </ul>
         </div>
 
-        {/* Visual: iPhone 18 Pro sobre escenario azul profundo */}
-        <div className="relative mx-auto w-full max-w-[480px] animate-fade-up [animation-delay:200ms] lg:max-w-none">
+        {/* Visual: iPhone integrado en la atmósfera del hero, sin tarjeta ni marco */}
+        <div className="relative isolate mx-auto w-full max-w-[480px] animate-fade-up [animation-delay:200ms] lg:max-w-none">
+          {/* Luz ambiental suave para fundir el producto con el fondo general del hero. */}
           <div
             aria-hidden
-            className="absolute -inset-5 -z-10 rounded-[46px] bg-linear-to-br from-brand/25 via-cyan-300/15 to-transparent blur-2xl"
+            className="pointer-events-none absolute inset-[5%] -z-10 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(14,165,233,0.20)_0%,rgba(59,130,246,0.10)_42%,transparent_72%)] blur-3xl"
           />
-          <div className="relative overflow-hidden rounded-[32px] bg-[#06173a] shadow-[0_50px_90px_-36px_rgba(6,23,58,0.7)] ring-1 ring-white/10 sm:rounded-[38px]">
-            <div aria-hidden className="absolute inset-0 bg-grid-light mask-fade-b opacity-80" />
-            <div aria-hidden className="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-cyan-400/30 blur-3xl" />
-            <div aria-hidden className="absolute -bottom-28 -left-20 h-80 w-80 rounded-full bg-brand/45 blur-3xl" />
-            <div
-              aria-hidden
-              className="absolute left-1/2 top-[46%] h-[360px] w-[360px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/10 sm:h-[450px] sm:w-[450px]"
-            />
-            <div
-              aria-hidden
-              className="absolute left-1/2 top-[46%] h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/[0.06] sm:h-[600px] sm:w-[600px]"
-            />
+          <div
+            aria-hidden
+            className="pointer-events-none absolute left-1/2 top-[53%] -z-10 h-[68%] w-[76%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-sky-300/15"
+          />
 
-            <div className="relative aspect-[5/5.4] sm:aspect-[5/5.15]">
-              <img
-                src={heroRojo}
-                alt="iPhone 18 Pro, vista frontal y trasera"
-                width={942}
-                height={1126}
-                fetchPriority="high"
-                draggable={false}
-                className="absolute -bottom-[2%] left-1/2 w-[86%] max-w-none -translate-x-1/2 animate-float-slow grayscale drop-shadow-[0_40px_50px_rgba(0,0,0,0.5)] sm:w-[84%]"
-              />
-
-            </div>
+          <div className="relative mx-auto aspect-[5/5.4] w-full sm:aspect-[5/5.15]">
+            <img
+              src={heroRojo}
+              alt="iPhone 18 Pro en acabado gris, vista frontal y trasera"
+              width={942}
+              height={1126}
+              fetchPriority="high"
+              draggable={false}
+              className="absolute left-1/2 top-1/2 w-[94%] max-w-none -translate-x-1/2 -translate-y-1/2 animate-float-slow drop-shadow-[0_30px_44px_rgba(15,23,42,0.24)] sm:w-[90%] lg:w-[98%]"
+            />
           </div>
         </div>
       </div>
