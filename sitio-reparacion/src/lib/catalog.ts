@@ -360,12 +360,7 @@ const SERVICE_ORDER: ServiceKey[] = [
   'bateria',
   'tapa',
   'carga',
-  'senal',
-  'humedad',
-  'tarjeta_logica',
   'liberacion',
-  'tarjeta',
-  'reprogramacion',
 ];
 
 interface ServiceCopy {
