@@ -16,6 +16,7 @@ export default async function handler(req: any, res: any) {
     if (!signatureMatches(hmac(id + ':' + lead.email), signature)) return json(res, 403, { ok: false });
     lead.status = 'unsubscribed';
     lead.pushSubscription = null;
+    lead.email = '';
     await saveLead(lead);
     res.statusCode = 200;
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
