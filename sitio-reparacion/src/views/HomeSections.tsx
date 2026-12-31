@@ -197,7 +197,7 @@ export function VisitorServiceSection() {
     'Falla: ___.',
     'Quiero consultar la recogida y entrega gratuita en mi hotel.',
     'Por favor, confirmen disponibilidad, precio y horario. Entiendo que el pago se realiza al recibir el equipo reparado y puedo pagar con tarjeta, transferencia o efectivo.',
-  ].join('\\n');
+  ].join('\n');
 
   return (
     <section className="relative overflow-hidden border-y border-slate-200/70 bg-white py-14 sm:py-20">
