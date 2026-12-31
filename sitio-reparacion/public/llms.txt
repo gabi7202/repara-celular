@@ -1,6 +1,6 @@
 # ReparaCel Tapachula
 
-> ReparaCel Tapachula (ReparaCel) es un taller físico de reparación de celulares en Tapachula de Córdova y Ordóñez, Chiapas, México, especializado en iPhone. Este sitio es su catálogo de reparación de iPhone por modelo: 31 modelos, 5 servicios por equipo, precios orientativos en pesos mexicanos y cotización por WhatsApp. También repara celulares Android, que se cotizan por WhatsApp.
+> ReparaCel Tapachula (ReparaCel) es un taller físico de reparación de celulares en Tapachula de Córdova y Ordóñez, Chiapas, México, especializado en iPhone. Este sitio es su catálogo de reparación de iPhone por modelo: 31 modelos, 7 servicios por equipo, precios orientativos en pesos mexicanos y cotización por WhatsApp. También repara celulares Android, que se cotizan por WhatsApp.
 
 - **Sitio:** https://reparaciondecelulares.vercel.app/
 - **Reparación por colonia:** https://reparaciondecelulares.vercel.app/servicio-recoleccion-cerca-de-ti/
@@ -41,20 +41,21 @@ Sitio estático pre-renderizado (Astro) en español para ReparaCel Tapachula. El
 ## Catálogo de iPhone
 
 - **31 modelos** ordenados de la generación más reciente a los clásicos.
-- **26 modelos** incluyen tarifas publicadas de otros servicios del catálogo. **iPhone 18 Pro, 17e, 16e, XR y SE** no tienen tarifas generales de pantalla, batería u otros servicios, pero los 31 modelos sí muestran el precio de reprogramación de pieza.
+- **26 modelos** incluyen tarifas publicadas de otros servicios del catálogo. **iPhone 18 Pro, 17e, 16e, XR y SE** no tienen tarifas generales de pantalla, batería u otros servicios, pero los 31 modelos muestran la opción de reprogramación, con precio publicado.
 - Cada ficha vive en `/reparacion-iphone/<slug>/`, con slugs limpios y estables sin el prefijo `iphone-`: `/reparacion-iphone/14-pro/`, `/reparacion-iphone/17-pro-max/`, `/reparacion-iphone/16e/`, `/reparacion-iphone/xr/`, `/reparacion-iphone/se/`.
 - Directorio completo: https://reparaciondecelulares.vercel.app/reparacion-iphone/
 - Si un modelo de iPhone no aparece en el catálogo, se puede preguntar por WhatsApp.
 
 ## Servicios, precios y tiempos
 
-Cada ficha muestra únicamente cinco servicios: cambio de pantalla, cambio de batería, tapa trasera, centro de carga y liberación. Los importes están en pesos mexicanos (MXN), son orientativos, incluyen instalación y se confirman antes de reparar tras revisar el equipo. Los trabajos con precio publicado tienen un tiempo estimado de 1 a 1.5 horas cuando la pieza está disponible; los servicios a cotizar dependen del diagnóstico. Nada se hace sin autorización.
+Cada ficha muestra siete servicios: cambio de pantalla, cambio de batería, tapa trasera, centro de carga, reprogramación, configuración SIM/eSIM y liberación. Los importes están en pesos mexicanos (MXN), son orientativos, incluyen instalación y se confirman antes de reparar tras revisar el equipo. Los cambios de piezas disponibles suelen ser más rápidos y permiten ofrecer tiempos estimados más previsibles (habitualmente de 1 a 1.5 horas, según modelo y disponibilidad). La reprogramación, la configuración SIM/eSIM y la liberación se cotizan por separado y su tiempo depende del caso. Las reparaciones electrónicas complejas, como tarjeta lógica, señal y humedad, no forman parte del catálogo público. Nada se hace sin autorización.
 
-- **Diagnóstico técnico avanzado:** se aplica solo cuando una falla de tarjeta lógica, señal o humedad necesita pruebas técnicas profundas o desmontaje. Cuando se necesita, cuesta entre $250 y $500 MXN según la complejidad; el cliente conoce el importe y autoriza antes de comenzar. Si autoriza la reparación con ReparaCel, el importe del diagnóstico se descuenta del total. La liberación de operador no requiere este diagnóstico: solo se comprueba compatibilidad.
 - **Cambio de pantalla:** tarifa publicada en los 26 modelos con precios; desde $650 MXN (Incell) hasta $4,000 MXN según modelo y calidad. Opciones disponibles según el modelo: Incell (la más accesible), OEM (equilibrada), OLED, OLED Premium y Original de equipo. El iPhone 14 Pro tiene además una opción de panel de 120 Hz. No todas las calidades existen para todos los modelos ni todas las pantallas son originales.
 - **Cambio de batería:** tarifa publicada en 19 de los 26 modelos con precios; desde $700 MXN hasta $3,000 MXN. Opciones Original u OEM según el modelo; en los demás modelos se cotiza por WhatsApp.
 - **Centro de carga:** el único precio publicado de este servicio está en el iPhone 12, $890 MXN (sustitución de flex Lightning con micrófonos inferiores y prueba de amperaje rápido PD 20W). En los demás modelos se cotiza por WhatsApp.
 - **Tapa trasera:** $1,100 MXN en iPhone 11, 12 y 13, incluidos los modelos Pro; $1,300 MXN en iPhone 11, 12 y 13 Pro Max; $1,500 MXN en iPhone 14, 15 y 16; $1,600 MXN en los modelos Plus y Pro de esas generaciones; $1,700 MXN en los Pro Max de iPhone 14 en adelante. Otros modelos se cotizan por WhatsApp.
+- **Reprogramación:** servicio opcional y separado del cambio de pantalla o batería; el precio publicado depende de la generación del iPhone y se confirma por WhatsApp antes de iniciar.
+- **SIM/eSIM:** configuración o preparación de SIM física o eSIM, con pruebas de llamadas y datos móviles; se cotiza por WhatsApp según el equipo y la compañía.
 - **Liberación:** se cotiza por WhatsApp tras comprobar el modelo, la compañía de origen y la compatibilidad con la compañía deseada.
 - **Cotización por WhatsApp:** en las fichas de iPhone, cada servicio permite seleccionar el síntoma más cercano. El mensaje se precarga con modelo, servicio, opción de pieza y situación; el visitante no necesita redactarlo desde cero.
 - **Etiquetas de la interfaz:** los servicios sin precio muestran «A cotizar» o «Diagnóstico previo» según el trabajo; el botón inicia la solicitud de cotización con contexto. La liberación tiene un mensaje propio, sin selector de síntomas ni aviso de diagnóstico avanzado.
@@ -109,7 +110,7 @@ Cada ficha muestra únicamente cinco servicios: cambio de pantalla, cambio de ba
 
 ## Fichas de modelo (31)
 
-Todas las fichas incluyen los 10 servicios. La liberación se cotiza por WhatsApp después de comprobar la compatibilidad del modelo y del operador. Los cinco modelos sin tarifas generales siguen cotizando pantalla, batería, tapa trasera y otros servicios por WhatsApp.
+Todas las fichas incluyen los siete servicios del catálogo simplificado. La liberación se cotiza por WhatsApp después de comprobar la compatibilidad del modelo y del operador. Los cinco modelos sin tarifas generales siguen cotizando pantalla, batería, tapa trasera y otros servicios por WhatsApp.
 
 ### Serie 18
 
