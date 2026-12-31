@@ -88,10 +88,10 @@ export function CatalogSection() {
               <BadgeCheck className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
               <span>
                 <strong className="font-bold text-emerald-950">
-                  ¿Por qué son más económicos?
+                  Atención coordinada, información clara
                 </strong>{' '}
-                Sin local en plaza ni renta alta que sumar: pagas la pieza que eliges y el trabajo,
-                con el precio confirmado antes de reparar.
+                Consulta las opciones de tu modelo y confirma precio, disponibilidad y tiempo
+                estimado antes de autorizar la reparación.
               </span>
             </p>
           </div>
