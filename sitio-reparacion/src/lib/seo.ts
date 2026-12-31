@@ -20,7 +20,7 @@ import { formatMxn } from './format';
 
 export const HOME_TITLE = 'Reparación de iPhone en Tapachula | Precios claros · ReparaCel';
 export const HOME_DESCRIPTION =
-  'Reparación de celulares en Tapachula: precios claros para iPhone y cotización Android. Recolección y entrega GRATIS en colonias prioritarias.';
+  'Reparación de celulares en Tapachula: precios claros, recolección GRATIS en colonias y hoteles para visitantes. Pagas al recibir.';
 export const HOME_OG_ALT =
   'Reparación de iPhone en Tapachula: elige tu modelo y cotiza por WhatsApp en ReparaCel. También reparamos Android.';
 
