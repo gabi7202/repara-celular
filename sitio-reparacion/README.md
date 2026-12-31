@@ -7,6 +7,42 @@ Sitio estático generado con **Astro** para **ReparaCel Tapachula**, enfocado en
 - **Posicionamiento:** ReparaCel — Reparación coordinada, donde estés. La propuesta prioriza comodidad, recogida y devolución programadas, atención a visitantes en hoteles y recogida gratuita en seis colonias prioritarias. No competir por precio frente a talleres en plazas.
 - **Ubicación:** Tapachula, Chiapas · lunes a domingo de 9:00 a 19:30
 
+## Recuperación de cotizaciones incompletas
+
+El flujo es similar a un carrito abandonado, adaptado al catálogo de reparación:
+
+1. En una ficha de iPhone se registra localmente el modelo, servicio y opción consultada.
+2. Tras 12 segundos de interés en un servicio, se presenta un modal central de seguimiento.
+3. El visitante introduce su correo y acepta recibir un solo recordatorio. Ambos botones guardan la misma solicitud; el primer botón además solicita permiso Push al navegador.
+4. La API del mismo dominio guarda la solicitud y el consentimiento en Upstash Redis. Upstash QStash programa la entrega para 30 minutos después, sin depender de que la pestaña permanezca abierta.
+5. La función serverless envía un correo transaccional mediante Resend y, si existe una suscripción Push autorizada, también una notificación del navegador.
+6. Al abrir WhatsApp se cancela el seguimiento pendiente. El correo incluye un enlace firmado para cancelar el recordatorio.
+
+**No se fuerza el permiso del navegador:** si el visitante lo deniega, no es posible crear una suscripción Push ni enviarle Push por encima de la decisión del sistema operativo/navegador. La misma acción de recuperación por correo se mantiene en ambas opciones. Si el navegador ya concedió Push previamente, se reutiliza esa autorización.
+
+### Funciones serverless
+
+- `api/recovery.ts`: recibe el consentimiento, limita solicitudes abusivas, persiste la selección y publica el trabajo diferido.
+- `api/recovery-send.ts`: verifica la firma interna de la tarea, comprueba el estado y envía correo y Push de forma idempotente.
+- `api/recovery-unsubscribe.ts`: cancela el recordatorio con un enlace firmado.
+- `api/recovery-config.ts`: expone solamente la clave pública VAPID.
+- `api/_shared.ts` y `api/_webpush.ts`: utilidades privadas para Redis, firmas y cifrado Web Push.
+
+### Variables de entorno necesarias
+
+Copia `.env.example` como referencia y configura los valores como variables **Production** en el proyecto Vercel correcto:
+
+- `UPSTASH_REDIS_REST_URL` y `UPSTASH_REDIS_REST_TOKEN`: almacenamiento persistente.
+- `QSTASH_TOKEN`: cola de mensajes diferidos.
+- `RECOVERY_WEBHOOK_SECRET`: secreto aleatorio de al menos 32 bytes para firmar trabajos y enlaces de baja.
+- `RESEND_API_KEY` y `RECOVERY_FROM_EMAIL`: envío de correo. La dirección remitente debe pertenecer a un dominio verificado en Resend.
+- `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY` y `VAPID_SUBJECT`: entrega Web Push. La clave privada permanece solamente en servidor.
+- `RECOVERY_SITE_URL`: URL de producción para generar enlaces de seguimiento.
+
+Los registros de recuperación tienen retención de 90 días en Redis. Se guarda solo el dato necesario para el recordatorio solicitado; no se usa para campañas. Cada correo incorpora una opción para cancelar el seguimiento. No se debe desplegar con secretos en archivos del repositorio.
+
+**Estado de infraestructura:** el código de las funciones ya está en el repositorio. La entrega real queda pendiente hasta conectar Redis, QStash, Resend, VAPID y las variables de entorno en el proyecto Vercel propietario. Sin esas credenciales, la API devuelve un aviso y no finge que el recordatorio quedó programado.
+
 ## Stack
 
 - [Astro 7](https://astro.build/) con salida estática (`trailingSlash: 'always'`) y una página HTML por ruta
