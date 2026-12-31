@@ -149,7 +149,7 @@ export function Hero() {
               height={1126}
               fetchPriority="high"
               draggable={false}
-              className="absolute left-1/2 top-1/2 w-[94%] max-w-none -translate-x-1/2 -translate-y-1/2 animate-float-slow drop-shadow-[0_30px_44px_rgba(15,23,42,0.24)] sm:w-[90%] lg:w-[98%]"
+              className="absolute left-1/2 top-1/2 w-[86%] max-w-none -translate-x-1/2 -translate-y-1/2 animate-float-slow drop-shadow-[0_30px_44px_rgba(15,23,42,0.24)] sm:w-[84%] lg:w-[84%]"
             />
           </div>
         </div>
