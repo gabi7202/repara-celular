@@ -24,7 +24,7 @@ const jsonLd = [pickupServiceJsonLd()];
         ReparaCel · Tapachula, Chiapas
       </p>
       <h1 class="mt-5 max-w-4xl font-display text-[38px] font-extrabold leading-[1.02] tracking-[-0.04em] text-ink sm:text-[56px]">
-        Reparación de celulares por colonia en Tapachula
+        Reparación coordinada de celulares en Tapachula
       </h1>
       <div class="mt-6 max-w-3xl rounded-3xl border border-emerald-200 bg-emerald-50 p-5 sm:p-6">
         <p class="text-[12px] font-extrabold uppercase tracking-[0.16em] text-emerald-800">Beneficio para colonias prioritarias</p>
@@ -37,14 +37,12 @@ const jsonLd = [pickupServiceJsonLd()];
         </p>
       </div>
       <p class="mt-5 max-w-3xl text-[16px] leading-relaxed text-slate-600 sm:text-[18px]">
-        Selecciona tu colonia para consultar la reparación de iPhone y Android, o solicitar
-        recolección y entrega GRATIS de tu equipo en las colonias participantes. Cada zona prioritaria
-        tiene una página independiente y un mensaje de WhatsApp con su nombre y código postal.
+        No necesitas desplazarte hasta un taller: dinos dónde estás y qué necesita tu celular. Coordinamos la recogida y devolución en las seis zonas prioritarias, con día y horario confirmados por WhatsApp.
       </p>
       <div class="mt-8 flex flex-col gap-3 sm:flex-row">
         <a href={whatsAppUrl(pickupMessage())} target="_blank" rel="noopener noreferrer"
           class="inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-2xl bg-wa px-6 py-3 text-[14.5px] font-bold text-white shadow-wa transition hover:-translate-y-0.5 hover:bg-wa-dark">
-          Agendar recolección y entrega GRATIS
+          Coordinar recogida y entrega
         </a>
         <a href="#colonias"
           class="inline-flex min-h-[52px] items-center justify-center rounded-2xl bg-white px-6 py-3 text-[14.5px] font-bold text-ink shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:ring-brand/30">
@@ -63,11 +61,10 @@ const jsonLd = [pickupServiceJsonLd()];
     <div class="mx-auto max-w-[1100px] px-4 sm:px-6 lg:px-8">
       <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-brand">Zonas prioritarias</p>
       <h2 class="mt-3 max-w-3xl font-display text-[30px] font-extrabold leading-tight tracking-[-0.03em] text-ink sm:text-[40px]">
-        Reparación de celulares cerca de ti
+        Atención coordinada en tu colonia
       </h2>
       <p class="mt-4 max-w-3xl text-[15px] leading-relaxed text-slate-600 sm:text-[16px]">
-        Estas son las colonias y fraccionamientos que priorizamos inicialmente en Tapachula.
-        Entra a tu zona para consultar la información y enviar una solicitud personalizada.
+        Consulta la cobertura disponible en tu zona. Cada página explica el servicio y prepara una solicitud con tu colonia y código postal.
       </p>
       <ul class="mt-8 grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
         {SERVICE_AREA_NEIGHBORHOODS.map((area) => (
