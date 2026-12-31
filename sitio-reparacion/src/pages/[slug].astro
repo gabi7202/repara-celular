@@ -39,10 +39,7 @@ const jsonLd = [areaServiceJsonLd(area.name, path)];
         Reparación de celulares en {area.name}, Tapachula
       </h1>
       <p class="mt-5 max-w-3xl text-[16px] leading-relaxed text-slate-600 sm:text-[18px]">
-        ¿Vives en {area.name} y necesitas reparar tu teléfono? En ReparaCel Tapachula puedes
-        consultar la reparación de iPhone y Android y solicitar una cotización por WhatsApp.
-        Esta colonia forma parte de nuestras zonas prioritarias con recolección y entrega GRATIS:
-        pasamos por tu celular y te lo devolvemos cuando esté reparado.
+        ¿Estás en {area.name} y necesitas reparar tu teléfono? No tienes que organizar tu día para acudir a un taller. En ReparaCel coordinamos la recogida de tu celular, confirmamos contigo el servicio y te lo devolvemos cuando esté reparado. Esta zona cuenta con recogida y entrega GRATIS, con horario programado por WhatsApp.
       </p>
       <div class="mt-5 flex flex-wrap gap-2 text-[12px] font-semibold text-slate-600">
         <span class="rounded-full bg-white px-3 py-2 ring-1 ring-slate-200">Colonia: {area.name}</span>
@@ -52,7 +49,7 @@ const jsonLd = [areaServiceJsonLd(area.name, path)];
       <div class="mt-8 flex flex-col gap-3 sm:flex-row">
         <a href={whatsAppUrl(pickupMessageForArea(area.name, area.postalCode))} target="_blank" rel="noopener noreferrer"
           class="inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-2xl bg-wa px-6 py-3 text-[14.5px] font-bold text-white shadow-wa transition hover:-translate-y-0.5 hover:bg-wa-dark">
-          Agendar recolección y entrega GRATIS en {area.name}
+          Coordinar recogida en {area.name}
         </a>
         <a href="/reparacion-iphone/"
           class="inline-flex min-h-[52px] items-center justify-center rounded-2xl bg-white px-6 py-3 text-[14.5px] font-bold text-ink shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:ring-brand/30">
@@ -76,7 +73,7 @@ const jsonLd = [areaServiceJsonLd(area.name, path)];
         </p>
         <a href={whatsAppUrl(pickupMessageForArea(area.name, area.postalCode))} target="_blank" rel="noopener noreferrer"
           class="mt-4 inline-flex min-h-[48px] items-center justify-center rounded-xl bg-emerald-700 px-5 py-3 text-[14px] font-bold text-white transition hover:bg-emerald-800">
-          Solicitar mi recolección GRATIS
+          Coordinar mi recogida
         </a>
       </div>
       <p class="mt-4 max-w-3xl text-[13px] leading-relaxed text-slate-500">
@@ -130,7 +127,7 @@ const jsonLd = [areaServiceJsonLd(area.name, path)];
       <div class="grid gap-8 rounded-3xl bg-ink p-6 text-white shadow-cta sm:grid-cols-[1fr_auto] sm:items-center sm:p-9">
         <div>
           <h2 class="font-display text-[26px] font-extrabold sm:text-[32px]">
-            ¿Necesitas recolección en {area.name}?
+            Coordinemos tu reparación en {area.name}
           </h2>
           <p class="mt-2 max-w-xl text-[14px] leading-relaxed text-slate-300">
             El beneficio de recolección y entrega es GRATIS en esta zona prioritaria.
