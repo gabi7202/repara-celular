@@ -33,10 +33,10 @@ import {
 } from '../lib/catalog';
 
 const HERO_TRUST = [
-  'Precios claros por modelo',
-  'Tiempo estimado 1 a 1.5 h',
-  'Recolección y entrega GRATIS',
-  'Atención en Tapachula',
+  'Atención coordinada en Tapachula',
+  'Precio confirmado antes de reparar',
+  'Recogida programada según cobertura',
+  'Opciones según modelo y pieza',
 ];
 
 /**
@@ -62,7 +62,7 @@ export function Hero() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
             </span>
-            Especialistas en iPhone
+            Reparación coordinada · Tapachula
           </span>
 
           {/* H1 con la palabra clave principal, distinto de la acción (CTA) del hero. */}
@@ -76,12 +76,12 @@ export function Hero() {
           </h1>
 
           <p className="mt-5 max-w-xl animate-fade-up font-display text-[20px] font-bold leading-snug tracking-[-0.02em] text-ink [animation-delay:120ms] sm:text-[23px]">
-            Elige tu modelo. Nosotros lo reparamos.
+            Tu día no tiene que detenerse por una reparación.
           </p>
           <p className="mt-2 max-w-xl animate-fade-up text-[15.5px] leading-relaxed text-slate-600 [animation-delay:160ms] sm:text-[17px]">
-            Pantalla, batería, tapa trasera, humedad, señal, liberación y más. Consulta los
-            servicios de tu iPhone con precios claros de opción digital: sin renta de plaza que
-            encarezca tu reparación.
+            Coordinamos la recogida de tu celular, confirmamos contigo la reparación y te
+            lo devolvemos. Atención en hoteles, domicilios y zonas participantes de Tapachula.
+            Consulta opciones y precios según tu modelo.
           </p>
 
           <div className="mt-8 flex animate-fade-up flex-col gap-3 [animation-delay:210ms] sm:flex-row sm:items-center">
@@ -89,7 +89,7 @@ export function Hero() {
               href="#modelos"
               className="group inline-flex h-[54px] items-center justify-center gap-2.5 rounded-2xl bg-ink px-6 text-[15px] font-bold text-white shadow-cta transition-all duration-300 hover:-translate-y-0.5 hover:bg-ink-soft active:translate-y-0 active:scale-[0.98]"
             >
-              Elegir mi modelo
+              Consultar reparaciones
               <span className="flex h-7 w-7 items-center justify-center rounded-full bg-white/10 transition-transform duration-300 group-hover:translate-y-0.5">
                 <ArrowDown className="h-4 w-4" />
               </span>
@@ -101,7 +101,7 @@ export function Hero() {
               className="inline-flex h-[54px] items-center justify-center gap-2.5 rounded-2xl bg-white px-6 text-[15px] font-bold text-ink shadow-sm ring-1 ring-slate-200 transition-all duration-300 hover:-translate-y-0.5 hover:ring-wa/40 active:translate-y-0 active:scale-[0.98]"
             >
               <WhatsAppIcon className="h-5 w-5 text-wa" />
-              Cotizar por WhatsApp
+              Coordinar mi atención
             </a>
           </div>
 
@@ -184,7 +184,7 @@ const STEPS: Step[] = [
   {
     num: '03',
     title: 'Cotiza por WhatsApp',
-    text: 'Escríbenos con tu modelo y servicio ya elegidos: confirmamos disponibilidad, precio final y te agendamos. Si no puedes venir, coordinamos la recolección.',
+    text: 'Cuéntanos dónde estás y qué necesita tu celular. Confirmamos cobertura, disponibilidad, precio y horario; si te conviene, coordinamos la recogida y devolución.',
     Icon: null,
   },
 ];
@@ -336,8 +336,8 @@ interface Feature {
 const FEATURES: Feature[] = [
   {
     Icon: BadgeCheck,
-    title: 'Precios claros por modelo',
-    text: 'Tarifas publicadas en pesos mexicanos según el modelo y la calidad de la pieza, con instalación incluida y sin renta de plaza.',
+    title: 'Precio antes de comenzar',
+    text: 'Revisamos tu solicitud, confirmamos el alcance y te compartimos el precio para que autorices antes de realizar el trabajo.',
   },
   {
     Icon: Layers,
@@ -346,13 +346,13 @@ const FEATURES: Feature[] = [
   },
   {
     Icon: Clock3,
-    title: 'Servicios en 1 a 1.5 h',
-    text: 'Los trabajos con precio publicado tienen un tiempo estimado de una hora a hora y media.',
+    title: 'Tiempo estimado confirmado',
+    text: 'Te indicamos el tiempo previsto según el servicio, la disponibilidad de la pieza y la coordinación del traslado.',
   },
   {
     Icon: ScanSearch,
-    title: 'Diagnóstico primero',
-    text: 'Revisamos tu iPhone y te explicamos qué tiene antes de intervenir; nada se hace sin tu autorización.',
+    title: 'Autorización antes de reparar',
+    text: 'Conoces el precio y el trabajo propuesto antes de dar tu aprobación. No realizamos trabajos adicionales sin consultarte.',
   },
 ];
 
@@ -368,9 +368,9 @@ const TRUST_STATS = [
     caption: 'Con tarifas por pantalla, batería y otros servicios; el resto se cotiza por WhatsApp.',
   },
   {
-    label: 'Tiempo estimado',
-    value: '1 a 1.5 horas',
-    caption: 'En los servicios con precio publicado y pieza disponible.',
+    label: 'Atención',
+    value: 'Coordinada',
+    caption: 'Confirmamos ubicación, disponibilidad y horario antes de recoger tu equipo.',
   },
 ];
 
@@ -448,8 +448,8 @@ interface DigitalPerk {
 const DIGITAL_PERKS: DigitalPerk[] = [
   {
     Icon: Store,
-    title: 'Sin local en plaza',
-    text: 'No pagamos renta de un local en plaza ni mostrador. Ese gasto no se suma a tu reparación.',
+    title: 'Atención desde tu ubicación',
+    text: 'En lugar de hacerte perder tiempo buscando un taller, coordinamos contigo el punto y horario de recogida según la cobertura disponible.',
   },
   {
     Icon: Layers,
@@ -458,8 +458,8 @@ const DIGITAL_PERKS: DigitalPerk[] = [
   },
   {
     Icon: Globe,
-    title: 'Atención digital, sin filas',
-    text: 'Elige tu modelo, compara opciones y cotiza por WhatsApp con un mensaje ya preparado.',
+    title: 'Coordinación sencilla',
+    text: 'Comparte tu modelo y ubicación por WhatsApp. Te orientamos sobre el servicio y coordinamos los siguientes pasos.',
   },
   {
     Icon: Truck,
@@ -488,12 +488,11 @@ export function DigitalSection() {
             <h2 className="mt-4 font-display text-[32px] font-extrabold leading-[1.04] tracking-[-0.035em] text-ink sm:text-[42px] xl:text-[46px]">
               La opción digital{' '}
               <span className="block bg-linear-to-r from-brand to-cyan bg-clip-text text-transparent">
-                más económica
+                a tu ritmo
               </span>
             </h2>
             <p className="mt-4 max-w-xl text-[15.5px] leading-relaxed text-slate-600 sm:text-[17px]">
-              Un local en plaza tiene renta alta y gastos que terminan sumándose a cada reparación.
-              Nosotros trabajamos de forma digital: sin vitrina ni renta de plaza, esos costos no se
+              No necesitas organizar tu día alrededor de una visita al taller. Coordinamos la atención desde tu ubicación, con información clara del servicio, precio y horario antes de comenzar. no se
               trasladan a tu bolsillo.
             </p>
             <p className="mt-3 max-w-xl text-[15.5px] leading-relaxed text-slate-600 sm:text-[17px]">
