@@ -48,7 +48,7 @@ const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\
     </script>
     <meta name="theme-color" content="#071226" />
     <meta name="application-name" content="ReparaCel Tapachula" />
-    <meta name="reparacel-vapid-public-key" content={import.meta.env.PUBLIC_VAPID_PUBLIC_KEY ?? ''} />
+
     <link rel="icon" type="image/png" href="/logo-reparacel.png" />
     <link rel="apple-touch-icon" href="/logo-reparacel.png" />
 
@@ -179,7 +179,7 @@ const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\
                 disabled
                 class="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-2xl bg-ink px-5 py-3 text-[13.5px] font-extrabold text-white shadow-cta transition hover:-translate-y-0.5 hover:bg-brand active:scale-[0.985] disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:translate-y-0"
               >
-                Activar notificaciones y recordarme
+                Activar Push y programar recordatorio
               </button>
               <button
                 id="reparacel-reminder-later"
@@ -187,13 +187,13 @@ const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\
                 disabled
                 class="inline-flex min-h-[50px] items-center justify-center gap-2 rounded-2xl border border-slate-200 bg-white px-5 py-3 text-[13px] font-bold text-slate-700 transition hover:border-slate-300 hover:bg-paper active:scale-[0.985] disabled:cursor-not-allowed disabled:opacity-40"
               >
-                No activar notificaciones; envíenme el correo
+                Programar el mismo recordatorio solo por correo
               </button>
             </div>
           </form>
 
           <p id="reparacel-reminder-footnote" class="mt-4 text-center text-[10.5px] leading-relaxed text-slate-400">
-            Las dos opciones programan el mismo seguimiento por correo. Las notificaciones del navegador son un canal adicional y opcional.
+            En ambas opciones se programa el mismo correo de seguimiento para dentro de 30 minutos. Push es un aviso adicional; si lo rechazas, el correo se envía igualmente.
           </p>
           <p class="mt-3 text-center text-[11px] font-semibold text-slate-400">
             Tu correo se utiliza únicamente para este recordatorio.
@@ -297,8 +297,12 @@ const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\
           return Uint8Array.from(raw, (char) => char.charCodeAt(0));
         };
         const getPushSubscription = async () => {
-          const publicKey = document.querySelector('meta[name="reparacel-vapid-public-key"]')?.getAttribute('content') || '';
-          if (!publicKey || !('serviceWorker' in navigator) || !('PushManager' in window)) return null;
+          if (!('serviceWorker' in navigator) || !('PushManager' in window)) return null;
+          const configResponse = await fetch('/api/recovery-config', { cache: 'no-store' });
+          if (!configResponse.ok) return null;
+          const config = await configResponse.json();
+          const publicKey = typeof config.publicKey === 'string' ? config.publicKey : '';
+          if (!publicKey) return null;
           const registration = await navigator.serviceWorker.register('/notifications-sw.js', { scope: '/' });
           const existing = await registration.pushManager.getSubscription();
           if (existing) return existing.toJSON();
@@ -310,6 +314,9 @@ const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\
         };
         const saveRecovery = async (withNotifications) => {
           const email = emailInput.value.trim().toLowerCase();
+          if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/notifications-sw.js', { scope: '/' }).catch(() => undefined);
+          }
           const pushSubscription = withNotifications ? await getPushSubscription().catch(() => null) : null;
           const payload = {
             action: 'create',
@@ -334,8 +341,10 @@ const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\
           });
           hide();
           showToast(withNotifications && pushSubscription
-            ? 'Listo. En 30 minutos recibirás el recordatorio por correo y una notificación.'
-            : 'Listo. En 30 minutos recibirás el mismo recordatorio por correo.');
+            ? 'Listo. En 30 minutos recibirás el correo y una notificación Push.'
+            : withNotifications
+              ? 'El correo quedó programado. Push aún no está disponible o el navegador no autorizó la suscripción.'
+              : 'Listo. En 30 minutos recibirás el mismo recordatorio por correo.');
         };
         const requestAndSchedule = async (withNotifications) => {
           if (enable.disabled || later.disabled) return;
@@ -348,8 +357,10 @@ const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\
           try {
             let granted = false;
             if (withNotifications && 'Notification' in window) {
-              try { granted = await Notification.requestPermission() === 'granted'; }
-              catch { granted = false; }
+              try {
+                granted = Notification.permission === 'granted' ||
+                  (Notification.permission === 'default' && await Notification.requestPermission() === 'granted');
+              } catch { granted = false; }
             }
             await saveRecovery(granted);
           } catch (error) {
