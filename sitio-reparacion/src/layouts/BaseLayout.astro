@@ -125,7 +125,10 @@ const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\
               <span class="h-1.5 w-1.5 rounded-full bg-cyan-300"></span>
               Seguimiento ReparaCel
             </span>
-            <span class="text-[11px] font-semibold tracking-wide text-white/55">TAPACHULA</span>
+            <div class="flex items-center gap-2">
+              <span class="text-[11px] font-semibold tracking-wide text-white/55">TAPACHULA</span>
+              <button id="reparacel-reminder-dismiss" type="button" aria-label="Cerrar recordatorio" class="flex h-8 w-8 items-center justify-center rounded-full border border-white/15 bg-white/[0.08] text-lg leading-none text-white/80 transition hover:bg-white/15 hover:text-white">×</button>
+            </div>
           </div>
           <div class="relative mt-7 flex items-center gap-4">
             <span class="reparacel-reminder-orbit flex h-[62px] w-[62px] shrink-0 items-center justify-center rounded-[22px] border border-white/15 bg-white/10 shadow-[0_12px_36px_-15px_rgba(22,182,245,0.65)]">
@@ -205,6 +208,8 @@ const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\
         const emailInput = document.getElementById('reparacel-reminder-email');
         const consentInput = document.getElementById('reparacel-reminder-consent');
         const enable = document.getElementById('reparacel-reminder-enable');
+        const dismissButton = document.getElementById('reparacel-reminder-dismiss');
+        const footnote = document.getElementById('reparacel-reminder-footnote');
         const copy = document.getElementById('reparacel-reminder-copy');
         const modelBadge = document.getElementById('reparacel-reminder-model');
         const serviceBadge = document.getElementById('reparacel-reminder-service');
@@ -236,9 +241,30 @@ const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\
           toast.classList.remove('hidden');
           window.setTimeout(() => toast.classList.add('hidden'), duration);
         };
+        let recoveryAvailable = false;
+        let pushAvailable = false;
         const syncForm = () => {
-          const valid = emailInput.checkValidity() && emailInput.value.trim().length > 0 && consentInput.checked;
+          const valid = emailInput.checkValidity() && emailInput.value.trim().length > 0 &&
+            consentInput.checked && recoveryAvailable;
           enable.disabled = !valid;
+        };
+        const refreshCapabilities = async () => {
+          try {
+            const response = await fetch('/api/recovery-config', { cache: 'no-store' });
+            const config = response.ok ? await response.json() : {};
+            recoveryAvailable = config.recoveryAvailable === true;
+            pushAvailable = config.pushAvailable === true;
+            if (footnote && !recoveryAvailable) {
+              footnote.textContent = 'El recordatorio todavía se está conectando. Puedes cerrar esta ventana y continuar tu cotización por WhatsApp.';
+            } else if (footnote && !pushAvailable) {
+              footnote.textContent = 'El correo de seguimiento está disponible. Las notificaciones Push se activarán cuando el servicio del navegador esté configurado.';
+            }
+          } catch {
+            recoveryAvailable = false;
+            pushAvailable = false;
+            if (footnote) footnote.textContent = 'No pudimos verificar el servicio de recordatorios. Puedes continuar por WhatsApp sin guardar tus datos.';
+          }
+          syncForm();
         };
         const routeModel = document.querySelector('[data-intent-model]')?.getAttribute('data-intent-model') || '';
         const routePath = window.location.pathname;
@@ -343,7 +369,7 @@ const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\
           enable.textContent = 'Preparando seguimiento…';
           try {
             let granted = false;
-            if ('Notification' in window) {
+            if (pushAvailable && 'Notification' in window) {
               try {
                 granted = Notification.permission === 'granted' ||
                   (Notification.permission === 'default' && await Notification.requestPermission() === 'granted');
@@ -364,7 +390,14 @@ const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\
         consentInput.addEventListener('change', syncForm);
         enable.addEventListener('click', requestAndSchedule);
         form.addEventListener('submit', (event) => event.preventDefault());
+        const dismissPrompt = () => {
+          updateIntent({ dismissed: true });
+          try { sessionStorage.removeItem('reparacel-prompted:' + routePath + '|' + intent?.service); } catch {}
+          hide();
+        };
+        dismissButton?.addEventListener('click', dismissPrompt);
         syncForm();
+        refreshCapabilities();
 
         document.addEventListener('click', (event) => {
           const target = event.target instanceof Element ? event.target : null;
