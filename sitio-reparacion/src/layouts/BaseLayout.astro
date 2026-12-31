@@ -104,7 +104,172 @@ const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\
       <FloatingWhatsApp />
     </div>
 
+    <aside
+      id="reparacel-reminder"
+      class="fixed bottom-4 left-4 z-[60] hidden w-[min( calc(100vw - 2rem), 390px)] rounded-[22px] border border-slate-200/80 bg-white p-4 shadow-[0_24px_70px_-24px_rgba(7,18,38,0.38)] sm:bottom-6 sm:left-6 sm:p-5"
+      aria-live="polite"
+      aria-label="Recordatorio de cotización"
+    >
+      <div class="flex items-start gap-3">
+        <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-blue-50 text-brand ring-1 ring-blue-100">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="h-5 w-5" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg>
+        </span>
+        <div class="min-w-0 flex-1">
+          <p class="text-[14px] font-extrabold text-ink">¿Quieres retomar tu cotización?</p>
+          <p id="reparacel-reminder-copy" class="mt-1 text-[12.5px] leading-relaxed text-slate-600">
+            Podemos recordarte el modelo y servicio que estabas consultando.
+          </p>
+        </div>
+        <button id="reparacel-reminder-close" type="button" class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-slate-400 transition hover:bg-slate-100 hover:text-ink" aria-label="Cerrar recordatorio">×</button>
+      </div>
+      <div class="mt-4 flex flex-wrap items-center gap-2">
+        <button id="reparacel-reminder-enable" type="button" class="inline-flex min-h-10 items-center justify-center rounded-xl bg-ink px-4 py-2 text-[12.5px] font-bold text-white transition hover:bg-brand active:scale-[0.98]">
+          Activar recordatorio
+        </button>
+        <button id="reparacel-reminder-later" type="button" class="inline-flex min-h-10 items-center justify-center rounded-xl px-3 py-2 text-[12.5px] font-semibold text-slate-500 transition hover:bg-slate-100 hover:text-ink">
+          Ahora no
+        </button>
+      </div>
+      <p class="mt-3 text-[10.5px] leading-relaxed text-slate-400">
+        Solo con tu permiso. El interés se guarda en este dispositivo; no compartimos tu navegación. El recordatorio funciona mientras el sitio permanezca abierto o cuando vuelvas a visitarlo.
+      </p>
+    </aside>
+
+    <div id="reparacel-reminder-toast" class="pointer-events-none fixed bottom-24 left-4 z-[61] hidden max-w-[min(90vw,360px)] rounded-2xl bg-ink px-4 py-3 text-[12.5px] font-semibold text-white shadow-cta sm:bottom-28 sm:left-6" role="status"></div>
+
     <script>
+      // Seguimiento privado de intención: solo localStorage y notificaciones tras permiso explícito.
+      (() => {
+        const STORAGE_KEY = 'reparacel-intent-reminder-v1';
+        const panel = document.getElementById('reparacel-reminder');
+        const copy = document.getElementById('reparacel-reminder-copy');
+        const enable = document.getElementById('reparacel-reminder-enable');
+        const later = document.getElementById('reparacel-reminder-later');
+        const close = document.getElementById('reparacel-reminder-close');
+        const toast = document.getElementById('reparacel-reminder-toast');
+        if (!panel || !enable || !later || !close) return;
+
+        const read = () => {
+          try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null'); }
+          catch { return null; }
+        };
+        const write = (value) => {
+          try { localStorage.setItem(STORAGE_KEY, JSON.stringify(value)); }
+          catch { /* El sitio sigue funcionando aunque el almacenamiento esté bloqueado. */ }
+        };
+        const hide = () => panel.classList.add('hidden');
+        const showToast = (message) => {
+          if (!toast) return;
+          toast.textContent = message;
+          toast.classList.remove('hidden');
+          window.setTimeout(() => toast.classList.add('hidden'), 4200);
+        };
+        const routeModel = document.querySelector('[data-intent-model]')?.getAttribute('data-intent-model');
+        const routePath = window.location.pathname;
+        let intent = read();
+
+        if (routeModel && routePath.startsWith('/reparacion-iphone/')) {
+          if (!intent || intent.path !== routePath || intent.stage === 'contact_opened') {
+            intent = { model: routeModel, service: '', option: '', path: routePath, updatedAt: Date.now(), stage: 'model', optedIn: false, dismissed: false, dueAt: 0, notified: false };
+            write(intent);
+          } else {
+            intent.model = routeModel;
+            intent.updatedAt = Date.now();
+            write(intent);
+          }
+        }
+
+        const updateIntent = (patch) => {
+          intent = { ...(intent || {}), ...patch, updatedAt: Date.now() };
+          write(intent);
+        };
+        const updateCopy = () => {
+          const parts = [intent?.model, intent?.service, intent?.option].filter(Boolean);
+          if (copy) copy.textContent = parts.length
+            ? 'Vimos que consultabas ' + parts.join(' · ') + '. Si todavía necesitas la reparación, podemos avisarte para que retomes la cotización.'
+            : 'Podemos recordarte el modelo y servicio que estabas consultando.';
+        };
+        const showPrompt = () => {
+          if (!intent || !intent.model || !intent.service || intent.dismissed || intent.optedIn || !('Notification' in window)) return;
+          updateCopy();
+          panel.classList.remove('hidden');
+        };
+        const scheduleReminder = () => {
+          const current = read();
+          if (!current?.optedIn || current.notified || !current.dueAt || Notification.permission !== 'granted') return;
+          const wait = Math.max(0, current.dueAt - Date.now());
+          window.setTimeout(() => {
+            const latest = read();
+            if (!latest?.optedIn || latest.notified || latest.stage === 'contact_opened' || Notification.permission !== 'granted') return;
+            try {
+              const note = new Notification('ReparaCel · Tu cotización sigue aquí', {
+                body: [latest.model, latest.service].filter(Boolean).join(' · ') + '. Puedes retomar tu consulta cuando quieras.',
+                icon: '/logo-reparacel.png',
+                tag: 'reparacel-cotizacion',
+                data: { url: latest.path || '/' }
+              });
+              note.onclick = () => { window.focus(); window.location.href = latest.path || '/'; note.close(); };
+              write({ ...latest, notified: true, dueAt: 0 });
+            } catch { /* El navegador puede bloquear notificaciones aunque exista permiso. */ }
+          }, wait);
+        };
+
+        document.addEventListener('click', (event) => {
+          const target = event.target instanceof Element ? event.target : null;
+          if (!target) return;
+
+          const serviceButton = target.closest('[data-intent-service]');
+          if (serviceButton && routeModel) {
+            const service = serviceButton.getAttribute('data-intent-service') || '';
+            updateIntent({ model: routeModel, service, option: '', path: routePath, stage: 'service', dismissed: false });
+            if (!intent.optedIn) window.setTimeout(showPrompt, 9000);
+          }
+
+          const optionButton = target.closest('[data-intent-option]');
+          if (optionButton && routeModel && intent?.service) {
+            updateIntent({ option: optionButton.getAttribute('data-intent-option') || '' });
+            updateCopy();
+          }
+
+          const whatsappLink = target.closest('a[href*="wa.me/"]');
+          if (whatsappLink && intent?.model) {
+            updateIntent({ stage: 'contact_opened', dueAt: 0 });
+            hide();
+          }
+        }, true);
+
+        enable.addEventListener('click', async () => {
+          if (!('Notification' in window)) {
+            showToast('Este navegador no admite notificaciones. Tu selección permanece guardada en este dispositivo.');
+            hide();
+            return;
+          }
+          try {
+            const permission = await Notification.requestPermission();
+            if (permission !== 'granted') {
+              updateIntent({ dismissed: true, optedIn: false, dueAt: 0 });
+              hide();
+              showToast('No activamos notificaciones. Puedes seguir cotizando normalmente por WhatsApp.');
+              return;
+            }
+            updateIntent({ optedIn: true, dismissed: false, notified: false, dueAt: Date.now() + 30 * 60 * 1000 });
+            hide();
+            showToast('Listo. Te recordaremos esta consulta una sola vez dentro de 30 minutos si sigues sin abrir WhatsApp.');
+            scheduleReminder();
+          } catch {
+            showToast('No fue posible activar las notificaciones en este navegador.');
+          }
+        });
+        const dismiss = () => {
+          updateIntent({ dismissed: true, dueAt: 0 });
+          hide();
+        };
+        later.addEventListener('click', dismiss);
+        close.addEventListener('click', dismiss);
+
+        if (intent?.optedIn && intent.dueAt && !intent.notified) scheduleReminder();
+      })();
+
       // Fondo de la cabecera al hacer scroll (atributo data-scrolled → clases de Tailwind).
       const header = document.getElementById('site-header');
       if (header) {
