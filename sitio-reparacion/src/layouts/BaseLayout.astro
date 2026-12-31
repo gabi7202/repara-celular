@@ -297,7 +297,7 @@ const serializeJsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, '\
           if (serviceBadge) serviceBadge.textContent = service + (intent?.option ? ' · ' + intent.option : '');
         };
         const showPrompt = () => {
-          if (!intent?.model || !intent?.service || intent.stage === 'contact_opened' || intent.leadId || !panel.classList.contains('hidden')) return;
+          if (!intent?.model || !intent?.service || intent.stage === 'contact_opened' || intent.dismissed || intent.leadId || !panel.classList.contains('hidden')) return;
           const promptKey = routePath + '|' + intent.service;
           try {
             if (sessionStorage.getItem('reparacel-prompted:' + promptKey) === '1') return;
