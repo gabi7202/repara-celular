@@ -218,10 +218,10 @@ export function ModelPage({ slug }: { slug: string }) {
                       href="/#preguntas"
                       className="font-semibold text-slate-600 underline decoration-slate-300 decoration-2 underline-offset-2 transition hover:text-brand hover:decoration-brand"
                     >
-                      ¿Por qué son más económicos?
+                      ¿Cómo coordinamos tu atención?
                     </a>{' '}
-                    Sin local en plaza ni renta alta que sumar: pagas la pieza que eliges y el
-                    trabajo.
+                    Comparte tu ubicación por WhatsApp. Confirmamos cobertura, disponibilidad,
+                    precio y horario antes de programar la recogida.
                   </span>
                 </p>
                 <p className="mt-2.5 flex items-start gap-2 text-[12px] leading-relaxed text-slate-500">
