@@ -56,6 +56,10 @@ export default async function handler(req: any, res: any) {
     const count = Number(await redisCommand('INCR', rateKey));
     if (count === 1) await redisCommand('EXPIRE', rateKey, 3600);
     if (count > 6) return json(res, 429, { ok: false, message: 'Ya registramos varias consultas desde este dispositivo. Inténtalo más tarde.' });
+    const emailRateKey = 'reparacel:recovery:email:' + createHash('sha256').update(email).digest('hex');
+    const emailCount = Number(await redisCommand('INCR', emailRateKey));
+    if (emailCount === 1) await redisCommand('EXPIRE', emailRateKey, 86400);
+    if (emailCount > 2) return json(res, 429, { ok: false, message: 'Ya se programaron recordatorios recientes para este correo. Revisa tu bandeja de entrada.' });
 
     const id = randomUUID();
     const now = Date.now();
