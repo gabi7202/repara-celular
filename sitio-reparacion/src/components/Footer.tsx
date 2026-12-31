@@ -5,9 +5,9 @@ import { WhatsAppIcon } from './icons';
 
 const FOOTER_LINKS = [
   { href: '/reparacion-iphone/', label: 'Reparación de iPhone por modelo' },
-  { href: '/servicio-recoleccion-cerca-de-ti/', label: 'Reparación por colonia en Tapachula' },
+  { href: '/servicio-recoleccion-cerca-de-ti/', label: 'Atención por colonia en Tapachula' },
   { href: '/#android', label: 'Reparación de Android' },
-  { href: '/#digital', label: 'Sin renta de plaza' },
+  { href: '/#digital', label: 'Atención coordinada' },
   { href: '/#como-funciona', label: 'Cómo funciona' },
   { href: '/#preguntas', label: 'Preguntas frecuentes' },
 ];
