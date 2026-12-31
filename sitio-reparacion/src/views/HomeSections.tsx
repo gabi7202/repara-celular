@@ -6,6 +6,10 @@ import {
   Clock3,
   ChevronRight,
   Globe,
+  Hotel,
+  CreditCard,
+  MapPin,
+  ShieldCheck,
   Layers,
   ListChecks,
   MapPin,
@@ -185,6 +189,80 @@ const STEPS: Step[] = [
     Icon: null,
   },
 ];
+
+export function VisitorServiceSection() {
+  const visitorMessage = [
+    'Hola, estoy de visita en Tapachula y necesito reparar mi celular.',
+    'Hotel y ubicación: ___.',
+    'Marca y modelo: ___.',
+    'Falla: ___.',
+    'Quiero consultar la recogida y entrega gratuita en mi hotel.',
+    'Por favor, confirmen disponibilidad, precio y horario. Entiendo que el pago se realiza al recibir el equipo reparado y puedo pagar con tarjeta, transferencia o efectivo.',
+  ].join('\\n');
+
+  return (
+    <section className="relative overflow-hidden border-y border-slate-200/70 bg-white py-14 sm:py-20">
+      <div aria-hidden className="pointer-events-none absolute -right-24 top-0 h-72 w-72 rounded-full bg-cyan-100/70 blur-3xl" />
+      <div className="relative mx-auto grid max-w-[1200px] gap-8 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-14 lg:px-8">
+        <div>
+          <span className="inline-flex items-center gap-2 rounded-full bg-emerald-50 px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-emerald-800 ring-1 ring-emerald-200">
+            <Hotel className="h-3.5 w-3.5" />
+            Atención especial a visitantes
+          </span>
+          <h2 className="mt-4 max-w-2xl font-display text-[32px] font-extrabold leading-[1.05] tracking-[-0.035em] text-ink sm:text-[42px]">
+            ¿Estás de visita en Tapachula y tu celular necesita reparación?
+          </h2>
+          <p className="mt-4 max-w-2xl text-[15.5px] leading-relaxed text-slate-600 sm:text-[17px]">
+            No necesitas desplazarte ni interrumpir tu viaje. Podemos acudir a tu hotel, recoger tu
+            equipo, repararlo y devolvértelo. Queremos contribuir a que tu estancia en Tapachula
+            sea lo más cómoda y agradable posible.
+          </p>
+          <p className="mt-3 text-[15px] font-bold text-emerald-800">
+            La recogida y la entrega en tu hotel son gratuitas.
+          </p>
+          <a
+            href={whatsAppUrl(visitorMessage)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-7 inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-2xl bg-ink px-6 py-3 text-[14.5px] font-bold text-white shadow-cta transition hover:-translate-y-0.5 hover:bg-ink-soft"
+          >
+            <WhatsAppIcon className="h-5 w-5" />
+            Solicitar atención desde mi hotel
+          </a>
+          <a href="/reparacion-de-celulares-para-visitantes-tapachula/" className="mt-4 block text-[13.5px] font-bold text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand">
+            Conocer el servicio para visitantes
+          </a>
+        </div>
+
+        <div className="rounded-[28px] bg-paper p-6 ring-1 ring-slate-200/80 sm:p-8">
+          <h3 className="font-display text-[21px] font-extrabold text-ink">Cómodo y sencillo durante tu estancia</h3>
+          <ul className="mt-5 space-y-4">
+            <li className="flex items-start gap-3">
+              <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white text-brand ring-1 ring-slate-200"><MapPin className="h-5 w-5" /></span>
+              <span><strong className="block text-[14px] text-ink">Recogemos tu celular en el hotel</strong><span className="text-[13px] leading-relaxed text-slate-600">Coordinamos contigo la ubicación y el horario.</span></span>
+            </li>
+            <li className="flex items-start gap-3">
+              <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white text-brand ring-1 ring-slate-200"><ShieldCheck className="h-5 w-5" /></span>
+              <span><strong className="block text-[14px] text-ink">Precio confirmado antes de reparar</strong><span className="text-[13px] leading-relaxed text-slate-600">Te informamos el costo y esperamos tu autorización.</span></span>
+            </li>
+            <li className="flex items-start gap-3">
+              <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white text-brand ring-1 ring-slate-200"><CreditCard className="h-5 w-5" /></span>
+              <span><strong className="block text-[14px] text-ink">Pagas cuando recibes tu equipo</strong><span className="text-[13px] leading-relaxed text-slate-600">Aceptamos tarjeta, transferencia o efectivo.</span></span>
+            </li>
+          </ul>
+          <div className="mt-6 border-t border-slate-200 pt-5">
+            <p className="text-[13px] font-bold text-ink">For visitors · English service</p>
+            <p className="mt-1 text-[13px] leading-relaxed text-slate-600">
+              Visiting Tapachula? We can pick up your phone at your hotel, arrange the repair and
+              return it to you. Hotel pickup and delivery are free. Pay when your repaired phone is
+              returned: card, bank transfer or cash.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
 
 export function HowItWorksSection() {
   return (
