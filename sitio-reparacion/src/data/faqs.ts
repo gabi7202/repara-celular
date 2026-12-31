@@ -15,9 +15,9 @@ export const FAQS: FaqItem[] = [
       'Los precios de la web son orientativos y ya incluyen instalación. Al revisar tu iPhone confirmamos el precio final y cualquier detalle antes de empezar: nunca se realiza un trabajo que no hayas autorizado.',
   },
   {
-    question: '¿Por qué sus precios son más económicos que en una plaza?',
+    question: '¿Cómo funciona la recogida y entrega de mi celular?',
     answer:
-      'Porque no tenemos local en una plaza ni pagamos renta alta: operamos de forma digital y ese gasto fijo no se suma a tu reparación. El ahorro no está en la calidad de la pieza: la opción más económica es la Incell, la más accesible, y también puedes elegir OEM, OLED, OLED Premium u original de equipo según tu modelo, cada una con su precio publicado o a cotizar. Revisamos tu iPhone y te confirmamos el precio final y el tiempo antes de empezar.',
+      'En las seis colonias prioritarias, la recogida y la entrega son gratuitas. Nos compartes tu ubicación, modelo y servicio por WhatsApp; confirmamos cobertura, disponibilidad y horario. En hoteles y otras ubicaciones también puedes consultar la atención, siempre con confirmación previa. El precio de la reparación se confirma antes de comenzar y no realizamos trabajos adicionales sin tu autorización.',
   },
   {
     question: '¿Ofrecen recolección a domicilio?',
