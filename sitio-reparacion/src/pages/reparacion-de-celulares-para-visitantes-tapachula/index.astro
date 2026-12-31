@@ -4,7 +4,9 @@ import { SITE, whatsAppUrl } from '../../lib/catalog';
 
 const path = '/reparacion-de-celulares-para-visitantes-tapachula/';
 const title = 'Reparación de celulares en hoteles de Tapachula | ReparaCel';
-const description = '¿Visitas Tapachula? Recogemos tu iPhone o celular en tu hotel, lo reparamos y te lo devolvemos sin costo de traslado. Pagas al recibir: tarjeta, transferencia o efectivo.';
+const description = '¿Visitas Tapachula? Reparación de celulares con recogida y entrega GRATIS en tu hotel. Servicio estimado hasta 2 horas, sujeto a distancia y reparación. Pagas al recibir.';
+const translateUrl = `https://translate.google.com/translate?sl=es&tl=en&u=${encodeURIComponent('https://reparaciondecelulares.vercel.app' + path)}`;
+const mapUrl = 'https://maps.app.goo.gl/61hF7yrRbuFo7tmFA?g_st=ac';
 const visitorMessage = [
   'Hola, estoy de visita en Tapachula y necesito reparar mi celular.',
   'Hotel y ubicación: ___.',
@@ -52,6 +54,14 @@ const jsonLd = [
       <nav aria-label="Ruta de navegación" class="text-[12.5px] font-medium text-slate-500">
         <a href="/" class="hover:text-ink">Inicio</a><span class="px-2">/</span><span aria-current="page" class="font-semibold text-ink">Atención a visitantes</span>
       </nav>
+      <div class="mt-6 flex flex-wrap items-center gap-3">
+        <a href={translateUrl} target="_blank" rel="noopener noreferrer" lang="en" aria-label="Traducir esta página con Google Translate" class="inline-flex min-h-[42px] items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2 text-[13px] font-bold text-ink shadow-sm transition hover:border-brand/40 hover:text-brand">
+          <span aria-hidden="true">文</span> Translate this page
+        </a>
+        <a href={mapUrl} target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[42px] items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2 text-[13px] font-bold text-ink shadow-sm transition hover:border-brand/40 hover:text-brand">
+          <span aria-hidden="true">⌖</span> Ver perfil y ubicación en Google Maps
+        </a>
+      </div>
       <span class="mt-7 inline-flex items-center gap-2 rounded-full bg-emerald-50 px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-emerald-800 ring-1 ring-emerald-200">
         Atención especial a visitantes · Tapachula
       </span>
@@ -80,6 +90,29 @@ const jsonLd = [
         disponibilidad y horario por WhatsApp. El precio de la reparación se confirma antes de
         comenzar y no realizamos trabajos adicionales sin tu autorización.
       </p>
+    </div>
+  </section>
+
+  <section class="bg-slate-50 py-12 sm:py-16">
+    <div class="mx-auto grid max-w-[1050px] gap-6 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:px-8">
+      <div>
+        <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-brand">Ubicación y cobertura</p>
+        <h2 class="mt-3 font-display text-[28px] font-extrabold leading-tight tracking-[-0.03em] text-ink sm:text-[34px]">Atención en Tapachula, Chiapas</h2>
+        <p class="mt-3 text-[14px] leading-relaxed text-slate-600">Coordinamos la recogida y devolución directamente en tu hotel dentro de Tapachula. Comparte el nombre del hotel o tu ubicación por WhatsApp para confirmar cobertura, distancia y horario.</p>
+        <a href={mapUrl} target="_blank" rel="noopener noreferrer" class="mt-5 inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-[13.5px] font-bold text-ink ring-1 ring-slate-200 transition hover:ring-brand/40">
+          Consultar nuestro perfil en Google Maps
+        </a>
+      </div>
+      <div class="rounded-[26px] bg-white p-6 ring-1 ring-slate-200 sm:p-8">
+        <div class="flex items-start gap-4">
+          <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-emerald-50 text-xl text-emerald-800" aria-hidden="true">◷</span>
+          <div>
+            <h3 class="font-display text-[20px] font-extrabold text-ink">Tiempo estimado: hasta 2 horas</h3>
+            <p class="mt-2 text-[14px] leading-relaxed text-slate-600">El tiempo aproximado del servicio puede ser de hasta 2 horas, según la distancia del hotel, el traslado y el tipo de reparación. Confirmamos el tiempo estimado contigo antes de recoger el equipo.</p>
+          </div>
+        </div>
+        <p class="mt-5 border-t border-slate-200 pt-4 text-[12.5px] leading-relaxed text-slate-500">El tiempo puede variar si la reparación requiere diagnóstico especializado, piezas o un trabajo técnico adicional. No iniciamos ningún trabajo sin tu autorización.</p>
+      </div>
     </div>
   </section>
 
@@ -127,6 +160,7 @@ const jsonLd = [
         <details class="py-5"><summary class="cursor-pointer font-bold text-ink">¿La recogida y entrega en el hotel tienen algún costo?</summary><p class="mt-3 text-[14px] leading-relaxed text-slate-600">No. La recogida y la devolución en hoteles de Tapachula son gratuitas. Es necesario confirmar disponibilidad y horario por WhatsApp.</p></details>
         <details class="py-5"><summary class="cursor-pointer font-bold text-ink">¿Tengo que pagar antes de que reparen mi celular?</summary><p class="mt-3 text-[14px] leading-relaxed text-slate-600">No. Primero revisamos el equipo y confirmamos el precio. Pagas cuando recibes tu celular reparado.</p></details>
         <details class="py-5"><summary class="cursor-pointer font-bold text-ink">¿Qué formas de pago aceptan?</summary><p class="mt-3 text-[14px] leading-relaxed text-slate-600">Puedes pagar con tarjeta, transferencia bancaria o efectivo al recibir tu equipo.</p></details>
+        <details class="py-5"><summary class="cursor-pointer font-bold text-ink">¿Cuánto tiempo tarda el servicio?</summary><p class="mt-3 text-[14px] leading-relaxed text-slate-600">El tiempo estimado puede ser de hasta 2 horas, según la distancia del hotel, el traslado y el tipo de reparación. Te confirmamos el tiempo aproximado al coordinar la recogida.</p></details>
         <details class="py-5"><summary class="cursor-pointer font-bold text-ink">¿Puedo comunicarme en inglés?</summary><p class="mt-3 text-[14px] leading-relaxed text-slate-600">Sí. Puedes escribirnos en inglés por WhatsApp para consultar la atención a visitantes y coordinar el servicio.</p></details>
       </div>
       <div class="mt-8 text-center">
