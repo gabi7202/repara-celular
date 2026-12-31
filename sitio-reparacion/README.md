@@ -13,12 +13,12 @@ El flujo es similar a un carrito abandonado, adaptado al catálogo de reparació
 
 1. En una ficha de iPhone se registra localmente el modelo, servicio y opción consultada.
 2. Tras 12 segundos de interés en un servicio, se presenta un modal central de seguimiento.
-3. El visitante introduce su correo y acepta recibir un solo recordatorio. Ambos botones guardan la misma solicitud; el primer botón además solicita permiso Push al navegador.
+3. El visitante introduce su correo y acepta recibir un solo recordatorio. Al guardar, el navegador pregunta si autoriza Push; tanto permitir como denegar continúa con la misma programación de correo.
 4. La API del mismo dominio guarda la solicitud y el consentimiento en Upstash Redis. Upstash QStash programa la entrega para 30 minutos después, sin depender de que la pestaña permanezca abierta.
 5. La función serverless envía un correo transaccional mediante Resend y, si existe una suscripción Push autorizada, también una notificación del navegador.
 6. Al abrir WhatsApp se cancela el seguimiento pendiente. El correo incluye un enlace firmado para cancelar el recordatorio.
 
-**No se fuerza el permiso del navegador:** si el visitante lo deniega, no es posible crear una suscripción Push ni enviarle Push por encima de la decisión del sistema operativo/navegador. La misma acción de recuperación por correo se mantiene en ambas opciones. Si el navegador ya concedió Push previamente, se reutiliza esa autorización.
+**No se fuerza el permiso del navegador:** si el visitante lo deniega, no es posible crear una suscripción Push ni enviarle Push por encima de la decisión del sistema operativo/navegador. La misma acción de recuperación por correo se mantiene tanto si el visitante permite como si deniega el permiso. Si el navegador ya había concedido Push previamente, se reutiliza esa autorización.
 
 ### Funciones serverless
 
@@ -50,7 +50,7 @@ Los registros de recuperación tienen retención de 90 días en Redis. Se guarda
 - [Tailwind CSS v4](https://tailwindcss.com/) mediante `@tailwindcss/vite` (configuración por CSS en `src/index.css`)
 - `lucide-react` para iconografía
 - [`@astrojs/sitemap`](https://docs.astro.build/en/guides/integrations-guide/sitemap/) para `sitemap-index.xml` y `sitemap-0.xml`
-- Navegación multipágina con enlaces nativos `<a href>`; microtransiciones CSS y recordatorio contextual local con permiso explícito del navegador
+- Navegación multipágina con enlaces nativos `<a href>`; microtransiciones CSS, API serverless de recuperación y notificaciones Push con permiso explícito
 - Fuentes: Bricolage Grotesque (títulos) y Plus Jakarta Sans (texto) vía Google Fonts
 - **Node.js:** `>=22.23.4` (probado con Node 24; ver `.nvmrc`)
 
